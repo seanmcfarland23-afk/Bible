@@ -1,7 +1,7 @@
 /* Offline support. Shell: cache-first with background refresh. Bible text: cache-first.
    Commentary: handled by the page (network first, kept for offline). */
-var SHELL="shell-v5";
-var FILES=["./","index.html","css/app.css?v=5","js/app.js?v=5","js/scene.js?v=5","js/study.js?v=5","js/audio.js?v=5","data/plan.json","data/translations.json","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png"];
+var SHELL="shell-v6";
+var FILES=["./","index.html","css/app.css?v=6","js/app.js?v=6","js/scene.js?v=6","js/study.js?v=6","js/audio.js?v=6","data/plan.json","data/translations.json","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(SHELL).then(function(c){return c.addAll(FILES)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return /^shell-/.test(k)&&k!==SHELL}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener("fetch",function(e){

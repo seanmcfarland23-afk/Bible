@@ -144,7 +144,7 @@ function render(){
   if(/^#setup=/.test(hsh)){renderSetup(hsh.slice(7));return}
   var parts=hsh.replace(/^#\/?/,"").split("?")[0].split("/"),q=new URLSearchParams(hsh.split("?")[1]||"");
   route=parts[0]||"today";
-  closeSheet();app.textContent="";window.scrollTo(0,0);
+  closeSheet();app.textContent="";app.scrollTop=0;window.scrollTo(0,0);
   document.querySelectorAll("nav.tabs a").forEach(function(a){a.classList.toggle("on",a.dataset.tab===({read:"bible",bible:"bible",c:"today",past:"today",notes:"notes",journal:"notes",word:"bible",comm:"bible",xref:"bible"}[route]||route))});
   if(route==="today")return renderToday();
   if(route==="read")return renderReader({reading:Number(parts[1])});
