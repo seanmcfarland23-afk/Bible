@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "idx": 3,
+ "ref": "Matthew 8–9",
+ "title": "Ten works of authority",
+ "date": "2026-12-15",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>In the ancient world a leper lived outside the village, kept his distance, and called out a warning when anyone came near. The first thing Jesus does after coming down the mountain is to reach out and touch one. Matthew has just shown us the King’s words; now he shows us His hands.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>The Sermon on the Mount ended with the crowds amazed that Jesus taught with authority (7:28–29). Chapters 8–9 test that claim in action. Matthew gathers ten miracles in three groups, with teaching about discipleship between them, and closes with a summary (9:35) that echoes 4:23.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>The first group (8:1–17) brings Jesus to people on the edges. A leper is touched and cleansed, then sent to the priest as Leviticus 14 requires (8:4). A Roman centurion – a Gentile officer – asks for a word only, because he knows how authority works (8:9). Jesus marvels at his faith and says many will come from east and west to feast with Abraham (8:11). Peter’s mother-in-law is healed, gets up and serves. Matthew sums it up with Isaiah 53:4: He took our sicknesses.</p><p>Then two would-be followers (8:18–22): one is warned that the Son of Man has nowhere to lay His head; the other is told to let the dead bury their dead. Following comes first.</p><p>The second group (8:23–9:8) shows authority over nature, demons and sin. Jesus sleeps through a storm and silences it, and the disciples ask what sort of man this is (8:27). Across the lake, two demon-possessed men are freed, the pigs rush into the sea, and the town asks Him to leave. Back home, a paralysed man is carried in. Jesus first forgives his sins. The scribes call it blasphemy, so He heals the man to show that the Son of Man has authority on earth to forgive (<a href=\"#/bible/40/9/6\">9:6</a>).</p><p>Matthew then tells of his own call (9:9–13). Jesus eats with tax collectors and sinners and answers the Pharisees with Hosea 6:6: God desires mercy, not sacrifice. A question about fasting brings sayings about the bridegroom, new cloth and new wine (9:14–17).</p><p>The third group (9:18–34) is woven tight: a ruler’s dead daughter, a woman bleeding for twelve years, two blind men, a mute man. Faith reaches out; Jesus answers. The section ends with two reactions side by side – the crowds’ wonder and the Pharisees’ charge that He works by the prince of demons (9:33–34). Then Jesus looks at the crowds, harassed and helpless like sheep without a shepherd (<a href=\"#/bible/40/9/36\">9:36</a>), and asks for workers for the harvest.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>Capernaum held a small garrison or officials under Herod Antipas, so a centurion there is plausible. For a Jew to enter a Gentile house risked ritual impurity, which may explain the centurion’s line about not being worthy to have Jesus under his roof. Tax collectors worked for Rome or Herod and were widely seen as collaborators and cheats – Matthew is telling us where he came from.</p><p>The key word is <a href=\"#/word/G1849\">exousia</a>: authority, the right and power to act. It links 7:29 (He taught with authority), 8:9 (the centurion’s own chain of command) and 9:6–8 (authority to forgive sins, and the crowd praising God who had given such authority to men). <a href=\"#/comm/CALVIN/40/9/6\">Calvin on 9:6</a> notes that Jesus does not merely announce forgiveness as a minister would; He claims to be its author.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>Three differences with Mark and Luke deserve to be faced. Mark 5 and Luke 8 have one demon-possessed man; Matthew has two. Mark and Luke place the event among the “Gerasenes”, Matthew among the “Gadarenes” – and the manuscripts of all three Gospels waver between those names and “Gergesenes”. Luke 7 has the centurion send Jewish elders and friends, while Matthew has him speak directly.</p><p>Responses: Mark and Luke may focus on the more prominent man, who later asked to follow Jesus; mentioning one does not deny a second. Gadara was a city a few miles south-east of the lake, so its name could cover the wider district, while “Gerasenes” may refer to the people of the region or a local town; the precise site remains debated. In ancient custom, a request sent through agents was spoken of as the sender’s own, and Matthew, who compresses stories throughout, may be telling it that way. None of these is a proof, but none is a contradiction in the strict sense either. The core – a dramatic exorcism on the eastern shore, a Gentile’s faith in Capernaum – is told by more than one source.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>Every kind of power that held people bound – disease, nature, demons, death, guilt – yields to His word. Yet Matthew shows that authority clothed in compassion: He touches the leper, eats with sinners and is moved with pity for the crowds (9:36, which recalls Numbers 27:17 and the cry for a shepherd). The forgiveness scene matters most. Only God forgives sins against God (Isaiah 43:25). Jesus does it on earth, in a house in Capernaum, and proves it by sending a paralysed man home on his own feet.</p>"
+  }
+ ],
+ "carry": {
+  "quote": "I came not to call the righteous, but sinners.",
+  "ref": "Matthew 9:13",
+  "question": "Where am I tempted to stand with the Pharisees outside Matthew’s house, rather than at the table where Jesus is?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "exousia (G1849): authority, right and power to act; at 7:29, 9:6, 9:8",
+   "source": "lexicon G1849; words 40 7:29, 9:6, 9:8",
+   "result": "ok"
+  },
+  {
+   "claim": "Calvin: Christ claims to be the author, not only the minister, of forgiveness",
+   "source": "CALVIN 40 9:6",
+   "result": "ok"
+  },
+  {
+   "claim": "8:17 quotes Isaiah 53:4",
+   "source": "xref 40 8:17",
+   "result": "ok"
+  },
+  {
+   "claim": "8:4 refers to Leviticus 14",
+   "source": "xref 40 8:4",
+   "result": "ok"
+  },
+  {
+   "claim": "9:13 quotes Hosea 6:6",
+   "source": "xref 40 9:13",
+   "result": "ok"
+  },
+  {
+   "claim": "9:36 recalls Numbers 27:17",
+   "source": "xref 40 9:36",
+   "result": "ok"
+  },
+  {
+   "claim": "9:6 linked to Isaiah 43:25",
+   "source": "xref 40 9:6",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: centurion a Gentile Roman officer, probably commanding the Capernaum garrison (considered, not cited)",
+   "source": "MHC 40 8:5-13",
+   "result": "ok"
+  },
+  {
+   "claim": "Ten miracles counted: leper, centurion’s servant, mother-in-law, storm, demoniacs, paralytic, ruler’s daughter, bleeding woman, two blind men, mute man",
+   "source": "BSB text 40 8–9",
+   "result": "ok"
+  }
+ ]
+}

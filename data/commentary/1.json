@@ -1,0 +1,92 @@
+{
+ "v": 1,
+ "idx": 1,
+ "ref": "Matthew 3–4",
+ "title": "Baptism, temptation, first disciples",
+ "date": "2026-12-15",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>The Jordan near Jericho runs through one of the lowest valleys on earth – hot, scrubby, and as far from the Temple’s gold as you could get while still in Judea. That is where Matthew has Israel’s renewal begin: not in Jerusalem, but at the river the nation first crossed to enter the land. Today Jesus walks into that water, then into the wilderness, then into public life.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>Matthew 1–2 gave us the King’s family tree, His birth, the Magi, the flight to Egypt and the return to Nazareth. Twice Matthew showed Jesus retracing Israel’s steps – out of Egypt (2:15) and into the land. Now, some thirty years later, that pattern continues: a passage through water, then forty days of testing in the wilderness.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>John appears in the Judean wilderness with a two-part message: turn around, because the kingdom of heaven has come near (<a href=\"#/bible/40/3/2\">3:2</a>). Matthew ties him to Isaiah 40:3, a promise originally about God leading His people home from exile. John’s camel-hair cloak and leather belt (3:4) deliberately recall Elijah (2 Kings 1:8), and Matthew later says plainly that John is the Elijah who was to come (11:14).</p><p>When Pharisees and Sadducees arrive, John does not flatter them (3:7–12). Descent from Abraham guarantees nothing; God can raise up children for Abraham from the stones. An axe is already at the root. A stronger One is coming who will baptize with the Holy Spirit and fire, and who holds the winnowing fork – the tool that separates grain from chaff.</p><p>Then that very One steps into the line (3:13). John protests, and Jesus answers that it is fitting to fulfil all righteousness (3:15). He has no sin to confess, yet He stands with those who do. As He comes up, the heavens open, the Spirit descends, and the Father speaks (<a href=\"#/bible/40/3/17\">3:17</a>) in words that echo Psalm 2:7, where God addresses His anointed King, and Isaiah 42:1, where He introduces His chosen Servant. King and Servant, in one sentence.</p><p>The same Spirit leads Him into the wilderness (4:1). Three times the devil begins, in effect, “If You are the Son of God” – picking up the Father’s words from the day before. Make bread. Force God’s hand at the Temple. Take the world’s kingdoms by one act of worship. Jesus answers each time from Deuteronomy 8:3, 6:16 and 6:13, all from Moses’ review of Israel’s forty years. Where Israel complained about bread, tested God at Massah and turned to idols, the Son holds firm. Notice the third offer: the kingdoms without the cross. On another mountain, at the end of this Gospel, the risen Jesus will say all authority has been given to Him (28:18) – by the Father, the right way.</p><p>John is arrested (4:12), and Jesus settles in Capernaum, which Matthew reads through Isaiah 9:1–2: light dawning on Galilee, a region where many Gentiles lived. His first preaching repeats John’s words exactly (<a href=\"#/bible/40/4/17\">4:17</a>). He calls two pairs of fishermen, who leave nets, boat and father at once (4:18–22). Then a summary (4:23) – teaching, proclaiming, healing – which Matthew repeats almost word for word at 9:35. Those two verses frame chapters 5–9: first the King’s words, then His deeds.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>Ritual washing was common in first-century Judaism. Excavated stepped pools (<i>miqva’ot</i>) are found across Judea, and the Qumran community bathed repeatedly. John’s baptism was different: done once, administered by another person, in the Jordan, and tied to a turning of life before God’s coming judgment. The Jewish historian Josephus also remembers John as a good man who called Jews to righteousness and baptism, and says Herod Antipas had him executed at the fortress of Machaerus.</p><p>The key word is <a href=\"#/word/G3340\">metanoeō</a> (3:2; 4:17), usually translated “repent”. Its root sense is to think again, to reconsider – a change of mind that turns the whole person. Behind it stands the prophets’ Hebrew call to “turn” back to the Lord. It is not first a feeling of regret but a change of direction. <a href=\"#/comm/CALVIN/40/3/2\">Calvin on 3:2</a> notes that all three Gospels bind repentance to the forgiveness of sins – the turning and the welcome belong together.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>Two fair questions. First, Luke tells the temptations in a different order (Luke 4:1–13): the kingdoms come second and the Temple last. If this happened, which order is right? Matthew links the scenes with “then” and “again”, words that suggest sequence; Luke’s connectives are looser. Many scholars think Luke placed the Temple last because his Gospel moves steadily toward Jerusalem. That is a reasonable explanation, but neither writer tells us he is reordering, so some uncertainty remains. Ancient biographers felt free to arrange material by theme, and both accounts agree on the substance.</p><p>Second, no one else was in the wilderness. The account must go back to Jesus Himself, if it is historical. It fits His later teaching closely – Scripture against temptation, refusing signs on demand (12:38–39) – and it is not the kind of story an early church would invent about its Messiah. As for the abrupt call of the fishermen, John 1:35–42 shows that Andrew and Peter had met Jesus earlier, which makes their immediate response easier to understand.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>Here the Father, the Son and the Spirit appear together at the Jordan, and the Son is named both King and Servant. Then that Son is tested as a real man, hungry after forty days, and He wins with the same weapons available to His people: dependence on the Spirit and trust in the written word. <a href=\"#/comm/MHC/40/4/1\">Matthew Henry on 4:1–11</a> calls it a duel between the Seed of the woman and the seed of the serpent, reaching back to Genesis 3:15. Where Adam and Israel fell, Jesus stands – for us. Hebrews 4:15 draws the conclusion: He was tested in every way as we are, yet without sin.</p>"
+  }
+ ],
+ "carry": {
+  "quote": "Follow me, and I will make you fishers of men.",
+  "ref": "Matthew 4:19",
+  "question": "Of the three offers in the wilderness – bread on my terms, a sign on my terms, a crown without a cross – which pulls at me most this week, and which word of God answers it?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "metanoeō (G3340), 3:2 and 4:17: ‘to repent’, root sense to think again, reconsider",
+   "source": "lexicon G3340; words 40 3:2, 4:17",
+   "result": "ok"
+  },
+  {
+   "claim": "Calvin: all three Gospels connect repentance with forgiveness of sins",
+   "source": "CALVIN 40 3:2",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: a duel between the Seed of the woman and the seed of the serpent",
+   "source": "MHC 40 4:1-11",
+   "result": "ok"
+  },
+  {
+   "claim": "Isaiah 40:3 as cross-reference for 3:3",
+   "source": "xref 40 3:3",
+   "result": "ok"
+  },
+  {
+   "claim": "3:17 echoes Psalm 2:7 and Isaiah 42:1",
+   "source": "xref 40 3:17",
+   "result": "ok"
+  },
+  {
+   "claim": "Jesus answers from Deuteronomy 8:3, 6:16, 6:13",
+   "source": "xref 40 4:4, 4:7, 4:10",
+   "result": "ok"
+  },
+  {
+   "claim": "4:15–16 quotes Isaiah 9:1–2",
+   "source": "xref 40 4:15, 4:16",
+   "result": "ok"
+  },
+  {
+   "claim": "4:23 and 9:35 nearly identical in wording",
+   "source": "words 40 4:23, 9:35",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew connects scenes with tote (4:5) and palin (4:8); Luke uses kai (4:5, 4:9) and puts the Temple last",
+   "source": "words 40 4:5, 4:8; words 42 4:5, 4:9",
+   "result": "ok"
+  },
+  {
+   "claim": "Calvin compares Christ’s withdrawal to Moses on Sinai (considered, not cited in text)",
+   "source": "CALVIN 40 4:1",
+   "result": "ok"
+  }
+ ]
+}

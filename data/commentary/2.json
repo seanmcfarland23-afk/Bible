@@ -1,0 +1,86 @@
+{
+ "v": 1,
+ "idx": 2,
+ "ref": "Matthew 5–7",
+ "title": "The Sermon on the Mount",
+ "date": "2026-12-15",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>The hills above the north-west shore of the Sea of Galilee slope down toward the water in gentle folds, and a voice carries well across them. Tradition puts the sermon on one of those slopes. What was said there has been argued over, preached, and attempted for two thousand years, and it still unsettles anyone who reads it slowly.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>Matthew 4 ended with a summary: Jesus teaching, proclaiming the kingdom and healing, with crowds coming from every direction (4:23–25). Chapters 5–7 give us the teaching; chapters 8–9 will give the deeds. Moses received the law on a mountain; now Jesus sits on a mountain (5:1) and explains what life under God’s reign looks like.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>It opens with blessings, not commands (<a href=\"#/bible/40/5/3\">5:3</a>–12). The poor in spirit, the mourners, the meek, the hungry for righteousness: these are the people God is on the side of. Several lines echo the Old Testament – the meek inheriting the land comes from Psalm 37:11, and the good news to the poor recalls Isaiah 61:1. The blessings describe; the commands come later.</p><p>Then identity: you are salt and light (5:13–16). Then the hinge of the whole sermon (<a href=\"#/bible/40/5/17\">5:17</a>–20): Jesus has not come to abolish the Law and the Prophets but to fulfil them, and His followers’ righteousness must exceed that of the scribes and Pharisees. Six examples follow (5:21–48), each built on a contrast between what was said of old and what Jesus now says. Murder reaches back to anger; adultery to the look; oaths to plain truthfulness; retaliation to refusing revenge; love of neighbour to love of enemies. The section ends by calling for a completeness that mirrors the Father’s own (5:48), echoing Leviticus 19:2.</p><p>Chapter 6 turns from what we do to why. Giving, prayer and fasting (6:1–18) are to be done for the Father who sees in secret, not for an audience. The Lord’s Prayer sits at the centre (6:9–13). Then money and worry (6:19–34): treasure in heaven, a single eye, no serving two masters, and a Father who feeds birds and clothes lilies.</p><p>Chapter 7 gathers short sayings: judging others (7:1–6), asking and receiving (7:7–11), and the Golden Rule, which Jesus says sums up the Law and the Prophets (7:12). Then four closing pairs force a choice: two gates, two trees, two kinds of confession, two houses. Words alone are not enough. The crowds are astonished because He teaches as one with authority, not like their scribes (7:28–29).</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>Scribes taught by citing earlier teachers and the received tradition. Jesus cites no one. His repeated formula sets His own word alongside what was said at Sinai – startling in a culture where a teacher’s authority came from the chain he stood in.</p><p>The key word is <a href=\"#/word/G3107\">makarios</a> (5:3–11): blessed, fortunate, well off. It is not a wish (“may you be blessed”) but a declaration of how things stand from God’s side. The Psalms open with the same kind of saying (Psalm 1:1). <a href=\"#/comm/MHC/40/5/3\">Matthew Henry on 5:3–12</a> puts it sharply: the world calls the rich, the great and the comfortable blessed, and Jesus overturns that notion at the very start of His teaching.</p>"
+  },
+  {
+   "h": "How Christians have read it",
+   "html": "<p>Can anyone actually live this? Traditions answer differently.</p><p>Medieval Catholic theology often distinguished commands binding on all from “counsels of perfection” for those called to a stricter life; modern Catholic teaching presents the Sermon as a call to holiness for every Christian. Lutherans have stressed that its demands expose our sin and drive us to Christ, while also guiding the believer’s life. Reformed readers see it as the true meaning of God’s law, now written on renewed hearts. Anabaptists, such as the Mennonites, read it plainly, as binding on believers here and now, including the refusal of violence and oaths. Orthodox teachers have read it as the path of growth into likeness to God. Each takes the Sermon seriously; they differ on how it relates to grace and to life in the world.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>Luke has a similar but shorter sermon, delivered on level ground (Luke 6:17–49). Skeptics ask whether Matthew assembled his sermon from scattered sayings. The objection has weight: material from Matthew 5–7 appears in different settings in Luke (the Lord’s Prayer in Luke 11, for example).</p><p>There are strong responses. An itinerant teacher repeats His core material in many places, so the same sayings in different settings are expected. Level ground can be a plateau on a hillside. Matthew also groups his Gospel into five large blocks of teaching, so some arrangement by theme is likely, and that was normal for ancient biography. What we cannot settle is exactly how much of chapters 5–7 was spoken on that single day. What is secure is that this is Jesus’ teaching, distinctive in content and in voice.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>Jesus claims to be the fulfilment of the Law and the Prophets (5:17), speaks with an authority above that of the scribes, and makes Himself the judge at the last day (7:21–23). <a href=\"#/comm/CHRYS/40/5/17\">Chrysostom on 5:17</a> observes that Jesus prepares His hearers before giving commands greater than the old ones, so that the strangeness would not unsettle them. The Sermon is not advice from a wise rabbi. It is the King describing His kingdom, and only the King can build the house that stands.</p>"
+  }
+ ],
+ "carry": {
+  "quote": "seek first the kingdom of God and his righteousness",
+  "ref": "Matthew 6:33",
+  "question": "Which worry in 6:25–34 is quietly sitting in first place in my life right now, and what would it look like to put the kingdom ahead of it today?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "makarios (G3107): blessed, fortunate, well off",
+   "source": "lexicon G3107; words 40 5:3",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: the world calls the rich and great blessed; Jesus corrects this",
+   "source": "MHC 40 5:3-12",
+   "result": "ok"
+  },
+  {
+   "claim": "Chrysostom: Jesus prepares hearers before giving greater commands, so the strangeness would not disturb them",
+   "source": "CHRYS 40 5:17",
+   "result": "ok"
+  },
+  {
+   "claim": "5:5 echoes Psalm 37:11",
+   "source": "xref 40 5:5",
+   "result": "ok"
+  },
+  {
+   "claim": "5:3 linked with Isaiah 61:1",
+   "source": "xref 40 5:3",
+   "result": "ok"
+  },
+  {
+   "claim": "5:48 echoes Leviticus 19:2",
+   "source": "xref 40 5:48",
+   "result": "ok"
+  },
+  {
+   "claim": "Lord’s Prayer paralleled in Luke 11",
+   "source": "xref 40 6:9 (Luke 11:1-4)",
+   "result": "ok"
+  },
+  {
+   "claim": "Calvin: Christ’s doctrine agrees with and fulfils the law (considered, not cited)",
+   "source": "CALVIN 40 5:17",
+   "result": "ok"
+  }
+ ]
+}
