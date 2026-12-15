@@ -1,14 +1,14 @@
 /* Offline support. Shell: cache-first with background refresh. Bible text: cache-first.
    Commentary: handled by the page (network first, kept for offline). */
-var SHELL="shell-v8";
-var FILES=["./","index.html","css/app.css?v=8","js/app.js?v=8","js/scene.js?v=8","js/study.js?v=8","js/audio.js?v=8","data/plan.json","data/translations.json","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png"];
+var SHELL="shell-v9";
+var FILES=["./","index.html","css/app.css?v=9","js/app.js?v=9","js/scene.js?v=9","js/study.js?v=9","js/audio.js?v=9","js/voice.js?v=9","data/plan.json","data/translations.json","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(SHELL).then(function(c){return c.addAll(FILES)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return /^shell-/.test(k)&&k!==SHELL}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener("fetch",function(e){
   var req=e.request,url=new URL(req.url);
   if(req.method!=="GET"||url.origin!==location.origin)return;
   var p=url.pathname;
-  if(/\/data\/bible\//.test(p)||/\/data\/study\//.test(p)){
+  if(/\/data\/bible\//.test(p)||/\/data\/study\//.test(p)||/\/data\/tts\//.test(p)||/\/vendor\/tts\//.test(p)){
     e.respondWith(caches.match(req,{ignoreSearch:true}).then(function(hit){return hit||fetch(req)}));return}
   if(/\/data\/commentary\//.test(p))return; // page manages these
   // Shell and everything else: answer from cache at once, refresh in the background.

@@ -393,9 +393,20 @@ var SP={q:[],i:0,on:false,paused:false,label:"",sleepAt:0,sleepT:null,bar:null,o
 var synth=window.speechSynthesis;
 function voices(){return synth?synth.getVoices().filter(function(v){return /^en/i.test(v.lang)}):[]}
 function pickVoice(){var vs=voices(),want=S.settings.voice;return vs.find(function(v){return v.voiceURI===want})||vs.find(function(v){return /en-US/.test(v.lang)&&/Enhanced|Premium/.test(v.name)})||vs.find(function(v){return /en-US/.test(v.lang)})||vs[0]||null}
-function speakQueue(items,label){
-  if(!synth){toast("This browser has no built-in voice.");return}
-  if(window.Recorded)Recorded.stop();stopSpeech();SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
+// Two voices: the offline voice (plays as audio, so it works with the silent switch on)
+// when it has been downloaded, otherwise the phone's built-in voice.
+function offlineReady(){return !!(window.OfflineVoice&&OfflineVoice.installed())}
+function defaultEngine(){return offlineReady()&&S.settings.engine!=="phone"?"offline":"phone"}
+// The offline voice works sentence by sentence, so long paragraphs start quickly.
+function sentences(t){var parts=(t.match(/[^.!?;]+[.!?;]+["”’')\]]*\s*|[^.!?;]+$/g)||[t]).map(function(x){return x.trim()}).filter(Boolean),out=[];
+  parts.forEach(function(x){if(out.length&&(out[out.length-1].length<40||x.length<12)&&out[out.length-1].length+x.length<300)out[out.length-1]+=" "+x;else out.push(x)});
+  var res=[];out.forEach(function(x){while(x.length>320){var cut=x.lastIndexOf(",",300);if(cut<80)cut=x.lastIndexOf(" ",300);res.push(x.slice(0,cut+1).trim());x=x.slice(cut+1).trim()}if(x)res.push(x)});return res}
+function speakQueue(items,label,engine){
+  engine=engine||SP.want||defaultEngine();SP.want=null;
+  if(engine==="phone"&&!synth){toast("This browser has no built-in voice.");return}
+  if(window.Recorded)Recorded.stop();stopSpeech();
+  if(engine==="offline"){OfflineVoice.unlock();var q=[];items.forEach(function(it){sentences(it.t).forEach(function(t){q.push({t:t,k:it.k,pos:it.pos})})});items=q}
+  SP.engine=engine;SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
 function speakNext(){
   if(!SP.on)return;
   if(SP.i>=SP.q.length){stopSpeech();return}
@@ -403,17 +414,24 @@ function speakNext(){
   var it=SP.q[SP.i];
   document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});
   if(it.k){var el=document.querySelector('[data-v="'+it.k+'"]');if(el){el.classList.add("speaking");el.scrollIntoView({block:"center",behavior:"smooth"})}}
+  if(SP.engine==="offline"){var me=SP.i;SP.cur=me;
+    OfflineVoice.play(it.t,S.settings.rate||1,function(){if(SP.on&&!SP.paused&&SP.cur===me){SP.i++;speakNext()}},
+      function(e){if(!SP.on||SP.cur!==me)return;if(SP.i===0&&!SP.warned){SP.warned=true;toast("The offline voice couldn't start. Using the phone's voice instead.");SP.engine="phone";speakNext();return}SP.i++;speakNext()});
+    for(var a=1;a<=2;a++)if(SP.q[SP.i+a])OfflineVoice.prefetch(SP.q[SP.i+a].t);
+    updatePlayer();return}
   var u=new SpeechSynthesisUtterance(it.t);var v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang="en-US";
   u.rate=S.settings.rate||1;
   u.onend=function(){if(SP.on&&!SP.paused&&SP.cur===u){SP.i++;speakNext()}};
   u.onerror=function(e){if(SP.on&&!SP.paused&&SP.cur===u&&e.error!=="interrupted"&&e.error!=="canceled"){SP.i++;speakNext()}};
   SP.cur=u;synth.speak(u);updatePlayer()}
-function pauseSpeech(){if(!SP.on)return;if(SP.paused){SP.paused=false;speakNext()}else{SP.paused=true;SP.cur=null;synth.cancel()}updatePlayer()}
-function stopSpeech(){SP.on=false;SP.paused=false;SP.cur=null;if(synth)synth.cancel();clearTimeout(SP.sleepT);SP.sleepAt=0;document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});hidePlayer()}
-function skip(n){if(!SP.on)return;SP.i=Math.max(0,Math.min(SP.q.length-1,SP.i+n));SP.paused=false;SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
+function pauseSpeech(){if(!SP.on)return;
+  if(SP.engine==="offline"){SP.paused=!SP.paused;if(SP.paused)OfflineVoice.pause();else OfflineVoice.resume();updatePlayer();return}
+  if(SP.paused){SP.paused=false;speakNext()}else{SP.paused=true;SP.cur=null;synth.cancel()}updatePlayer()}
+function stopSpeech(){SP.on=false;SP.paused=false;SP.cur=null;SP.warned=false;if(window.OfflineVoice)OfflineVoice.stop();if(synth)synth.cancel();clearTimeout(SP.sleepT);SP.sleepAt=0;document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});hidePlayer()}
+function skip(n){if(!SP.on)return;SP.i=Math.max(0,Math.min(SP.q.length-1,SP.i+n));SP.paused=false;SP.cur=null;if(SP.engine==="offline")OfflineVoice.stop();else synth.cancel();setTimeout(speakNext,60)}
 function showPlayer(){if(SP.bar)SP.bar.remove();
   var rate=h("select",{"aria-label":"Speed"},[0.75,0.9,1,1.1,1.25,1.5,1.75,2].map(function(r){return h("option",{value:r,text:r+"×"})}));rate.value=String(S.settings.rate||1);
-  rate.onchange=function(){S.settings.rate=Number(rate.value);save();if(SP.on&&!SP.paused){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}};
+  rate.onchange=function(){S.settings.rate=Number(rate.value);save();if(SP.engine==="offline"){OfflineVoice.setRate(S.settings.rate);return}if(SP.on&&!SP.paused){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}};
   var sleep=h("select",{"aria-label":"Sleep timer"},h("option",{value:"0",text:"Sleep: off"}),[10,15,20,30,45,60].map(function(m){return h("option",{value:m,text:m+" min"})}));
   sleep.onchange=function(){clearTimeout(SP.sleepT);var m=Number(sleep.value);SP.sleepAt=m?Date.now()+m*6e4:0;if(m)SP.sleepT=setTimeout(function(){if(SP.on){stopSpeech();toast("Sleep timer ended playback.")}},m*6e4);updatePlayer()};
   SP.bar=h("div",{class:"player",role:"region","aria-label":"Audio player"},
@@ -434,8 +452,10 @@ function listenFrom(startKey){
   }).catch(function(){toast("That text isn't saved offline yet.")})}
 // iPhone only lets speech start during a tap. Speak a silent word right away so the
 // real reading, which starts after the passage loads, is allowed to follow.
-function primeSpeech(){if(!synth)return;try{synth.cancel();var u=new SpeechSynthesisUtterance(" ");u.volume=0;synth.speak(u)}catch(e){}}
-function listenReading(idx){primeSpeech();go("#/read/"+idx);setTimeout(function(){listenFrom(null)},400)}
+function primeSpeech(engine){engine=engine||defaultEngine();SP.want=engine;
+  if(engine==="offline"){OfflineVoice.unlock();return}
+  if(!synth)return;try{synth.cancel();var u=new SpeechSynthesisUtterance(" ");u.volume=0;synth.speak(u)}catch(e){}}
+function listenReading(idx){if(!SP.want)primeSpeech();go("#/read/"+idx);setTimeout(function(){listenFrom(null)},400)}
 function listenChoice(idx){
   var st=readerState,b,c1,c2,label;
   if(idx!=null){var r=reading(idx);b=r.canon;c1=r.ch1;c2=r.ch2;label=r.ref}else{b=st.canon;c1=st.ch;c2=st.ch2;label=CANON[b-1]+" "+c1+(c2>c1?"–"+c2:"")}
@@ -443,8 +463,10 @@ function listenChoice(idx){
   openSheet(h("h3",{text:"Listen to "+label}),
     h("button",{class:"btn gold",onclick:function(){closeSheet();if(window.Recorded)Recorded.playRange(b,c1,c2,label)},text:"Recorded narration (BSB)"}),
     h("div",{class:"note",text:"Barry Hays reads the Berean Standard Bible. Streams online, or plays offline once the book is saved under More."}),
-    h("button",{class:"btn plain",onclick:function(){primeSpeech();closeSheet();if(idx!=null)listenReading(idx);else listenFrom(null)},text:"Phone's voice ("+TRMAP[tr].short+")"}),
-    h("div",{class:"note",text:"Works for any translation, fully offline. Follows along verse by verse."}))}
+    offlineReady()?h("button",{class:"btn ghost",onclick:function(){primeSpeech("offline");closeSheet();if(idx!=null)listenReading(idx);else listenFrom(null)},text:"Offline voice: "+OfflineVoice.VOICES.filter(function(v){return v.id===OfflineVoice.installed()})[0].name+" ("+TRMAP[tr].short+")"}):null,
+    offlineReady()?h("div",{class:"note",text:"Any translation, fully offline, and plays with the silent switch on."}):null,
+    h("button",{class:"btn plain",onclick:function(){primeSpeech("phone");closeSheet();if(idx!=null)listenReading(idx);else listenFrom(null)},text:"Phone's voice ("+TRMAP[tr].short+")"}),
+    h("div",{class:"note",text:offlineReady()?"Siri's voice. Muted when the silent switch is on.":"Works for any translation, fully offline. Muted when the silent switch is on; download the offline voice under More to listen on silent."}))}
 function spoken(t){return t.replace(/[\[\]¶]/g,"").replace(/--/g," – ")}
 function listenCommentary(page,r){var q=[];page.querySelectorAll("p,h3,.pull,li").forEach(function(el){if(el.closest(".row"))return;var t=el.textContent.trim();if(t&&!/^Commentary refers to/.test(t))q.push({t:t,pos:"Commentary"})});speakQueue(q,"Commentary · "+r.ref)}
 if(synth&&synth.onvoiceschanged!==undefined)synth.onvoiceschanged=function(){};
@@ -546,6 +568,29 @@ function doSearch(q,scope,out){
         .catch(function(){}).then(function(){if(bn<cap)next(i+1);else next(order.length)})})(0)}}
 
 // ---------- More: settings, offline, backup ----------
+function offlineVoiceSection(){
+  var V=OfflineVoice,box=h("section",{class:"card"});
+  function draw(){box.textContent="";var cur=V.installed(),cv=V.VOICES.filter(function(v){return v.id===cur})[0];
+    add(box,h("h3",{text:"Offline voice"}),
+      h("p",{class:"note",style:"margin:0",text:"A natural voice that runs on this phone with no connection. Unlike the phone's voice it keeps playing with the silent switch on, and it reads any translation and the commentary. One download of about 75 MB; use Wi-Fi."}));
+    if(cv){
+      var use=h("select",{class:"f"},h("option",{value:"offline",text:"Offline voice ("+cv.name+")"}),h("option",{value:"phone",text:"Phone's voice (Siri)"}));
+      use.value=S.settings.engine==="phone"?"phone":"offline";use.onchange=function(){S.settings.engine=use.value;save()};
+      add(box,h("div",{class:"note ok",text:"Downloaded: "+cv.name+", "+cv.desc+". Works offline."}),
+        h("label",{class:"f"},"Listen buttons use",use),
+        h("div",{class:"row"},h("button",{class:"btn small gold",onclick:function(){speakQueue([{t:"In the beginning was the Word, and the Word was with God, and the Word was God."}],"Offline voice test","offline")},text:"Play a sample"}),
+          h("button",{class:"btn small plain",onclick:function(){if(!confirm("Remove the offline voice from this phone?"))return;V.remove().then(function(){S.settings.engine="";save();draw();toast("Offline voice removed.")})},text:"Remove"})),
+        h("p",{class:"note",style:"margin:0",text:"Voices are public domain (Piper voices trained on LibriVox recordings). The first sentence can take a few seconds while the voice starts."}));
+      return}
+    var pg=h("div",{class:"prog",hidden:true},h("i",{})),msg=h("div",{class:"note"});
+    var rows=V.VOICES.map(function(v){return h("div",{class:"row",style:"align-items:center;justify-content:space-between"},h("span",{},v.name,h("div",{class:"m",text:v.desc+" · about "+v.mb+" MB"})),
+      h("button",{class:"btn small gold",onclick:function(){go1(v)},text:"Download"}))});
+    function go1(v){box.querySelectorAll("button").forEach(function(b){b.disabled=true});pg.hidden=false;msg.textContent="Downloading "+v.name+"…";
+      if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
+      V.download(v.id,function(done,total){var pc=total?Math.min(100,done/(v.mb*1048576)*100):0;pg.firstChild.style.width=pc.toFixed(0)+"%";msg.textContent="Downloading "+v.name+"… "+(done/1048576).toFixed(0)+" of about "+v.mb+" MB"})
+        .then(function(){S.settings.engine="offline";save();toast(v.name+" is ready.");draw()},function(e){msg.textContent="Download stopped: "+(e&&e.message||e)+". Check your connection and try again.";box.querySelectorAll("button").forEach(function(b){b.disabled=false})})}
+    add(box,h("div",{class:"list"},rows),pg,msg)}
+  draw();return box}
 function renderMore(){
   add(app,h("h2",{style:"margin-top:16px",text:"More"}));
   // Display
@@ -557,8 +602,10 @@ function renderMore(){
   vsel.onchange=function(){S.settings.voice=vsel.value;save()};
   add(app,h("section",{class:"card"},h("h3",{text:"Reading"}),h("label",{class:"f"},"Text size",fs),
     h("label",{class:"f",style:"flex-direction:row;align-items:center;gap:10px"},lines,"One verse per line"),
-    h("label",{class:"f"},"Voice for listening",vsel,h("span",{class:"note",text:"For a better voice: iPhone Settings › Accessibility › Spoken Content › Voices › English, then download an Enhanced or Premium voice."})),
-    h("button",{class:"btn small plain",onclick:function(){speakQueue([{t:"In the beginning was the Word, and the Word was with God, and the Word was God."}],"Voice test")},text:"Test voice"})));
+    h("label",{class:"f"},"Phone\u2019s voice (Siri)",vsel,h("span",{class:"note",text:"For a better voice: iPhone Settings › Accessibility › Spoken Content › Voices › English, then download an Enhanced or Premium voice."})),
+    h("button",{class:"btn small plain",onclick:function(){primeSpeech("phone");speakQueue([{t:"In the beginning was the Word, and the Word was with God, and the Word was God."}],"Voice test","phone")},text:"Test phone\u2019s voice"})));
+  // Offline voice
+  if(window.OfflineVoice)add(app,offlineVoiceSection());
   // Offline library
   var lib=h("div",{class:"list"});
   add(app,h("section",{class:"card"},h("h3",{text:"Offline library"}),h("p",{class:"note",style:"margin:0",text:"Each translation is about 1–4 MB. Chapters you open are kept automatically; download a whole translation to have it all offline."}),lib,
@@ -586,6 +633,7 @@ function renderMore(){
   if(navigator.storage&&navigator.storage.persisted)navigator.storage.persisted().then(function(p){stor.textContent+=p?" Storage is marked persistent.":""});
   add(app,h("section",{class:"card"},h("h3",{text:"About"}),stor,
     h("p",{class:"note",style:"margin:0",text:"Bible texts are public domain: "+TRS.map(function(t){return t.name+" ("+t.year+")"}).join(", ")+". Weymouth from Project Gutenberg; Brenton via eBible.org. Greek and Hebrew words and lexicons: STEPBible.org, Tyndale House Cambridge (CC BY 4.0), with Strong\u2019s dictionary via Open Scriptures. Cross-references: OpenBible.info (CC BY). Classic commentaries are public domain, from CrossWire SWORD modules and HelloAO; Chrysostom excerpts from the NEUU commentaries dataset (CC BY 4.0)."}),
+    h("p",{class:"note",style:"margin:0",text:"Offline voice: Piper voices Kristin and Norman (public domain, trained on LibriVox recordings), run with ONNX Runtime Web (MIT) and piper-phonemize with eSpeak NG (GPL-3.0; source at github.com/espeak-ng/espeak-ng). Details in vendor/tts/LICENSES.md."}),
     h("p",{class:"note",style:"margin:0",text:"The ESV is not included (it is under copyright); each reading links to esv.org."}),
     h("p",{class:"note",style:"margin:0",text:"Version "+(window.APP_VERSION||"")})))}
 function applyFont(){document.documentElement.style.setProperty("--fs",S.settings.fs+"px")}
