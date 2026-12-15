@@ -382,7 +382,7 @@ function verseSheet(canon,ch,v,code,el){
   var sh=openSheet(h("h3",{text:ref+" · "+TRMAP[code].short}),h("div",{style:"font-size:15px;color:var(--ivory)",text:v.t}),
     h("div",{class:"lbl",text:"Highlight"}),sw,h("div",{class:"lbl",text:"Note"}),ta,
     h("div",{class:"row"},h("button",{class:"btn gold small",onclick:function(){var t=ta.value.trim();if(t)S.notes[k]={t:t,at:new Date().toISOString(),tr:code};else delete S.notes[k];save();closeSheet();render()},text:"Save note"}),
-      h("button",{class:"btn plain small",onclick:function(){closeSheet();listenFrom(k)},text:"Listen from here"}),
+      h("button",{class:"btn plain small",onclick:function(){primeSpeech();closeSheet();listenFrom(k)},text:"Listen from here"}),
       h("button",{class:"btn plain small",onclick:function(){copyText(ref+" ("+TRMAP[code].short+") "+v.t)},text:"Copy"})),
     window.Study?window.Study.verseTools(canon,ch,v.n):h("p",{class:"note",text:"Greek and Hebrew words, cross-references and classic commentaries come in the next update."}));
   return sh}
@@ -393,25 +393,9 @@ var SP={q:[],i:0,on:false,paused:false,label:"",sleepAt:0,sleepT:null,bar:null,o
 var synth=window.speechSynthesis;
 function voices(){return synth?synth.getVoices().filter(function(v){return /^en/i.test(v.lang)}):[]}
 function pickVoice(){var vs=voices(),want=S.settings.voice;return vs.find(function(v){return v.voiceURI===want})||vs.find(function(v){return /en-US/.test(v.lang)&&/Enhanced|Premium/.test(v.name)})||vs.find(function(v){return /en-US/.test(v.lang)})||vs[0]||null}
-// iPhone mutes the built-in voice when the ring/silent switch is on. Playing a silent
-// media track alongside it (and asking for the "playback" audio session where Safari
-// supports it) moves speech onto the media channel, which the switch doesn't mute.
-var KEEP=null;
-function silentWav(){var n=8000,b=new Uint8Array(44+n),d=new DataView(b.buffer),w=function(o,t){for(var i=0;i<t.length;i++)b[o+i]=t.charCodeAt(i)};
-  w(0,"RIFF");d.setUint32(4,36+n,true);w(8,"WAVEfmt ");d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,8000,true);d.setUint32(28,8000,true);d.setUint16(32,1,true);d.setUint16(34,8,true);w(36,"data");d.setUint32(40,n,true);
-  for(var i=44;i<b.length;i++)b[i]=128;return URL.createObjectURL(new Blob([b],{type:"audio/wav"}))}
-function mediaChannelOn(){try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-  try{if(!KEEP){KEEP=new Audio(silentWav());KEEP.loop=true;KEEP.setAttribute("playsinline","")}var pr=KEEP.play();if(pr&&pr.catch)pr.catch(function(){})}catch(e){}}
-// iPhone only lets audio start inside a tap. Speech often starts after the chapter has
-// loaded, outside the tap, so unlock the silent track on the first tap anywhere.
-function unlockKeep(){document.removeEventListener("touchend",unlockKeep,true);document.removeEventListener("click",unlockKeep,true);
-  try{if(!KEEP){KEEP=new Audio(silentWav());KEEP.loop=true;KEEP.setAttribute("playsinline","")}
-    var pr=KEEP.play();if(pr&&pr.then)pr.then(function(){if(!SP.on)KEEP.pause()}).catch(function(){})}catch(e){}}
-document.addEventListener("touchend",unlockKeep,true);document.addEventListener("click",unlockKeep,true);
-function mediaChannelOff(){try{if(KEEP)KEEP.pause()}catch(e){}try{if(navigator.audioSession)navigator.audioSession.type="auto"}catch(e){}}
 function speakQueue(items,label){
   if(!synth){toast("This browser has no built-in voice.");return}
-  if(window.Recorded)Recorded.stop();stopSpeech();mediaChannelOn();SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
+  if(window.Recorded)Recorded.stop();stopSpeech();SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
 function speakNext(){
   if(!SP.on)return;
   if(SP.i>=SP.q.length){stopSpeech();return}
@@ -424,8 +408,8 @@ function speakNext(){
   u.onend=function(){if(SP.on&&!SP.paused&&SP.cur===u){SP.i++;speakNext()}};
   u.onerror=function(e){if(SP.on&&!SP.paused&&SP.cur===u&&e.error!=="interrupted"&&e.error!=="canceled"){SP.i++;speakNext()}};
   SP.cur=u;synth.speak(u);updatePlayer()}
-function pauseSpeech(){if(!SP.on)return;if(SP.paused){SP.paused=false;mediaChannelOn();speakNext()}else{SP.paused=true;SP.cur=null;synth.cancel()}updatePlayer()}
-function stopSpeech(){mediaChannelOff();SP.on=false;SP.paused=false;SP.cur=null;if(synth)synth.cancel();clearTimeout(SP.sleepT);SP.sleepAt=0;document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});hidePlayer()}
+function pauseSpeech(){if(!SP.on)return;if(SP.paused){SP.paused=false;speakNext()}else{SP.paused=true;SP.cur=null;synth.cancel()}updatePlayer()}
+function stopSpeech(){SP.on=false;SP.paused=false;SP.cur=null;if(synth)synth.cancel();clearTimeout(SP.sleepT);SP.sleepAt=0;document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});hidePlayer()}
 function skip(n){if(!SP.on)return;SP.i=Math.max(0,Math.min(SP.q.length-1,SP.i+n));SP.paused=false;SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
 function showPlayer(){if(SP.bar)SP.bar.remove();
   var rate=h("select",{"aria-label":"Speed"},[0.75,0.9,1,1.1,1.25,1.5,1.75,2].map(function(r){return h("option",{value:r,text:r+"×"})}));rate.value=String(S.settings.rate||1);
@@ -448,7 +432,10 @@ function listenFrom(startKey){
     var start=0;if(startKey){start=q.findIndex(function(x){return x.k===startKey});if(start<0)start=0}
     speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);SP.i=start;if(start){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
   }).catch(function(){toast("That text isn't saved offline yet.")})}
-function listenReading(idx){go("#/read/"+idx);setTimeout(function(){listenFrom(null)},400)}
+// iPhone only lets speech start during a tap. Speak a silent word right away so the
+// real reading, which starts after the passage loads, is allowed to follow.
+function primeSpeech(){if(!synth)return;try{synth.cancel();var u=new SpeechSynthesisUtterance(" ");u.volume=0;synth.speak(u)}catch(e){}}
+function listenReading(idx){primeSpeech();go("#/read/"+idx);setTimeout(function(){listenFrom(null)},400)}
 function listenChoice(idx){
   var st=readerState,b,c1,c2,label;
   if(idx!=null){var r=reading(idx);b=r.canon;c1=r.ch1;c2=r.ch2;label=r.ref}else{b=st.canon;c1=st.ch;c2=st.ch2;label=CANON[b-1]+" "+c1+(c2>c1?"–"+c2:"")}
@@ -456,7 +443,7 @@ function listenChoice(idx){
   openSheet(h("h3",{text:"Listen to "+label}),
     h("button",{class:"btn gold",onclick:function(){closeSheet();if(window.Recorded)Recorded.playRange(b,c1,c2,label)},text:"Recorded narration (BSB)"}),
     h("div",{class:"note",text:"Barry Hays reads the Berean Standard Bible. Streams online, or plays offline once the book is saved under More."}),
-    h("button",{class:"btn plain",onclick:function(){closeSheet();if(idx!=null)listenReading(idx);else listenFrom(null)},text:"Phone's voice ("+TRMAP[tr].short+")"}),
+    h("button",{class:"btn plain",onclick:function(){primeSpeech();closeSheet();if(idx!=null)listenReading(idx);else listenFrom(null)},text:"Phone's voice ("+TRMAP[tr].short+")"}),
     h("div",{class:"note",text:"Works for any translation, fully offline. Follows along verse by verse."}))}
 function spoken(t){return t.replace(/[\[\]¶]/g,"").replace(/--/g," – ")}
 function listenCommentary(page,r){var q=[];page.querySelectorAll("p,h3,.pull,li").forEach(function(el){if(el.closest(".row"))return;var t=el.textContent.trim();if(t&&!/^Commentary refers to/.test(t))q.push({t:t,pos:"Commentary"})});speakQueue(q,"Commentary · "+r.ref)}
