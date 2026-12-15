@@ -402,6 +402,12 @@ function silentWav(){var n=8000,b=new Uint8Array(44+n),d=new DataView(b.buffer),
   for(var i=44;i<b.length;i++)b[i]=128;return URL.createObjectURL(new Blob([b],{type:"audio/wav"}))}
 function mediaChannelOn(){try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
   try{if(!KEEP){KEEP=new Audio(silentWav());KEEP.loop=true;KEEP.setAttribute("playsinline","")}var pr=KEEP.play();if(pr&&pr.catch)pr.catch(function(){})}catch(e){}}
+// iPhone only lets audio start inside a tap. Speech often starts after the chapter has
+// loaded, outside the tap, so unlock the silent track on the first tap anywhere.
+function unlockKeep(){document.removeEventListener("touchend",unlockKeep,true);document.removeEventListener("click",unlockKeep,true);
+  try{if(!KEEP){KEEP=new Audio(silentWav());KEEP.loop=true;KEEP.setAttribute("playsinline","")}
+    var pr=KEEP.play();if(pr&&pr.then)pr.then(function(){if(!SP.on)KEEP.pause()}).catch(function(){})}catch(e){}}
+document.addEventListener("touchend",unlockKeep,true);document.addEventListener("click",unlockKeep,true);
 function mediaChannelOff(){try{if(KEEP)KEEP.pause()}catch(e){}try{if(navigator.audioSession)navigator.audioSession.type="auto"}catch(e){}}
 function speakQueue(items,label){
   if(!synth){toast("This browser has no built-in voice.");return}
