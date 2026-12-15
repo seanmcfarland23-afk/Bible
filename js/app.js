@@ -6,7 +6,6 @@
 var CANON=["Genesis","Exodus","Leviticus","Numbers","Deuteronomy","Joshua","Judges","Ruth","1 Samuel","2 Samuel","1 Kings","2 Kings","1 Chronicles","2 Chronicles","Ezra","Nehemiah","Esther","Job","Psalms","Proverbs","Ecclesiastes","Song of Solomon","Isaiah","Jeremiah","Lamentations","Ezekiel","Daniel","Hosea","Joel","Amos","Obadiah","Jonah","Micah","Nahum","Habakkuk","Zephaniah","Haggai","Zechariah","Malachi","Matthew","Mark","Luke","John","Acts","Romans","1 Corinthians","2 Corinthians","Galatians","Ephesians","Philippians","Colossians","1 Thessalonians","2 Thessalonians","1 Timothy","2 Timothy","Titus","Philemon","Hebrews","James","1 Peter","2 Peter","1 John","2 John","3 John","Jude","Revelation"];
 var CHAPTERS=[50,40,27,36,34,24,21,4,31,24,22,25,29,36,10,13,10,42,150,31,12,8,66,52,5,48,12,14,3,9,1,4,7,3,3,3,2,14,4,28,16,24,21,28,16,16,13,6,6,4,4,5,3,6,4,3,1,13,5,5,3,5,1,1,1,22];
 var TZ="America/Los_Angeles";
-var CLAUDE_PAGE="https://claude.ai/artifact/QGZkWAeMCzsd1r3LugcgET";
 var ACCENT={mountain:"#6f8fd0",sea:"#4fa3c7",road:"#c98aa0",light:"#e6cf7a",flame:"#e28a34",scroll:"#b9a27c",city:"#8a92d6",desert:"#d39a6a",garden:"#5fb59a",throne:"#aa84d2"};
 var HL=["gold","blue","green","rose","violet"];
 var HLC={gold:"#c9a24a",blue:"#6e96e6",green:"#5fb59a",rose:"#d67896",violet:"#aa84d2"};
@@ -167,8 +166,7 @@ function renderToday(){
   var doneToday=lastLog&&lastLog.date===today;
   if(doneToday){var dr=reading(lastLog.idx);
     add(app,h("div",{class:"card",style:"border-left:5px solid var(--ok)"},h("div",{class:"note ok",text:"Today's reading is done: "+dr.ref+"."}),
-      h("div",{class:"row"},h("button",{class:"btn small plain",onclick:undo,text:"Undo"}),h("a",{class:"btn small ghost",href:CLAUDE_PAGE,target:"_blank",rel:"noopener",text:"Mark it on the Claude page too"}),h("a",{class:"btn small plain",href:"#/c/"+lastLog.idx,text:"Its commentary"})),
-      h("div",{class:"note",text:"The morning email follows the Claude page, so mark it there as well to keep tomorrow's email in step."})))}
+      h("div",{class:"row"},h("button",{class:"btn small plain",onclick:undo,text:"Undo"}),h("a",{class:"btn small plain",href:"#/c/"+lastLog.idx,text:"Its commentary"}))))}
   if(!c){add(app,h("div",{class:"card reading"},h("h2",{text:"You have read the entire Bible"}),h("p",{class:"sub",text:"Every one of the 516 readings is complete."})));add(app,gauges(st,null,p));return}
   add(app,h("section",{class:"card reading","aria-label":"Today's reading"},
     h("div",{class:"sub",text:"Reading "+c.sectionNo+" of "+c.sectionCount+" in "+c.book+(c.bookStart?" · a new book begins":"")}),
@@ -194,7 +192,7 @@ function showCommentary(box,idx,isToday){
   load.then(function(){return getComm(idx)}).then(function(C){box.textContent="";box.appendChild(commentaryView(C,r))}).catch(function(){
     box.textContent="";
     box.appendChild(h("div",{class:"card"},h("h3",{text:"Commentary"}),h("p",{class:"note",text:navigator.onLine?
-      (isToday?"Today's commentary isn't published yet. It is written each morning with your email; check back after it arrives.":"No commentary was published for this reading."):
+      (isToday?"Commentary for this reading isn't published yet. New commentary is added each morning; check back later.":"No commentary was published for this reading."):
       "You're offline and this commentary hasn't been saved on this phone yet. Open the app once while online and it will be kept for offline use."})))})}
 
 function commentaryView(C,r){
@@ -563,8 +561,8 @@ function renderMore(){
     h("div",{class:"row"},h("button",{class:"btn gold",onclick:exportBackup,text:"Back up to a file"}),h("button",{class:"btn plain",onclick:importBackup,text:"Restore from a file"}))));
   // Progress
   add(app,h("section",{class:"card"},h("h3",{text:"Progress"}),
-    h("p",{class:"note",style:"margin:0",text:"The morning email follows your Claude progress page. If the app and the email drift apart, set the app's place here, or mark the reading on the Claude page."}),
-    h("div",{class:"row"},h("a",{class:"btn small plain",href:"#setup=",onclick:function(e){e.preventDefault();renderSetup("")},text:"Change current reading"}),h("a",{class:"btn small ghost",href:CLAUDE_PAGE,target:"_blank",rel:"noopener",text:"Claude progress page ↗"}))));
+    h("p",{class:"note",style:"margin:0",text:"Your progress lives only on this phone. Back it up now and then, and use this if you ever need to set your place by hand."}),
+    h("div",{class:"row"},h("a",{class:"btn small plain",href:"#setup=",onclick:function(e){e.preventDefault();renderSetup("")},text:"Change current reading"}))));
   // Storage + about
   var stor=h("p",{class:"note",style:"margin:0"});
   if(navigator.storage&&navigator.storage.estimate)navigator.storage.estimate().then(function(e){stor.textContent="Using "+(e.usage/1048576).toFixed(1)+" MB on this phone."+(e.quota?" ":"")});
