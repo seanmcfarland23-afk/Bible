@@ -14,6 +14,14 @@ var KEY="bibleapp.v1";
 
 // ---------- Small helpers ----------
 function $(s,r){return (r||document).querySelector(s)}
+// Number ranges (Matthew 1–2, 3:1–12) are shown with a plain hyphen: Arial draws the
+// en dash so wide it reads as an em dash on the phone. Prose dashes are left alone.
+var RANGE=/(\d)[\u2013\u2014](?=\d)/g;
+function fixRanges(root){if(!root)return;
+  if(root.nodeType===3){if(RANGE.test(root.data)){RANGE.lastIndex=0;root.data=root.data.replace(RANGE,"$1-")}RANGE.lastIndex=0;return}
+  var tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),n;while((n=tw.nextNode()))fixRanges(n)}
+if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="characterData")fixRanges(m.target);else m.addedNodes.forEach(fixRanges)})})
+  .observe(document.documentElement,{childList:true,subtree:true,characterData:true});
 function h(tag,attrs){var el=document.createElement(tag),i,k;attrs=attrs||{};
   for(k in attrs){var v=attrs[k];if(v==null||v===false)continue;
     if(k==="class")el.className=v;else if(k==="text")el.textContent=v;else if(k==="html")el.innerHTML=v;
@@ -176,7 +184,10 @@ function renderToday(){
       h("button",{class:"btn ghost",onclick:function(){listenChoice(c.idx)},text:"Listen"}),
       h("a",{class:"btn plain",href:c.esvUrl,target:"_blank",rel:"noopener",text:"ESV"})),
     h("div",{class:"row"},h("button",{class:"btn gold",disabled:doneToday&&false,onclick:markComplete,text:"Mark complete"}),h("a",{class:"btn small plain",href:"#/notes/"+c.idx,text:"Notes for this reading"}))));
-  var commBox=h("div",{});add(app,commBox);
+  var commBox=h("div",{id:"todayComm"}),shut=!!S.settings.commShut;commBox.hidden=shut;
+  var tog=h("button",{class:"collapser","aria-expanded":String(!shut),"aria-controls":"todayComm"},h("span",{text:"Today's commentary"}),h("span",{class:"chev","aria-hidden":"true",text:"▾"}));
+  tog.onclick=function(){shut=!shut;commBox.hidden=shut;tog.setAttribute("aria-expanded",String(!shut));S.settings.commShut=shut;save();if(shut)tog.scrollIntoView({block:"nearest"})};
+  add(app,tog);add(app,commBox);
   showCommentary(commBox,c.idx,true);
   add(app,gauges(st,c,p));
   var past=(p.log||[]).slice(-5).reverse();
@@ -382,9 +393,19 @@ var SP={q:[],i:0,on:false,paused:false,label:"",sleepAt:0,sleepT:null,bar:null,o
 var synth=window.speechSynthesis;
 function voices(){return synth?synth.getVoices().filter(function(v){return /^en/i.test(v.lang)}):[]}
 function pickVoice(){var vs=voices(),want=S.settings.voice;return vs.find(function(v){return v.voiceURI===want})||vs.find(function(v){return /en-US/.test(v.lang)&&/Enhanced|Premium/.test(v.name)})||vs.find(function(v){return /en-US/.test(v.lang)})||vs[0]||null}
+// iPhone mutes the built-in voice when the ring/silent switch is on. Playing a silent
+// media track alongside it (and asking for the "playback" audio session where Safari
+// supports it) moves speech onto the media channel, which the switch doesn't mute.
+var KEEP=null;
+function silentWav(){var n=8000,b=new Uint8Array(44+n),d=new DataView(b.buffer),w=function(o,t){for(var i=0;i<t.length;i++)b[o+i]=t.charCodeAt(i)};
+  w(0,"RIFF");d.setUint32(4,36+n,true);w(8,"WAVEfmt ");d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,8000,true);d.setUint32(28,8000,true);d.setUint16(32,1,true);d.setUint16(34,8,true);w(36,"data");d.setUint32(40,n,true);
+  for(var i=44;i<b.length;i++)b[i]=128;return URL.createObjectURL(new Blob([b],{type:"audio/wav"}))}
+function mediaChannelOn(){try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+  try{if(!KEEP){KEEP=new Audio(silentWav());KEEP.loop=true;KEEP.setAttribute("playsinline","")}var pr=KEEP.play();if(pr&&pr.catch)pr.catch(function(){})}catch(e){}}
+function mediaChannelOff(){try{if(KEEP)KEEP.pause()}catch(e){}try{if(navigator.audioSession)navigator.audioSession.type="auto"}catch(e){}}
 function speakQueue(items,label){
   if(!synth){toast("This browser has no built-in voice.");return}
-  if(window.Recorded)Recorded.stop();stopSpeech();SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
+  if(window.Recorded)Recorded.stop();stopSpeech();mediaChannelOn();SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
 function speakNext(){
   if(!SP.on)return;
   if(SP.i>=SP.q.length){stopSpeech();return}
@@ -397,8 +418,8 @@ function speakNext(){
   u.onend=function(){if(SP.on&&!SP.paused&&SP.cur===u){SP.i++;speakNext()}};
   u.onerror=function(e){if(SP.on&&!SP.paused&&SP.cur===u&&e.error!=="interrupted"&&e.error!=="canceled"){SP.i++;speakNext()}};
   SP.cur=u;synth.speak(u);updatePlayer()}
-function pauseSpeech(){if(!SP.on)return;if(SP.paused){SP.paused=false;speakNext()}else{SP.paused=true;SP.cur=null;synth.cancel()}updatePlayer()}
-function stopSpeech(){SP.on=false;SP.paused=false;SP.cur=null;if(synth)synth.cancel();clearTimeout(SP.sleepT);SP.sleepAt=0;document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});hidePlayer()}
+function pauseSpeech(){if(!SP.on)return;if(SP.paused){SP.paused=false;mediaChannelOn();speakNext()}else{SP.paused=true;SP.cur=null;synth.cancel()}updatePlayer()}
+function stopSpeech(){mediaChannelOff();SP.on=false;SP.paused=false;SP.cur=null;if(synth)synth.cancel();clearTimeout(SP.sleepT);SP.sleepAt=0;document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});hidePlayer()}
 function skip(n){if(!SP.on)return;SP.i=Math.max(0,Math.min(SP.q.length-1,SP.i+n));SP.paused=false;SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
 function showPlayer(){if(SP.bar)SP.bar.remove();
   var rate=h("select",{"aria-label":"Speed"},[0.75,0.9,1,1.1,1.25,1.5,1.75,2].map(function(r){return h("option",{value:r,text:r+"×"})}));rate.value=String(S.settings.rate||1);
@@ -462,12 +483,15 @@ function renderNotes(){
   if(S.progress)ids[S.progress.idx]=1;
   var list=Object.keys(ids).map(Number).sort(function(a,b){return a-b});
   add(app,h("p",{class:"note",text:"A notes page for each reading: your verse notes, highlights, a note on the whole reading and your journal answer."}));
+  var pick=h("select",{class:"f","aria-label":"Open any reading's notes"});PLAN.sections.forEach(function(s,i){pick.appendChild(h("option",{value:i,text:(i+1)+". "+s.ref}))});
+  if(S.progress)pick.value=String(S.progress.idx);
+  pick.onchange=function(){go("#/notes/"+pick.value)};
+  add(app,h("div",{class:"card"},h("h3",{text:"Open any reading's notes"}),pick));
   add(app,h("div",{class:"list"},list.map(function(i){var r=reading(i),inR=rangeKeys(i);
     var n=Object.keys(S.notes).filter(inR).length,hl=Object.keys(S.hl).filter(inR).length;
     var bits=[];if(n)bits.push(n+" note"+(n>1?"s":""));if(hl)bits.push(hl+" highlight"+(hl>1?"s":""));if(S.rnotes[i])bits.push("reading note");if(S.journal[i])bits.push("journal");
     return h("a",{href:"#/notes/"+i},h("span",{},r.ref,h("div",{class:"m",text:bits.join(" · ")||"Nothing yet"})),h("span",{class:"r",text:"#"+(i+1)}))})));
-  var pick=h("select",{class:"f"});PLAN.sections.forEach(function(s,i){pick.appendChild(h("option",{value:i,text:(i+1)+". "+s.ref}))});
-  add(app,h("div",{class:"card"},h("h3",{text:"Open any reading's notes"}),pick,h("button",{class:"btn small plain",onclick:function(){go("#/notes/"+pick.value)},text:"Open"})))}
+}
 function renderReadingNotes(idx){
   if(isNaN(idx)||idx<0||idx>515)return renderNotes();
   var r=reading(idx),inR=rangeKeys(idx);
