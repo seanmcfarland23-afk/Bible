@@ -175,7 +175,7 @@ function renderToday(){
     h("h2",{text:c.ref}),h("div",{class:"title",text:c.title}),
     h("div",{class:"sub num",text:"About "+fmt(c.words)+" words · roughly "+c.minutes+" minutes"}),
     h("div",{class:"row"},h("a",{class:"btn gold",href:"#/read/"+c.idx,html:icon("bible").replace('<svg','<svg style="width:20px;height:20px;stroke:#1a1405;fill:none;stroke-width:1.8"')+" Read"}),
-      h("button",{class:"btn ghost",onclick:function(){listenReading(c.idx)},text:"Listen"}),
+      h("button",{class:"btn ghost",onclick:function(){listenChoice(c.idx)},text:"Listen"}),
       h("a",{class:"btn plain",href:c.esvUrl,target:"_blank",rel:"noopener",text:"ESV"})),
     h("div",{class:"row"},h("button",{class:"btn gold",disabled:doneToday&&false,onclick:markComplete,text:"Mark complete"}),h("a",{class:"btn small plain",href:"#/notes/"+c.idx,text:"Notes for this reading"}))));
   var commBox=h("div",{});add(app,commBox);
@@ -293,7 +293,7 @@ function renderReader(o){
   trSel.onchange=function(){S.settings.tr=trSel.value;save();render()};
   var bar=h("div",{class:"rbar"},bookSel,chSel,h("span",{class:"grow"}),trSel,
     h("button",{class:"icon","aria-label":"Compare translations",onclick:compareSheet,html:icon("cols")}),
-    h("button",{class:"icon","aria-label":"Listen",onclick:function(){listenFrom(null)},html:icon("speaker")}));
+    h("button",{class:"icon","aria-label":"Listen",onclick:function(){listenChoice(null)},html:icon("speaker")}));
   add(app,bar);
   var head=h("div",{});
   if(rIdx!=null){var r2=reading(rIdx);add(head,h("div",{class:"card reading",style:"margin-top:4px"},h("div",{class:"sub",text:"Reading "+(rIdx+1)+" of 516"+(S.progress&&S.progress.idx===rIdx?" · today":"")}),h("h2",{text:r2.ref}),h("div",{class:"title",text:r2.title}),
@@ -386,7 +386,7 @@ function voices(){return synth?synth.getVoices().filter(function(v){return /^en/
 function pickVoice(){var vs=voices(),want=S.settings.voice;return vs.find(function(v){return v.voiceURI===want})||vs.find(function(v){return /en-US/.test(v.lang)&&/Enhanced|Premium/.test(v.name)})||vs.find(function(v){return /en-US/.test(v.lang)})||vs[0]||null}
 function speakQueue(items,label){
   if(!synth){toast("This browser has no built-in voice.");return}
-  stopSpeech();SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
+  if(window.Recorded)Recorded.stop();stopSpeech();SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
 function speakNext(){
   if(!SP.on)return;
   if(SP.i>=SP.q.length){stopSpeech();return}
@@ -424,6 +424,15 @@ function listenFrom(startKey){
     speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);SP.i=start;if(start){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
   }).catch(function(){toast("That text isn't saved offline yet.")})}
 function listenReading(idx){go("#/read/"+idx);setTimeout(function(){listenFrom(null)},400)}
+function listenChoice(idx){
+  var st=readerState,b,c1,c2,label;
+  if(idx!=null){var r=reading(idx);b=r.canon;c1=r.ch1;c2=r.ch2;label=r.ref}else{b=st.canon;c1=st.ch;c2=st.ch2;label=CANON[b-1]+" "+c1+(c2>c1?"–"+c2:"")}
+  var tr=trAvail(S.settings.tr,b)?S.settings.tr:"BSB";
+  openSheet(h("h3",{text:"Listen to "+label}),
+    h("button",{class:"btn gold",onclick:function(){closeSheet();if(window.Recorded)Recorded.playRange(b,c1,c2,label)},text:"Recorded narration (BSB)"}),
+    h("div",{class:"note",text:"Barry Hays reads the Berean Standard Bible. Streams online, or plays offline once the book is saved under More."}),
+    h("button",{class:"btn plain",onclick:function(){closeSheet();if(idx!=null)listenReading(idx);else listenFrom(null)},text:"Phone's voice ("+TRMAP[tr].short+")"}),
+    h("div",{class:"note",text:"Works for any translation, fully offline. Follows along verse by verse."}))}
 function spoken(t){return t.replace(/[\[\]¶]/g,"").replace(/--/g," – ")}
 function listenCommentary(page,r){var q=[];page.querySelectorAll("p,h3,.pull,li").forEach(function(el){if(el.closest(".row"))return;var t=el.textContent.trim();if(t&&!/^Commentary refers to/.test(t))q.push({t:t,pos:"Commentary"})});speakQueue(q,"Commentary · "+r.ref)}
 if(synth&&synth.onvoiceschanged!==undefined)synth.onvoiceschanged=function(){};
@@ -545,6 +554,7 @@ function renderMore(){
     row.dataset.code=t.code;lib.appendChild(row);trStatus(t.code,st,pg)});
   var commN=COMM_INDEX?Object.keys(COMM_INDEX.readings||{}).length:0;
   add(app,h("p",{class:"note",text:"Daily commentary: "+commN+" reading"+(commN===1?"":"s")+" published; each is kept on this phone after the app sees it online."}));
+  if(window.Recorded)add(app,window.Recorded.moreSection());
   if(window.Study&&window.Study.moreSection)add(app,window.Study.moreSection());
   // Backup
   add(app,h("section",{class:"card"},h("h3",{text:"Backup and restore"}),
@@ -560,7 +570,7 @@ function renderMore(){
   if(navigator.storage&&navigator.storage.estimate)navigator.storage.estimate().then(function(e){stor.textContent="Using "+(e.usage/1048576).toFixed(1)+" MB on this phone."+(e.quota?" ":"")});
   if(navigator.storage&&navigator.storage.persisted)navigator.storage.persisted().then(function(p){stor.textContent+=p?" Storage is marked persistent.":""});
   add(app,h("section",{class:"card"},h("h3",{text:"About"}),stor,
-    h("p",{class:"note",style:"margin:0",text:"Bible texts are public domain: "+TRS.map(function(t){return t.name+" ("+t.year+")"}).join(", ")+". Weymouth from Project Gutenberg. Brenton via eBible.org. Cross-reference and study data credits appear with the study tools."}),
+    h("p",{class:"note",style:"margin:0",text:"Bible texts are public domain: "+TRS.map(function(t){return t.name+" ("+t.year+")"}).join(", ")+". Weymouth from Project Gutenberg; Brenton via eBible.org. Greek and Hebrew words and lexicons: STEPBible.org, Tyndale House Cambridge (CC BY 4.0), with Strong\u2019s dictionary via Open Scriptures. Cross-references: OpenBible.info (CC BY). Classic commentaries are public domain, from CrossWire SWORD modules and HelloAO; Chrysostom excerpts from the NEUU commentaries dataset (CC BY 4.0)."}),
     h("p",{class:"note",style:"margin:0",text:"The ESV is not included (it is under copyright); each reading links to esv.org."}),
     h("p",{class:"note",style:"margin:0",text:"Version "+(window.APP_VERSION||"")})))}
 function applyFont(){document.documentElement.style.setProperty("--fs",S.settings.fs+"px")}
