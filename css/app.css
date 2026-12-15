@@ -5,7 +5,10 @@ html,body{margin:0;background:var(--deep);color:var(--ivory);font-family:var(--f
 /* App frame: the tab bar is part of the layout and only <main> scrolls. This avoids
    iPhone Home Screen bugs with fixed bars lifting on short pages. */
 html,body{height:100%;overflow:hidden}
-body{display:flex;flex-direction:column;height:100vh;height:100dvh}
+/* --app-h is set from the real screen size (index.html): in Home Screen mode iPhone can
+   report a viewport shorter than the screen, which left a band under the tab bar. */
+html{height:var(--app-h,100dvh)}
+body{display:flex;flex-direction:column;height:var(--app-h,100dvh)}
 main{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;
   padding:var(--safe-t) max(16px,calc((100% - 860px) / 2)) 32px;display:flex;flex-direction:column;gap:18px}
 main>*{flex-shrink:0}
