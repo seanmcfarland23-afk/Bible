@@ -1,0 +1,13 @@
+[
+ {"code":"BSB","name":"Berean Standard Bible","short":"BSB","year":"2023","books":"all","note":"Dedicated to the public domain (2023)."},
+ {"code":"WEB","name":"World English Bible","short":"WEB","year":"2020","books":"all","note":"Public domain. Uses the name Yahweh in the Old Testament."},
+ {"code":"KJV","name":"King James Version","short":"KJV","year":"1769","books":"all","note":"Public domain outside the UK (Oxford 1769 text)."},
+ {"code":"ASV","name":"American Standard Version","short":"ASV","year":"1901","books":"all","note":"Public domain."},
+ {"code":"YLT","name":"Young's Literal Translation","short":"YLT","year":"1898","books":"all","note":"Public domain. Very literal; keeps Hebrew and Greek tenses."},
+ {"code":"DBY","name":"Darby Translation","short":"Darby","year":"1890","books":"all","note":"Public domain."},
+ {"code":"DRA","name":"Douay-Rheims (Challoner)","short":"Douay","year":"1752","books":"all","note":"Public domain. Psalms follow the Latin Vulgate numbering (most psalms are one lower than in English Bibles); the app matches them for you. Books outside the 66 are not included."},
+ {"code":"GNV","name":"Geneva Bible","short":"Geneva","year":"1599","books":"all","note":"Public domain. Original spelling."},
+ {"code":"JPS","name":"JPS Tanakh","short":"JPS","year":"1917","books":"ot","note":"Public domain. Hebrew chapter and verse numbering (for example Malachi has three chapters, Joel four). This copy had replaced the divine names; the app restores the 1917 wording (the LORD, God)."},
+ {"code":"LXX","name":"Brenton's Septuagint","short":"Brenton","year":"1851","books":"ot","note":"Public domain. Translated from the Greek Old Testament, placed on English verse numbers; verses absent from the Greek are left blank."},
+ {"code":"WMTH","name":"Weymouth New Testament","short":"Weymouth","year":"1912","books":"nt","note":"Public domain (3rd edition)."}
+]
