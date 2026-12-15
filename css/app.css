@@ -149,3 +149,10 @@ mark{background:rgba(240,217,150,.35);color:inherit}
 .collapser .chev{font-size:18px;letter-spacing:0;transition:transform .2s}
 .collapser[aria-expanded=false]{margin-bottom:0}
 .collapser[aria-expanded=false] .chev{transform:rotate(-90deg)}
+
+/* Today: dismissible "done" note and the get-ahead card */
+.card.done{position:relative;padding-right:48px}
+.dismiss{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:18px;border:0;background:transparent;color:var(--mute);font-size:18px;line-height:36px;cursor:pointer}
+.dismiss:hover,.dismiss:focus-visible{background:var(--deep);color:var(--ivory)}
+.card.reading.ahead{border-left-style:dashed}
+.ahead-tag{display:inline-block;align-self:flex-start;background:var(--deep);color:var(--pale);border:1px solid var(--gold);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}

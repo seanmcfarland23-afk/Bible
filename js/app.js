@@ -172,20 +172,27 @@ function renderToday(){
   add(app,hero(c,c?(c.testament==="NT"?"New Testament":"Old Testament")+" · Book "+c.bookNo+" of 66":"All 66 books"));
   var lastLog=p.log&&p.log.length?p.log[p.log.length-1]:null;
   var doneToday=lastLog&&lastLog.date===today;
-  if(doneToday){var dr=reading(lastLog.idx);
-    add(app,h("div",{class:"card",style:"border-left:5px solid var(--ok)"},h("div",{class:"note ok",text:"Today's reading is done: "+dr.ref+"."}),
-      h("div",{class:"row"},h("button",{class:"btn small plain",onclick:undo,text:"Undo"}),h("a",{class:"btn small plain",href:"#/c/"+lastLog.idx,text:"Its commentary"}))))}
+  var todayDone=(p.log||[]).filter(function(l){return l.date===today});
+  // Once today's reading is marked, the card below offers tomorrow's as a way to get ahead.
+  // The "done" note can be dismissed; the reading stays under Past readings.
+  if(doneToday&&S.settings.doneHidden!==lastLog.at){var dr=reading(lastLog.idx),doneCard;
+    doneCard=h("div",{class:"card done",style:"border-left:5px solid var(--ok)"},
+      h("button",{class:"dismiss","aria-label":"Dismiss",title:"Dismiss",onclick:function(){S.settings.doneHidden=lastLog.at;save();doneCard.remove()},text:"✕"}),
+      h("div",{class:"note ok",text:todayDone.length>1?"Done today: "+todayDone.map(function(l){return reading(l.idx).ref}).join(", ")+". You're "+(todayDone.length-1)+" reading"+(todayDone.length>2?"s":"")+" ahead.":"Today's reading is done: "+dr.ref+"."}),
+      h("div",{class:"row"},h("button",{class:"btn small plain",onclick:undo,text:"Undo"}),h("a",{class:"btn small plain",href:"#/c/"+lastLog.idx,text:"Its commentary"})));
+    add(app,doneCard)}
   if(!c){add(app,h("div",{class:"card reading"},h("h2",{text:"You have read the entire Bible"}),h("p",{class:"sub",text:"Every one of the 516 readings is complete."})));add(app,gauges(st,null,p));return}
-  add(app,h("section",{class:"card reading","aria-label":"Today's reading"},
+  add(app,h("section",{class:"card reading"+(doneToday?" ahead":""),"aria-label":doneToday?"Get ahead: tomorrow's reading":"Today's reading"},
+    doneToday?h("div",{class:"ahead-tag",text:todayDone.length>1?"Get ahead · next reading":"Get ahead · tomorrow's reading"}):null,
     h("div",{class:"sub",text:"Reading "+c.sectionNo+" of "+c.sectionCount+" in "+c.book+(c.bookStart?" · a new book begins":"")}),
     h("h2",{text:c.ref}),h("div",{class:"title",text:c.title}),
     h("div",{class:"sub num",text:"About "+fmt(c.words)+" words · roughly "+c.minutes+" minutes"}),
     h("div",{class:"row"},h("a",{class:"btn gold",href:"#/read/"+c.idx,html:icon("bible").replace('<svg','<svg style="width:20px;height:20px;stroke:#1a1405;fill:none;stroke-width:1.8"')+" Read"}),
       h("button",{class:"btn ghost",onclick:function(){listenChoice(c.idx)},text:"Listen"}),
       h("a",{class:"btn plain",href:c.esvUrl,target:"_blank",rel:"noopener",text:"ESV"})),
-    h("div",{class:"row"},h("button",{class:"btn gold",disabled:doneToday&&false,onclick:markComplete,text:"Mark complete"}),h("a",{class:"btn small plain",href:"#/notes/"+c.idx,text:"Notes for this reading"}))));
+    h("div",{class:"row"},h("button",{class:"btn gold",onclick:markComplete,text:doneToday?"Mark complete early":"Mark complete"}),h("a",{class:"btn small plain",href:"#/notes/"+c.idx,text:"Notes for this reading"}))));
   var commBox=h("div",{id:"todayComm"}),shut=!!S.settings.commShut;commBox.hidden=shut;
-  var tog=h("button",{class:"collapser","aria-expanded":String(!shut),"aria-controls":"todayComm"},h("span",{text:"Today's commentary"}),h("span",{class:"chev","aria-hidden":"true",text:"▾"}));
+  var tog=h("button",{class:"collapser","aria-expanded":String(!shut),"aria-controls":"todayComm"},h("span",{text:doneToday?(todayDone.length>1?"Next reading's commentary":"Tomorrow's commentary"):"Today's commentary"}),h("span",{class:"chev","aria-hidden":"true",text:"▾"}));
   tog.onclick=function(){shut=!shut;commBox.hidden=shut;tog.setAttribute("aria-expanded",String(!shut));S.settings.commShut=shut;save();if(shut)tog.scrollIntoView({block:"nearest"})};
   add(app,tog);add(app,commBox);
   showCommentary(commBox,c.idx,true);
