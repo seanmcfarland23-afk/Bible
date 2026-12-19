@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.6",
+	"Category": "",
+	"Description": "Rimehold: Last Vigil - an original first-person wave-survival game.",
+	"Modules": [
+		{
+			"Name": "Rimehold",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
