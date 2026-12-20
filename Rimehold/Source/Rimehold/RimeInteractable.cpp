@@ -22,7 +22,14 @@ void ARimeInteractable::Setup(ARimeGameMode* InGameMode, ERimeInteractKind InKin
 	Param = InParam;
 	Mesh->SetStaticMesh(GameMode->CubeMesh);
 	SetActorScale3D(Size / 100.f);
-	GameMode->Tint(Mesh, Kind == ERimeInteractKind::Forge ? Color * 3.f : Color);
+	if (Kind == ERimeInteractKind::Forge)
+	{
+		GameMode->TintGlow(Mesh, Color * 3.f);
+	}
+	else
+	{
+		GameMode->Tint(Mesh, Color);
+	}
 }
 
 int32 ARimeInteractable::PriceFor(const ARimePlayer* Player) const
@@ -41,9 +48,15 @@ FString ARimeInteractable::GetPrompt(const ARimePlayer* Player) const
 	switch (Kind)
 	{
 	case ERimeInteractKind::WallBuy:
-		return Player->HasWeapon(Param)
-			? FString::Printf(TEXT("[E] %s ammo  -  %d"), RimeWeapon(Param).Name, Price)
-			: FString::Printf(TEXT("[E] Take the %s  -  %d"), RimeWeapon(Param).Name, Price);
+		if (!Player->HasWeapon(Param))
+		{
+			return FString::Printf(TEXT("[E] Take the %s  -  %d"), RimeWeapon(Param).Name, Price);
+		}
+		if (RimeWeapon(Param).AmmoMax > 0)
+		{
+			return FString::Printf(TEXT("[E] More %s  -  %d"), RimeWeapon(Param).AmmoName, Price);
+		}
+		return FString::Printf(TEXT("You already carry the %s"), RimeWeapon(Param).Name);
 	case ERimeInteractKind::Gate:
 		return FString::Printf(TEXT("[E] Break the ice seal  -  %d"), Price);
 	case ERimeInteractKind::Forge:
@@ -51,7 +64,7 @@ FString ARimeInteractable::GetPrompt(const ARimePlayer* Player) const
 			? FString::Printf(TEXT("[E] Rime Forge: temper your %s  -  %d"), RimeWeapon(Player->GetWeapon().Def).Name, Price)
 			: FString(TEXT("Rime Forge: this weapon is already tempered"));
 	case ERimeInteractKind::AmmoCache:
-		return FString::Printf(TEXT("[E] Ammo cache: refill held weapon  -  %d"), Price);
+		return FString::Printf(TEXT("[E] Quiver cache: refill arrows and bolts  -  %d"), Price);
 	}
 	return FString();
 }
@@ -63,34 +76,52 @@ void ARimeInteractable::Interact(ARimePlayer* Player)
 		return;
 	}
 	const int32 Price = PriceFor(Player);
+	bool bDone = false;
 	switch (Kind)
 	{
 	case ERimeInteractKind::WallBuy:
-		if (Player->SpendPoints(Price))
+		if (Player->HasWeapon(Param))
 		{
-			if (Player->HasWeapon(Param)) Player->RefillWeapon(Param);
-			else Player->GiveWeapon(Param);
+			if (RimeWeapon(Param).AmmoMax > 0 && Player->SpendPoints(Price))
+			{
+				Player->RefillWeapon(Param);
+				bDone = true;
+			}
+		}
+		else if (Player->SpendPoints(Price))
+		{
+			Player->GiveWeapon(Param);
+			bDone = true;
 		}
 		break;
 	case ERimeInteractKind::Gate:
 		if (Player->SpendPoints(Price))
 		{
+			GameMode->PlaySfx(ERimeSfx::GateBreak, 1.f, 1.f);
+			GameMode->Burst(GetActorLocation(), FLinearColor(0.7f, 0.92f, 1.f), 30, 800.f, 26.f, 0.9f, 1100.f, false);
+			GameMode->Burst(GetActorLocation(), FLinearColor(3.f, 6.f, 9.f), 14, 500.f, 12.f, 0.6f);
 			GameMode->OpenWing((ERimeZone)Param);
 			GameMode->RemoveInteractable(this);
 			Destroy();
+			return;
 		}
 		break;
 	case ERimeInteractKind::Forge:
 		if (Player->CanForgeCurrent() && Player->SpendPoints(Price))
 		{
 			Player->ForgeCurrent();
+			GameMode->PlaySfx(ERimeSfx::Forge, 1.f, 1.f);
+			GameMode->Burst(GetActorLocation() + FVector(0, 0, 140.f), FLinearColor(3.f, 8.f, 10.f), 24, 600.f, 10.f, 0.9f, -200.f);
+			return;
 		}
 		break;
 	case ERimeInteractKind::AmmoCache:
-		if (Player->SpendPoints(Price))
+		if (Player->Points >= Price && Player->RefillAll())
 		{
-			Player->RefillCurrent();
+			Player->SpendPoints(Price);
+			bDone = true;
 		}
 		break;
 	}
+	GameMode->PlaySfx(bDone ? ERimeSfx::Buy : ERimeSfx::Deny, 0.9f, 1.f);
 }

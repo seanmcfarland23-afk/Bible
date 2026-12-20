@@ -44,7 +44,7 @@ void ARimeProjectile::Launch(ARimeGameMode* GameMode, const FVector& Dir, float 
 	if (GameMode)
 	{
 		Mesh->SetStaticMesh(GameMode->SphereMesh);
-		GameMode->Tint(Mesh, Color);
+		GameMode->TintGlow(Mesh, Color);
 	}
 	Movement->Velocity = Dir.GetSafeNormal() * Speed;
 }
@@ -53,7 +53,7 @@ void ARimeProjectile::OnOverlap(UPrimitiveComponent*, AActor* OtherActor, UPrimi
 {
 	if (ARimePlayer* Player = Cast<ARimePlayer>(OtherActor))
 	{
-		Player->ReceiveDamage(Damage);
+		Player->ReceiveHit(Damage, this, false);
 		Destroy();
 	}
 }

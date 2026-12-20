@@ -2,7 +2,10 @@
 #include "RimePlayer.h"
 #include "RimeEnemy.h"
 #include "RimeHUD.h"
+#include "RimeAudio.h"
+#include "RimeFX.h"
 #include "RimeInteractable.h"
+#include "RimeToon.h"
 
 #include "Components/ExponentialHeightFogComponent.h"
 #include "Components/LightComponent.h"
@@ -28,11 +31,13 @@ namespace
 	const float DoorHalf = 250.f;
 	const float DoorH = 600.f;
 
-	const FLinearColor IceStone(0.32f, 0.40f, 0.50f);
-	const FLinearColor DarkStone(0.14f, 0.16f, 0.21f);
-	const FLinearColor BoneStone(0.55f, 0.52f, 0.45f);
-	const FLinearColor ScorchStone(0.28f, 0.15f, 0.12f);
-	const FLinearColor BellStone(0.30f, 0.33f, 0.22f);
+	// A bold, saturated palette: each room reads as its own colour from across the map.
+	const FLinearColor IceStone(0.20f, 0.52f, 0.72f);
+	const FLinearColor DarkStone(0.20f, 0.17f, 0.42f);
+	const FLinearColor BoneStone(0.62f, 0.55f, 0.74f);
+	const FLinearColor ScorchStone(0.66f, 0.22f, 0.12f);
+	const FLinearColor BellStone(0.24f, 0.52f, 0.30f);
+	const FLinearColor SnowCap(0.92f, 0.96f, 1.00f);
 
 	// Door centre on the nave wall, and the normal pointing into the wing.
 	struct FDoor { FVector Center; FVector Normal; };
@@ -71,8 +76,15 @@ ARimeGameMode::ARimeGameMode()
 void ARimeGameMode::InitGame(const FString& MapName, const FString& Options, FString& ErrorMessage)
 {
 	Super::InitGame(MapName, Options, ErrorMessage);
+	GlowMaterial = RimeMakeGlowMaterial(this);
+	ToonMaterial = RimeMakeToonPostMaterial(this);
+	RimeBuildSfx(SfxPcm, SfxDuration);
+	SfxLastPlayed.Init(-10.f, SfxPcm.Num());
+
 	// Built here (before login) so the floor and PlayerStart exist when the pawn spawns.
 	BuildArena();
+	BuildDressing();
+	BuildSky();
 }
 
 // ---------------------------------------------------------------- building
@@ -89,11 +101,27 @@ UMaterialInstanceDynamic* ARimeGameMode::Tint(UStaticMeshComponent* Comp, const 
 	return M;
 }
 
-AStaticMeshActor* ARimeGameMode::AddBlock(const FVector& Center, const FVector& Size, const FLinearColor& Color, bool bCollide, UStaticMesh* Mesh)
+UMaterialInstanceDynamic* ARimeGameMode::TintGlow(UStaticMeshComponent* Comp, const FLinearColor& Color) const
+{
+	if (!GlowMaterial)
+	{
+		return Tint(Comp, Color);
+	}
+	if (!Comp)
+	{
+		return nullptr;
+	}
+	UMaterialInstanceDynamic* M = UMaterialInstanceDynamic::Create(GlowMaterial, Comp);
+	M->SetVectorParameterValue(TEXT("Color"), Color);
+	Comp->SetMaterial(0, M);
+	return M;
+}
+
+AStaticMeshActor* ARimeGameMode::AddBlock(const FVector& Center, const FVector& Size, const FLinearColor& Color, bool bCollide, UStaticMesh* Mesh, const FRotator& Rot, bool bGlow)
 {
 	FActorSpawnParameters SP;
 	SP.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
-	AStaticMeshActor* A = GetWorld()->SpawnActor<AStaticMeshActor>(AStaticMeshActor::StaticClass(), FTransform(Center), SP);
+	AStaticMeshActor* A = GetWorld()->SpawnActor<AStaticMeshActor>(AStaticMeshActor::StaticClass(), FTransform(Rot, Center), SP);
 	if (!A)
 	{
 		return nullptr;
@@ -102,40 +130,34 @@ AStaticMeshActor* ARimeGameMode::AddBlock(const FVector& Center, const FVector& 
 	C->SetMobility(EComponentMobility::Movable);
 	C->SetStaticMesh(Mesh ? Mesh : CubeMesh.Get());
 	C->SetCollisionProfileName(bCollide ? TEXT("BlockAll") : TEXT("NoCollision"));
+	if (!bCollide)
+	{
+		C->SetCastShadow(false);     // decoration never casts: keeps dynamic shadows cheap
+	}
 	A->SetActorScale3D(Size / 100.f);
-	Tint(C, Color);
+	if (bGlow)
+	{
+		TintGlow(C, Color);
+	}
+	else
+	{
+		Tint(C, Color);
+	}
 	return A;
 }
 
 void ARimeGameMode::WallX(float X, float Y0, float Y1, const FLinearColor& C)
 {
 	AddBlock(FVector(X, (Y0 + Y1) * 0.5f, WallH * 0.5f), FVector(WallT, Y1 - Y0, WallH), C);
+	AddBlock(FVector(X, (Y0 + Y1) * 0.5f, WallH + 14.f), FVector(WallT + 44.f, Y1 - Y0 + 20.f, 28.f), SnowCap, false);
+	AddBlock(FVector(X, (Y0 + Y1) * 0.5f, 35.f), FVector(WallT + 24.f, Y1 - Y0, 70.f), C * 0.45f, false);
 }
 
 void ARimeGameMode::WallY(float Y, float X0, float X1, const FLinearColor& C)
 {
 	AddBlock(FVector((X0 + X1) * 0.5f, Y, WallH * 0.5f), FVector(X1 - X0, WallT, WallH), C);
-}
-
-void ARimeGameMode::AddLamp(const FVector& Where, const FLinearColor& Color, float Intensity, float Radius)
-{
-	APointLight* L = GetWorld()->SpawnActor<APointLight>(APointLight::StaticClass(), FTransform(Where));
-	if (!L)
-	{
-		return;
-	}
-	if (UPointLightComponent* PL = Cast<UPointLightComponent>(L->GetLightComponent()))
-	{
-		PL->SetMobility(EComponentMobility::Movable);
-		PL->SetIntensityUnits(ELightUnits::Unitless);
-		PL->SetIntensity(Intensity);
-		PL->SetAttenuationRadius(Radius);
-		PL->SetLightColor(Color);
-		PL->SetCastShadows(false);
-	}
-	// Brazier body under the light.
-	AddBlock(FVector(Where.X, Where.Y, 60.f), FVector(70.f, 70.f, 120.f), DarkStone, true, CylinderMesh);
-	AddBlock(FVector(Where.X, Where.Y, 140.f), FVector(50.f), Color * 3.f, false, SphereMesh);
+	AddBlock(FVector((X0 + X1) * 0.5f, Y, WallH + 14.f), FVector(X1 - X0 + 20.f, WallT + 44.f, 28.f), SnowCap, false);
+	AddBlock(FVector((X0 + X1) * 0.5f, Y, 35.f), FVector(X1 - X0, WallT + 24.f, 70.f), C * 0.45f, false);
 }
 
 ARimeInteractable* ARimeGameMode::AddInteractable(ERimeInteractKind Kind, int32 Cost, int32 Param, const FVector& Center, const FVector& Size, const FLinearColor& Color)
@@ -159,7 +181,7 @@ void ARimeGameMode::BuildArena()
 	const float H = NaveHalf;
 
 	// Floor: one slab under everything.
-	AddBlock(FVector(1000.f, 0.f, -50.f), FVector(9000.f, 10000.f, 100.f), FLinearColor(0.20f, 0.26f, 0.34f));
+	AddBlock(FVector(1000.f, 0.f, -50.f), FVector(9000.f, 10000.f, 100.f), FLinearColor(0.30f, 0.38f, 0.52f));
 
 	// --- The Nave (start room) ---
 	WallX(-H, -H, H, IceStone);                       // solid south wall
@@ -203,38 +225,6 @@ void ARimeGameMode::BuildArena()
 	AddBlock(FVector(3300.f, -800.f, WallH * 0.5f), FVector(180.f, 180.f, WallH), DarkStone);
 	AddBlock(FVector(3300.f, 800.f, WallH * 0.5f), FVector(180.f, 180.f, WallH), DarkStone);
 
-	// --- Lighting: open-topped glacier crevasse, cold moonlight plus braziers ---
-	if (ADirectionalLight* Moon = World->SpawnActor<ADirectionalLight>(ADirectionalLight::StaticClass(), FTransform(FRotator(-55.f, 35.f, 0.f))))
-	{
-		Moon->GetLightComponent()->SetMobility(EComponentMobility::Movable);
-		Moon->GetLightComponent()->SetIntensity(2.5f);
-		Moon->GetLightComponent()->SetLightColor(FLinearColor(0.60f, 0.75f, 1.00f));
-	}
-	if (ADirectionalLight* Fill = World->SpawnActor<ADirectionalLight>(ADirectionalLight::StaticClass(), FTransform(FRotator(-40.f, 215.f, 0.f))))
-	{
-		Fill->GetLightComponent()->SetMobility(EComponentMobility::Movable);
-		Fill->GetLightComponent()->SetIntensity(0.8f);
-		Fill->GetLightComponent()->SetLightColor(FLinearColor(0.45f, 0.55f, 0.80f));
-		Fill->GetLightComponent()->SetCastShadows(false);
-	}
-	if (AExponentialHeightFog* Fog = World->SpawnActor<AExponentialHeightFog>(AExponentialHeightFog::StaticClass(), FTransform(FVector(0.f, 0.f, 100.f))))
-	{
-		Fog->GetComponent()->SetMobility(EComponentMobility::Movable);
-		Fog->GetComponent()->SetFogDensity(0.035f);
-		Fog->GetComponent()->SetFogInscatteringColor(FLinearColor(0.20f, 0.32f, 0.48f));
-	}
-	const FLinearColor Cold(0.35f, 0.65f, 1.f), Warm(1.f, 0.45f, 0.12f), Sick(0.55f, 1.f, 0.35f), Pale(0.9f, 0.85f, 0.7f);
-	AddLamp(FVector(-1700.f, -1700.f, 260.f), Cold, 9000.f, 2200.f);
-	AddLamp(FVector(-1700.f, 1700.f, 260.f), Cold, 9000.f, 2200.f);
-	AddLamp(FVector(1700.f, -1700.f, 260.f), Cold, 9000.f, 2200.f);
-	AddLamp(FVector(1700.f, 1700.f, 260.f), Cold, 9000.f, 2200.f);
-	AddLamp(FVector(-1000.f, -4200.f, 260.f), Pale, 9000.f, 2200.f);
-	AddLamp(FVector(1000.f, -4200.f, 260.f), Pale, 9000.f, 2200.f);
-	AddLamp(FVector(-1000.f, 4200.f, 260.f), Warm, 12000.f, 2400.f);
-	AddLamp(FVector(1000.f, 4200.f, 260.f), Warm, 12000.f, 2400.f);
-	AddLamp(FVector(4600.f, -1200.f, 260.f), Sick, 9000.f, 2200.f);
-	AddLamp(FVector(4600.f, 1200.f, 260.f), Sick, 9000.f, 2200.f);
-
 	// --- Spawn points (breaches) ---
 	SpawnPoints[(int32)ERimeZone::Nave] = { FVector(-1650.f, -1300.f, 0.f), FVector(-1650.f, 1300.f, 0.f), FVector(1650.f, -1300.f, 0.f), FVector(1650.f, 1300.f, 0.f), FVector(-1700.f, 0.f, 0.f) };
 	SpawnPoints[(int32)ERimeZone::Ossuary] = { FVector(-900.f, -4100.f, 0.f), FVector(0.f, -3900.f, 0.f), FVector(900.f, -4100.f, 0.f) };
@@ -247,10 +237,12 @@ void ARimeGameMode::BuildArena()
 	AddInteractable(ERimeInteractKind::Gate, 1000, (int32)ERimeZone::Furnace, FVector(0.f, H, DoorH * 0.5f), FVector(DoorHalf * 2.f, 140.f, DoorH), GateCol);
 	AddInteractable(ERimeInteractKind::Gate, 1500, (int32)ERimeZone::Bellcourt, FVector(H, 0.f, DoorH * 0.5f), FVector(140.f, DoorHalf * 2.f, DoorH), GateCol);
 
+	// Bow in the start room; blade, crossbow and staff are each behind a seal.
 	AddInteractable(ERimeInteractKind::WallBuy, RimeWeapon(1).Cost, 1, FVector(-H + 80.f, -600.f, 150.f), FVector(60.f, 220.f, 110.f), RimeWeapon(1).Color);
 	AddInteractable(ERimeInteractKind::WallBuy, RimeWeapon(2).Cost, 2, FVector(0.f, -4400.f + 80.f, 150.f), FVector(220.f, 60.f, 110.f), RimeWeapon(2).Color);
 	AddInteractable(ERimeInteractKind::WallBuy, RimeWeapon(3).Cost, 3, FVector(0.f, 4400.f - 80.f, 150.f), FVector(220.f, 60.f, 110.f), RimeWeapon(3).Color);
-	AddInteractable(ERimeInteractKind::AmmoCache, 500, 0, FVector(-H + 110.f, 600.f, 60.f), FVector(120.f, 180.f, 120.f), FLinearColor(0.30f, 0.40f, 0.20f));
+	AddInteractable(ERimeInteractKind::WallBuy, RimeWeapon(4).Cost, 4, FVector(4800.f - 80.f, -700.f, 150.f), FVector(60.f, 220.f, 110.f), RimeWeapon(4).Color);
+	AddInteractable(ERimeInteractKind::AmmoCache, 500, 0, FVector(-H + 110.f, 600.f, 60.f), FVector(120.f, 180.f, 120.f), FLinearColor(0.55f, 0.35f, 0.15f));
 	AddInteractable(ERimeInteractKind::Forge, 5000, 0, FVector(4300.f, 0.f, 110.f), FVector(220.f, 320.f, 220.f), FLinearColor(0.50f, 0.90f, 1.00f));
 
 	// Player start: centre of the nave, on the dais, facing the Bellcourt gate.
@@ -330,6 +322,8 @@ void ARimeGameMode::StartWave()
 	SpawnTimer = 1.5f;
 	bBossPending = (Wave >= 5 && Wave % 5 == 0);
 	ShowBanner(bBossPending ? FString::Printf(TEXT("WAVE %d  -  something vast is waking"), Wave) : FString::Printf(TEXT("WAVE %d"), Wave));
+	PlaySfx(ERimeSfx::WaveHorn, 0.8f, 1.f);
+	PlaySfx(ERimeSfx::Bell, 0.45f, bBossPending ? 0.7f : 1.f);
 }
 
 ERimeEnemyKind ARimeGameMode::PickKind() const
@@ -414,12 +408,17 @@ void ARimeGameMode::OnEnemyKilled(ARimeEnemy* Enemy)
 void ARimeGameMode::OnPlayerDied()
 {
 	bGameOver = true;
+	PlaySfx(ERimeSfx::Bell, 0.8f, 0.5f);
 }
 
 void ARimeGameMode::Tick(float DeltaSeconds)
 {
 	Super::Tick(DeltaSeconds);
 	BannerTime = FMath::Max(BannerTime - DeltaSeconds, 0.f);
+	WorldTime += DeltaSeconds;
+	UpdateSky(DeltaSeconds);
+	UpdateProps(DeltaSeconds);
+	UpdateAudio(DeltaSeconds);
 	if (bGameOver)
 	{
 		return;
@@ -447,6 +446,7 @@ void ARimeGameMode::Tick(float DeltaSeconds)
 			if (Boss.IsValid())
 			{
 				ShowBanner(Boss->GetStats().Name, 5.f);
+				PlaySfx(ERimeSfx::BossRoar, 1.f, 1.f);
 			}
 			SpawnTimer = 2.f;
 		}
@@ -466,5 +466,6 @@ void ARimeGameMode::Tick(float DeltaSeconds)
 			P->AddPoints(100 + Wave * 25);
 		}
 		ShowBanner(FString::Printf(TEXT("Wave %d survived"), Wave), 3.f);
+		PlaySfx(ERimeSfx::Buy, 0.7f, 0.8f);
 	}
 }
