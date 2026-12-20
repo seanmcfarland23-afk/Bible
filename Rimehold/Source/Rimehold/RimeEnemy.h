@@ -32,7 +32,7 @@ public:
 private:
 	enum class EBossState : uint8 { None, SlamWindup, Charging };
 
-	UStaticMeshComponent* AddPart(UStaticMesh* Mesh, const FVector& RelLoc, const FVector& Size, const FLinearColor& Color);
+	UStaticMeshComponent* AddPart(UStaticMesh* PartMesh, const FVector& RelLoc, const FVector& Size, const FLinearColor& Color);
 	void BuildBody();
 	void MoveToward(const FVector& Goal);
 	void FaceToward(const FVector& Point);

@@ -54,11 +54,11 @@ void ARimeEnemy::Configure(ARimeGameMode* InGameMode, ERimeEnemyKind InKind, flo
 	BuildBody();
 }
 
-UStaticMeshComponent* ARimeEnemy::AddPart(UStaticMesh* Mesh, const FVector& RelLoc, const FVector& Size, const FLinearColor& Color)
+UStaticMeshComponent* ARimeEnemy::AddPart(UStaticMesh* PartMesh, const FVector& RelLoc, const FVector& Size, const FLinearColor& Color)
 {
 	UStaticMeshComponent* C = NewObject<UStaticMeshComponent>(this);
 	C->SetMobility(EComponentMobility::Movable);
-	C->SetStaticMesh(Mesh);
+	C->SetStaticMesh(PartMesh);
 	C->SetCollisionEnabled(ECollisionEnabled::NoCollision);
 	C->SetupAttachment(GetCapsuleComponent());
 	C->SetRelativeLocation(RelLoc);
