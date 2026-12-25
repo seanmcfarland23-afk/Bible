@@ -1,0 +1,91 @@
+{
+"v": 1,
+"idx": 104,
+"ref": "Hebrews 8–10",
+"title": "A better covenant and a better sacrifice",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Once a year one man walked behind a curtain with a basin of blood, and came out again. The next year he did the same. The author of Hebrews asks what all that repetition proves. Then he points to a priest who went in once and sat down.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 7 established that Jesus is a priest for ever in the order of Melchizedek, appointed by God’s oath. A priest needs a sanctuary, a covenant to serve and something to offer. Chapters 8–10 take these in turn, and they form the centre of the letter.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The author states his main point himself (<a href=\"#/bible/58/8/1\">8:1–2</a>). We have a high priest seated at God’s right hand, serving in the true tent that the Lord set up. The earthly sanctuary was a copy and shadow of it, built to the pattern Moses was shown (8:5, from Exodus 25:40). A better ministry goes with a better covenant. Here comes the longest Old Testament quotation in the New, Jeremiah 31:31–34 (8:8–12). God promised a covenant unlike Sinai: His law written on hearts, every member knowing Him, sins remembered no more. To call it new, the author observes, is to call the first one old (8:13).</p><p>Chapter 9 walks through the tabernacle: the outer room with lampstand and table, the inner room with the ark (9:1–5). Priests entered the first room daily. Only the high priest entered the second, once a year, with blood (9:6–7). The Spirit was teaching something by that arrangement. The way in was not yet open, and those gifts could not cleanse the conscience (9:8–10).</p><p>Then the contrast (9:11–14). Christ entered the greater tent once for all, by His own blood, and secured an eternal redemption. If animal blood cleansed the body, how much more will His blood cleanse the conscience. He is the mediator of a new covenant (9:15), and His death puts it into force as a death puts a will into force (9:16–17). He appeared once to put away sin, and He will appear again to save those who wait for Him (9:26–28).</p><p>Chapter 10 presses the argument. Sacrifices that must be repeated have not finished their work. They are a yearly reminder of sin (10:1–4). Psalm 40 supplies the alternative: a body, and a will to obey (10:5–10). The Levitical priest stands daily. This priest offered one sacrifice and sat down (<a href=\"#/bible/58/10/12\">10:11–14</a>). Jeremiah is quoted again, and the conclusion is drawn in 10:18.</p><p>The application comes in three exhortations (10:19–25). Let us draw near, hold fast our hope, and stir one another to love, without giving up meeting together. A second severe warning follows about deliberate, continued sin after knowing the truth (10:26–31). Then the author recalls his readers’ early courage, when they accepted the loss of their property with joy (10:32–39).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The ritual in view is the Day of Atonement, described in Leviticus 16. The author speaks of the wilderness tabernacle throughout and never mentions the temple in Jerusalem. Many scholars note that his present tenses for the priests’ work (10:11) fit a date before the temple fell in AD 70, though the point is not decisive.</p><p>The key word is <a href=\"#/word/G1242\">diathēkē</a>. It is the Greek Old Testament’s regular word for a covenant, but in everyday Greek it meant a will. In 9:15–17 the author uses both senses at once. <a href=\"#/comm/CALVIN/58/9/16\">Calvin on 9:16</a> points out that the wordplay works only in Greek, and takes it as evidence that the letter was not translated from Hebrew. The English titles Old and New Testament go back to the same double meaning.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The repeated “once for all” bears on how churches understand the Lord’s Supper. Catholic and Orthodox teaching holds that the Eucharist is a sacrifice, yet not a new one or a repetition. It makes the single offering of Calvary present. Lutherans confess Christ’s real bodily presence in the Supper but deny that it is offered to God as a sacrifice for sin. Reformed and Baptist readers see a remembrance and a communion with Christ, and regard these chapters as excluding any sacrificing priesthood on earth. All confess that the cross needs no supplement.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Two details draw criticism. First, 9:4 seems to put the altar of incense inside the Most Holy Place, while Exodus 30:6 sets it in front of the curtain. Some answer that the Greek word can also mean a censer, which is how the King James Version renders it. Others note that the author says the inner room “had” it, and that 1 Kings 6:22 likewise speaks of the altar as belonging to the inner sanctuary. Its smoke was meant for the ark. Either reading is possible.</p><p>Second, 10:5 quotes Psalm 40:6 as speaking of a prepared body, where the Hebrew speaks of ears opened. The author is quoting the Greek translation his readers used. The two wordings say the same thing by different routes: an opened ear is an obedient person, and the Greek names the whole for the part.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>There were no chairs in the tabernacle. A priest’s work was never finished, so he stood. Jesus sat down (10:12). He is priest and sacrifice together, and His obedience was offered in a human body with a willing heart. So the curtain is no longer a barrier. <a href=\"#/comm/CHRYS/58/10/20\">Chrysostom on 10:20</a> says His flesh first cut the road, and He opened it by walking it Himself. We are invited to follow Him in.</p>"
+}
+],
+"carry": {
+"quote": "He who promised is faithful",
+"ref": "Hebrews 10:23 (BSB)",
+"question": "If His one offering truly needs nothing added, what am I still trying to pay for myself?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Covenant’ at 8:6 and 9:15 and ‘will’ at 9:16 are the same word, diathēkē (G1242): covenant; a disposition, contract, especially a will",
+"source": "words 58 8:6, 9:15, 9:16; lexicon G1242",
+"result": "ok"
+},
+{
+"claim": "Calvin: diathēkē carries both ideas in Greek, Hebrew berit does not; proof the epistle was not written in Hebrew",
+"source": "CALVIN 58 9:16",
+"result": "ok"
+},
+{
+"claim": "Chrysostom: this flesh first cut that way; He inaugurated the way by which He walked",
+"source": "CHRYS 58 10:20",
+"result": "ok"
+},
+{
+"claim": "9:4 thumiatērion (G2369): lexicon gives ‘incense altar’, KJV ‘censer’; Matthew Henry allows either the censer or the golden altar",
+"source": "words 58 9:4; lexicon G2369; MHC 58 9:1-7",
+"result": "ok"
+},
+{
+"claim": "‘Once for all’ at 9:12 and 10:10 is ephapax (G2178) – described, word not cited",
+"source": "words 58 9:12, 10:10; lexicon G2178",
+"result": "ok"
+},
+{
+"claim": "10:5 reads ‘a body You have prepared’ (sōma … katērtisō); Calvin on 10:5 read on the use of Psalm 40 (not cited)",
+"source": "words 58 10:5; CALVIN 58 10:5",
+"result": "ok"
+},
+{
+"claim": "8:8–12 quotes Jeremiah 31:31–34; 10:5–7 quotes Psalm 40:6–8",
+"source": "xref 58 8:8, 10:5",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/58 10:23",
+"result": "ok"
+},
+{
+"claim": "Exodus 25:40 and 30:6, Leviticus 16, 1 Kings 6:22; Hebrew of Psalm 40:6 against the Greek; present tenses and the pre-70 dating argument; no seats in the tabernacle; the traditions on the Eucharist – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
