@@ -1,0 +1,86 @@
+{
+"v": 1,
+"idx": 107,
+"ref": "James 3–5",
+"title": "The tongue, wisdom, patience",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A grain ship on the Mediterranean could carry hundreds of tons, and one man turned it with a steering oar. James looks at that oar and thinks of the tongue. Most of what he has to say today is about what comes out of our mouths: boasts, quarrels, plans, oaths, and at the end, prayer.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 1–2 insisted that faith must act, and ended with the picture of faith without works as a corpse. James had also said in passing that real religion bridles the tongue (1:26). He now returns to that remark and works it out in full, then goes on to the quarrels and the wealth that were dividing his readers.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Teachers will be judged more strictly, and words are a teacher’s tools (3:1–2). A bit turns a horse and a rudder turns a ship. The tongue is as small and as decisive. It is a spark in a forest, and its fire is lit from hell (<a href=\"#/bible/59/3/6\">3:6</a>). People have tamed every kind of animal and cannot tame this. The same mouth blesses God and curses those made in His likeness, which is as unnatural as a spring giving fresh and salt water (3:9–12).</p><p>Two kinds of wisdom follow (3:13–18). One is driven by envy and ambition, and James calls it earthly and demonic. The other comes from above: pure, peaceable, gentle, open to reason, full of mercy.</p><p>Chapter 4 traces the readers’ fights to their source, the cravings at war inside them (4:1–3). James calls them adulteresses, the prophets’ word for a people unfaithful to God. Friendship with the world is enmity with Him (4:4). The remedy is a string of commands (<a href=\"#/bible/59/4/7\">4:7–10</a>): submit to God, resist the devil, draw near, cleanse your hands, humble yourselves. Slander is ruled out, since it sets a person above the law as its judge (4:11–12). So is the merchant’s confident forecast. Life is a mist, and every plan should carry the words “if the Lord wills” (4:13–17).</p><p>Chapter 5 opens like one of the prophets (5:1–6). Rich landowners have hoarded goods and held back their harvesters’ pay, and the cries have reached the Lord of Hosts. To the brothers James says: be patient until the Lord comes, as a farmer waits for the rains. Remember the prophets and Job (5:7–11). Do not swear oaths. Let yes be yes (5:12).</p><p>The letter closes with prayer (5:13–18). The suffering should pray and the cheerful sing. The sick should call the elders, who will pray and anoint with oil. Confess to one another. Elijah was as human as we are, and his prayer shut and opened the sky. The last sentence has no farewell. It urges them to bring back the one who wanders (5:19–20).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The details are those of rural Palestine. The early and late rains of 5:7 are the autumn rains that soften the ground for sowing and the spring rains that fill out the grain, a pattern particular to the eastern Mediterranean. Day labourers lived from hand to mouth, and the law required that they be paid before sunset (Deuteronomy 24:15). “Lord of Hosts” in 5:4 keeps the Hebrew word <i>Sabaoth</i> in the Greek.</p><p>The word for hell in 3:6 is <a href=\"#/word/G1067\">geenna</a>, from the Hebrew name of the Valley of Hinnom on the south side of Jerusalem. Kings of Judah had burned children there (Jeremiah 7:31), and it became a name for final judgment. The word appears twelve times in the New Testament. Eleven are on the lips of Jesus in the first three Gospels. This is the twelfth.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The anointing of 5:14–15 is practised in different ways. The Catholic Church counts it a sacrament, the Anointing of the Sick, and the Orthodox likewise practise Holy Unction. Both appeal to this text. <a href=\"#/comm/CALVIN/59/5/14\">Calvin on 5:14</a> held that the anointing belonged to the gift of healing in the apostolic age and ceased with it. Many Protestants today, Anglican and Pentecostal among them, anoint the sick with prayer without calling it a sacrament. <a href=\"#/comm/MHC/59/5/14\">Matthew Henry</a> observes that James credits the healing to the prayer and not to the oil.</p><p>On 5:12, Mennonites and Quakers decline all oaths, in court as elsewhere. Most other traditions take the verse to forbid casual and evasive swearing.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>In 4:5 James says “the Scripture says”, and no Old Testament verse matches what follows. Calvin already noted how much labour interpreters had spent on this. Some take the line as a summary of a frequent Old Testament theme, God’s jealousy for His people. Others think the reference points forward to Proverbs 3:34, quoted in 4:6. The Greek itself can be translated more than one way. The question is open.</p><p>In 5:17 the drought lasts three and a half years, where 1 Kings 18:1 speaks of rain returning in the third year. Luke 4:25 gives the same figure as James, so both reflect an established Jewish way of reckoning it.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The command about oaths in 5:12 is close to word for word what Jesus says in Matthew 5:34–37. James does not name his source. He passes on his Brother’s teaching as his own settled conviction. The Lord whose coming he awaits (5:7–8) and the Judge standing at the door (5:9) are Jesus, and in the next lines “the Lord” is the God of the prophets and of Job. James moves between the two without comment. The wisdom from above in 3:17 reads like a portrait of Him.</p>"
+}
+],
+"carry": {
+"quote": "Draw near to God, and He will draw near to you",
+"ref": "James 4:8 (BSB)",
+"question": "What did my words yesterday reveal about what is ruling my heart?"
+},
+"book_end": "This reading completes James. Next comes 1 Peter.",
+"doorways": [],
+"checks": [
+{
+"claim": "‘Hell’ at 3:6 is geenna (G1067): Gehenna, the valley of (the son of) Hinnom at Jerusalem, used as a name for the place of punishment",
+"source": "words 59 3:6; lexicon G1067",
+"result": "ok"
+},
+{
+"claim": "Calvin: the gift of healing still continued; the reality of the sign lasted only for a time, so the symbol also was temporary",
+"source": "CALVIN 59 5:14",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: the saving of the sick is not ascribed to the anointing with oil but to prayer",
+"source": "MHC 59 5:12-20",
+"result": "ok"
+},
+{
+"claim": "Calvin on 4:5: interpreters toil much, since no such sentence is found exactly in Scripture",
+"source": "CALVIN 59 4:5",
+"result": "ok"
+},
+{
+"claim": "4:6 quotes Proverbs 3:34; 5:12 parallels Matthew 5:33–37; 5:17 parallels 1 Kings 17:1, 18:1 and Luke 4:25",
+"source": "xref 59 4:6, 5:12, 5:17",
+"result": "ok"
+},
+{
+"claim": "‘Coming’ at 5:7 is parousia (G3952); ‘anoint’ at 5:14 is aleiphō (G218); ‘adulteresses’ at 4:4 is moichalides (G3428) – described, words not cited",
+"source": "words 59 4:4, 5:7, 5:14; lexicon G3952, G218",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/59 4:8",
+"result": "ok"
+},
+{
+"claim": "Steering oars on grain ships; the early and late rains; Deuteronomy 24:15; Sabaoth kept in the Greek of 5:4; Jeremiah 7:31; geenna twelve times in the NT, eleven in the Synoptic Gospels; the traditions on anointing and oaths; the reckoning of three and a half years – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
