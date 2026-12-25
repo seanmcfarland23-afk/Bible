@@ -1,0 +1,91 @@
+{
+"v": 1,
+"idx": 106,
+"ref": "James 1–2",
+"title": "Trials, hearing and doing, faith and works",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A man with a gold ring walks into the meeting, and someone hurries to find him a good seat. A poor man comes in behind him and is pointed to the floor. James saw it happen, or knew it would. His letter is addressed to people who believe the right things and have stopped noticing what they do.</p>",
+"sections": [
+{
+"h": "Before you begin: James",
+"html": "<p>The writer calls himself only “James, a servant of God and of the Lord Jesus Christ”. Tradition identifies him as James the Lord’s brother, who led the Jerusalem church (Acts 15; Galatians 1:19) and was put to death in AD 62, as the Jewish historian Josephus records. Churches differ on what “brother” means: a younger son of Mary and Joseph (most Protestants), a son of Joseph by an earlier marriage (the usual Orthodox view), or a cousin (the common Catholic view, which Matthew Henry also follows).</p><p>If James wrote it, the letter dates before 62 and perhaps to the mid-40s, which would make it among the earliest Christian writings. Critical scholars often place it late in the first century under James’s name. They point to its polished Greek and its slow acceptance: Origen is the first to cite it by name, and Eusebius lists it among the disputed books. Defenders answer that Galilee was bilingual, that a secretary may have helped, and that the letter’s Jewish character and undeveloped church order suit an early date.</p><p>It is written to Jewish Christians scattered outside Palestine. In form it is wisdom writing in the manner of Proverbs, with more than fifty commands in 108 verses. It moves in circles around a few themes: trials, speech, wealth, and a faith that acts.</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>Hebrews ended by naming the sacrifices that remain for Christians: praise, doing good and sharing. James takes up that subject with no preamble. Where Hebrews argued at length about who Christ is, James assumes it and asks what follows on a weekday.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>After a one-line greeting, James starts with trials (1:2–4). They are to be counted as joy, since tested faith produces endurance and endurance brings maturity. Anyone who lacks the wisdom for this should ask God, who gives without reproach, and should ask without a divided mind (1:5–8). Poverty and wealth are the first test case. The poor believer has been raised up, and the rich one will fade like a wildflower in the heat (1:9–11).</p><p>Then a distinction (<a href=\"#/bible/59/1/13\">1:13–15</a>). God tests, but He never entices to evil. Temptation has its own family line: desire conceives and bears sin, and sin when grown bears death. What comes from God is every good gift, and above all new birth through the word of truth (1:16–18).</p><p>That word must be received and then done (1:19–25). Be quick to hear and slow to speak and to anger. A hearer who does nothing is like a man who looks in a mirror and walks off forgetting his own face. Real religion bridles the tongue, cares for orphans and widows, and keeps clean of the world (1:26–27).</p><p>Chapter 2 gives two cases. The first is favouritism (2:1–13). To honour the rich visitor and shame the poor one contradicts faith in Jesus. God has chosen the poor to be rich in faith. The “royal law” of Leviticus 19:18, love of neighbour, condemns it, and the law is a unity: break one command and you have broken the law. Mercy triumphs over judgment.</p><p>The second case is faith without works (<a href=\"#/bible/59/2/14\">2:14–26</a>). Kind words to a hungry brother, with nothing given, are useless. So is faith by itself. Even demons hold correct beliefs about God, and they shudder. Abraham’s faith was completed by what he did when he offered Isaac, and Rahab’s by her sheltering the spies. Faith without works is a body without breath.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>James sounds like Jesus. The doer and the hearer (1:22) recall the two builders of Matthew 7. Asking and receiving, the blessing on the poor, mercy for the merciful: all have parallels in the Sermon on the Mount. James never quotes these sayings as quotations. That fits someone who knew the teaching before it circulated in written Gospels.</p><p>The gathering in 2:2 is called a <i>sunagōgē</i>, the ordinary word for a synagogue. Only here does the New Testament use it of a Christian meeting.</p><p>One word carries chapter 1: <a href=\"#/word/G3986\">peirasmos</a>, a putting to the proof. It covers both an outward trial and an inward temptation. James uses the noun for the trials to be welcomed (1:2, 1:12) and the related verb for the enticement God never sends (1:13). The same event can be either. God intends it to prove faith, and desire can turn it into a snare.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>James 2:24 says a person is justified by works and not by faith alone. Paul says a person is justified by faith apart from works of the law (Romans 3:28). Both cite Genesis 15:6.</p><p>Catholic teaching, defined at Trent, holds that justification includes inner renewal and grows through works done in grace, and reads James as plain confirmation. Orthodox teaching likewise speaks of faith and works together in a lifelong cooperation with grace. Lutheran and Reformed teaching holds that Paul describes how a sinner is accepted by God, through faith alone, while James describes how a claimed faith is shown to be real. <a href=\"#/comm/CALVIN/59/2/21\">Calvin on 2:21</a> says James speaks of the proof of Abraham’s justification, not its cause. Luther himself doubted the letter’s standing and called it an epistle of straw beside Paul’s. Wesleyans stress that both apostles oppose a faith that leaves life unchanged. All agree on that last point.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>James names Jesus only twice, in 1:1 and 2:1. John 7:5 says the Lord’s brothers did not believe in Him during His ministry, and Paul records that the risen Christ appeared to James (1 Corinthians 15:7). Now this man calls himself a slave of the Lord Jesus Christ and calls Him the Lord of glory. If the writer grew up in the same house, those titles are remarkable testimony. He writes as a man who has heard his Brother teach, and who expects His words to be obeyed.</p>"
+}
+],
+"carry": {
+"quote": "Be doers of the word, and not hearers only",
+"ref": "James 1:22 (BSB)",
+"question": "What have I heard from Him recently and agreed with, and not yet done?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Trials’ at 1:2 and 1:12 is peirasmos (G3986): a putting to proof; testing, temptation. ‘Tempted’ at 1:13 is the verb peirazō (G3985)",
+"source": "words 59 1:2, 1:12, 1:13; lexicon G3986, G3985",
+"result": "ok"
+},
+{
+"claim": "‘Meeting’ at 2:2 is sunagōgē (G4864): assemblage; synagogue; by analogy a Christian church",
+"source": "words 59 2:2; lexicon G4864",
+"result": "ok"
+},
+{
+"claim": "2:1 calls Jesus ‘the Lord … of glory’ (tou kuriou … tēs doxēs); 1:1 ‘servant’ is doulos (G1401)",
+"source": "words 59 1:1, 2:1",
+"result": "ok"
+},
+{
+"claim": "Calvin: James does not speak of the cause of justification; ‘justified by works’ refers to the proof Abraham gave of his justification",
+"source": "CALVIN 59 2:21",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry’s introduction identifies the author as James son of Alphaeus, ‘cousin-german to Christ’, and mentions Josephus",
+"source": "MHC 59 0",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 2:14–26 read: Paul and James reconciled; faith is justified before men by works (agrees with the Protestant reading as stated; not cited)",
+"source": "MHC 59 2:14-26",
+"result": "ok"
+},
+{
+"claim": "1:22 parallels Matthew 7:21–27; 2:23 quotes Genesis 15:6; 2:21 refers to Genesis 22",
+"source": "xref 59 1:22, 2:21, 2:23",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/59 1:22",
+"result": "ok"
+},
+{
+"claim": "Josephus on James’s death in AD 62; Origen and Eusebius on the letter’s reception; views on the Lord’s brothers; sunagōgē used of a Christian meeting only here; Trent; Luther’s ‘epistle of straw’; John 7:5 and 1 Corinthians 15:7 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
