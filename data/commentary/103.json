@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 103,
+"ref": "Hebrews 5–7",
+"title": "A high priest like Melchizedek",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Three verses in Genesis and one line in a psalm. That is everything the Old Testament says about Melchizedek. On that slender base the author of Hebrews builds the central argument of his letter, and he warns his readers first that they may not be ready for it.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 3–4 ended with an invitation to come boldly to the throne of grace, since we have a high priest who knows our weakness. But Jesus was born into Judah, and Israel’s priests came from Levi. These three chapters explain how He can be a priest at all, and why His priesthood is the better one.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The author begins with what any high priest needs (5:1–4). He is taken from among men, he deals gently with the wayward since he is weak himself, and he does not appoint himself. God calls him, as He called Aaron. Christ meets each test (5:5–10). He did not seize the honour. God conferred it in two psalms, Psalm 2:7 and Psalm 110:4. And He knows weakness from the inside. In the days of His flesh He prayed with loud cries and tears (<a href=\"#/bible/58/5/7\">5:7</a>), which most readers connect with Gethsemane. Son though He was, He learned obedience through suffering.</p><p>Then the author stops (5:11–6:3). There is much to say, but his readers have grown dull of hearing. They should be teachers by now and they still need milk. He decides to press on to solid food anyway.</p><p>A warning follows, the hardest in the letter (<a href=\"#/bible/58/6/4\">6:4–8</a>). Those who have been enlightened, have tasted the heavenly gift and shared in the Holy Spirit, and have then fallen away, cannot be brought back to repentance. They are crucifying the Son of God again for themselves. The picture is of two fields under the same rain, one bearing a crop and the other thorns. The tone changes at once (6:9–12). He is persuaded of better things in their case, and God will not forget their love.</p><p>Their footing is God’s oath to Abraham (6:13–20, from Genesis 22). A promise and an oath are two things in which God cannot lie. Hope is therefore an anchor, and its line runs behind the temple curtain, where Jesus has already gone.</p><p>Chapter 7 returns to Melchizedek. The author reads Genesis 14 closely (7:1–10). The name means king of righteousness, and Salem means peace. Genesis gives him no parents, no birth and no death, and the author treats that silence as a deliberate likeness of the Son. Abraham gave him a tenth and received his blessing, and the lesser is blessed by the greater. Levi, still unborn, paid tithes through his ancestor.</p><p>The conclusion follows (7:11–28). If Levi’s priesthood had brought people to their goal, Psalm 110 would not have promised another order. Jesus is priest by the power of an indestructible life (7:16), by God’s sworn oath (7:20–22), and for ever, since death never ends His term (7:23–25). He offered Himself once for all (7:27).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>In Israel a priest’s first qualification was his family tree. After the exile, men who could not find their names in the registers were barred from the priesthood (Ezra 2:62). So to call a priest “without genealogy” was, under the law, to disqualify him. The author makes it the mark of a higher order.</p><p>Melchizedek interested other Jews of the period. One of the Dead Sea Scrolls (11QMelchizedek) presents him as a heavenly deliverer at the last jubilee, and Philo of Alexandria read him allegorically. Hebrews is more restrained than either. It argues only from what Genesis and the psalm say, and from what they leave out.</p><p>In 6:20 Jesus is called a <a href=\"#/word/G4274\">prodromos</a>, a forerunner: one who runs ahead, a scout. The word occurs only here in the New Testament. Israel’s high priest went behind the curtain alone once a year, and no one came after him. A forerunner is by definition followed.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Few passages have been argued over as long as 6:4–6. In the third century the Novatians used it to refuse restoration to Christians who had denied the faith under persecution. <a href=\"#/comm/CHRYS/58/6/6\">Chrysostom on 6:6</a> answers that repentance is not shut out. What cannot be repeated, he says, is the renewal given in baptism.</p><p>Catholic, Orthodox, Lutheran and Wesleyan readers take the people described as real believers, and the apostasy as a real possibility. Reformed readers hold that those whom God has truly renewed will persevere. <a href=\"#/comm/CALVIN/58/6/4\">Calvin on 6:4</a> says the sin in view is a complete renouncing of the gospel and not ordinary failure. Matthew Henry notes that the text never calls these people justified. A further view takes the warning as the means by which God keeps His people from the very thing it describes. All sides agree that the author’s aim is to move his readers forward, and that 6:9 shows his confidence in them.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Verse 5:8 does not mean that the Son was once disobedient. It means He found out in His own flesh what obedience costs, and He paid the cost in full. That is what fitted Him for the office. The priests of Aaron’s line were many, since each one died. This priest holds His office permanently, and 7:25 draws the consequence. He is able to save completely those who come to God through Him, for He is always alive to speak for them. Our standing before God today rests on a living person who is praying for us now.</p>"
+}
+],
+"carry": {
+"quote": "We have this hope as an anchor for the soul",
+"ref": "Hebrews 6:19 (BSB)",
+"question": "Where is my hope actually fastened today – to my own steadiness, or to the place where He has already gone?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Forerunner’ at 6:20 is prodromos (G4274): a runner ahead, scout, forerunner",
+"source": "words 58 6:20; lexicon G4274",
+"result": "ok"
+},
+{
+"claim": "7:16 ‘indestructible’ is akatalutos (G179); 7:24 ‘permanent’ is aparabatos (G531); 7:3 ‘without genealogy’ is agenealogētos (G35) – described in English, words not cited",
+"source": "words 58 7:3, 7:16, 7:24; lexicon G179, G531",
+"result": "ok"
+},
+{
+"claim": "Chrysostom: repentance is not excluded; what cannot be repeated is the renewal by the laver (baptism)",
+"source": "CHRYS 58 6:6",
+"result": "ok"
+},
+{
+"claim": "Calvin: the Novatians used the passage to deny pardon to the fallen; the apostle means a total defection from the gospel, not particular sins",
+"source": "CALVIN 58 6:4",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: it is not said of these people that they were truly converted or justified; no proof of the final apostasy of true saints",
+"source": "MHC 58 6:1-8",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry and Calvin on 7:3: the lack of parents is not literal; Scripture’s silence sets Melchizedek forth as a type of Christ (agrees; not cited)",
+"source": "MHC 58 7:1-10; CALVIN 58 7:3",
+"result": "ok"
+},
+{
+"claim": "5:6 and 7:17 quote Psalm 110:4; 7:1 draws on Genesis 14:18–20",
+"source": "xref 58 5:6, 7:1, 7:17",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/58 6:19",
+"result": "ok"
+},
+{
+"claim": "Ezra 2:62 on priests without registers; 11QMelchizedek and Philo on Melchizedek; prodromos unique in the NT; 5:5 quoting Psalm 2:7 and the oath of Genesis 22; the traditions on apostasy – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
