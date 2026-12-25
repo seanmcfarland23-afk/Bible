@@ -1,0 +1,92 @@
+{
+"v": 1,
+"idx": 109,
+"ref": "1 Peter 3–5",
+"title": "Suffering for doing good",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Around AD 112 the governor of Bithynia wrote to the emperor Trajan with a problem. People were being denounced to him as Christians, and he was unsure whether the name alone was a crime. Bithynia is one of the provinces on Peter’s address line. Half a century earlier the apostle had already told its churches how to bear that name.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 2 ended with household slaves and the example of Christ, who suffered unjustly and did not strike back. Peter continues through the household to wives and husbands, and then widens the same counsel to the whole church. From here to the end the subject is suffering for doing good.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Wives of unbelieving husbands are to win them by conduct more than argument, with a beauty that is inward (3:1–6). Husbands are to honour their wives as fellow heirs of life, or their prayers will be hindered (3:7). Everyone is to answer insult with blessing, as Psalm 34 teaches (3:8–12).</p><p>Suffering for what is right is a blessed thing (3:13–17). Do not fear. Set Christ apart as Lord in your heart, and be ready to explain your hope to anyone who asks, gently and with respect (<a href=\"#/bible/60/3/15\">3:15</a>).</p><p>The ground for this is Christ Himself (3:18–22). He suffered once for sins, the righteous for the unrighteous, to bring us to God. He was put to death in the flesh and made alive in the spirit. Peter adds that He made proclamation to the spirits in prison, connected with the days of Noah, when eight people were brought safely through water. Baptism corresponds to that. It saves through the resurrection of Jesus, who is now at God’s right hand with every power beneath Him.</p><p>So take up His way of thinking (4:1–6). Old companions are surprised that you no longer join them, and they abuse you for it. They will answer to the Judge. The end is near, so pray, love earnestly, give hospitality without grumbling, and use each gift as a steward of God’s grace (4:7–11).</p><p>Peter then says it again with more urgency (4:12–19). Do not be surprised at the fiery trial. To share Christ’s sufferings is cause for joy. Let none suffer as a criminal, but whoever suffers as a Christian should not be ashamed. Entrust your soul to a faithful Creator and keep doing good.</p><p>Last come the elders (5:1–4). They are to shepherd God’s flock willingly, without greed or domineering, as examples. All are to put on humility. Cast your anxieties on God. The devil prowls like a lion and is to be resisted. After a little suffering God Himself will restore them (<a href=\"#/bible/60/5/6\">5:6–11</a>). Silvanus carries the letter. Greetings come from “Babylon” and from Mark.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>In the Roman world a household followed the religion of its head. A wife or a slave who worshipped a different god, and refused the family’s gods, was thought disloyal and a danger to good order. Peter’s instructions are written for people in exactly that position. The word “Christian” (4:16) occurs only three times in the New Testament and seems to have begun as an outsiders’ label. The governor’s letter mentioned above, written by Pliny the Younger, shows the name itself being treated as a charge.</p><p>The defence of 3:15 is an <a href=\"#/word/G627\">apologia</a>, a plea, the speech a defendant makes in court. It gives us the word apologetics. Peter expects the questions to come from neighbours and sometimes magistrates, and he says as much about the manner of the answer as about its content.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Verses 3:19–20 are among the most debated in the New Testament. An ancient and widespread reading, reflected in the creed’s “He descended to the dead” and prominent in Orthodox and Catholic teaching, is that Christ went to the realm of the dead between His death and resurrection and proclaimed His victory there. Augustine proposed that Christ preached by His Spirit through Noah to that generation, who are now in prison. <a href=\"#/comm/MHC/60/3/19\">Matthew Henry</a> follows this, and <a href=\"#/comm/CALVIN/60/3/19\">Calvin on 3:19</a> also rejects the descent reading. Many modern scholars take the spirits to be the fallen angels of Genesis 6, to whom the risen Christ announced their defeat.</p><p>On 3:21, Catholic, Orthodox and Lutheran teaching holds that God gives new life through baptism. Reformed teaching calls it a sign and seal that is effective through faith. Baptists stress the believer’s pledge, which the verse names. Peter himself points away from the water to the resurrection.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Chapter 5 is full of Peter’s own memories. He calls himself a witness of Christ’s sufferings. He tells elders to shepherd the flock, the charge Jesus gave him three times by the lake (John 21:15–17). His word for putting on humility in 5:5, <a href=\"#/word/G1463\">egkomboomai</a>, means to tie on a servant’s apron, and it is hard not to think of the towel in John 13. Peter resisted that washing once. Now he asks every Christian to imitate it, and he names Jesus the Chief Shepherd, under whom every pastor serves.</p>"
+}
+],
+"carry": {
+"quote": "Cast all your anxiety on Him, because He cares for you",
+"ref": "1 Peter 5:7 (BSB)",
+"question": "If someone asked me today why I have hope, what would I actually say?"
+},
+"book_end": "This reading completes 1 Peter. Next comes 2 Peter.",
+"doorways": [],
+"checks": [
+{
+"claim": "‘Defense’ at 3:15 is apologia (G627): a plea, a defence",
+"source": "words 60 3:15; lexicon G627",
+"result": "ok"
+},
+{
+"claim": "‘Clothe yourselves’ at 5:5 is egkomboomai (G1463): to gird oneself for labour, the apron being a badge of servitude",
+"source": "words 60 5:5; lexicon G1463",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: Christ sent His Spirit and gave the old world warning by Noah; their spirits are now in the prison of hell",
+"source": "MHC 60 3:18-20",
+"result": "ok"
+},
+{
+"claim": "Calvin: the common opinion that Christ’s descent into hell is meant is not what the words say",
+"source": "CALVIN 60 3:19",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 3:21: not the outward washing; the efficacy of baptism depends on the resurrection of Christ (agrees; not cited by name)",
+"source": "MHC 60 3:21-22",
+"result": "ok"
+},
+{
+"claim": "3:21 ‘corresponds’ is antitupos (G499); ‘pledge’ is eperōtēma (G1906); ‘prison’ at 3:19 is phulakē (G5438) – described, words not cited",
+"source": "words 60 3:19, 3:21; lexicon G499, G5438",
+"result": "ok"
+},
+{
+"claim": "Calvin on 5:13 notes that many ancients took Babylon as Rome (he himself prefers literal Babylon) – read, not cited",
+"source": "CALVIN 60 5:13",
+"result": "ok"
+},
+{
+"claim": "5:5 quotes Proverbs 3:34 (as James 4:6)",
+"source": "xref 60 5:5",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/60 5:7",
+"result": "ok"
+},
+{
+"claim": "Pliny’s letter to Trajan from Bithynia about AD 112; household religion in the Roman world; ‘Christian’ three times in the NT; Augustine’s reading of 3:19; the fallen-angels reading; the traditions on baptism; John 13 and John 21 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
