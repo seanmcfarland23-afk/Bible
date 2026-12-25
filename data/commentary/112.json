@@ -1,0 +1,96 @@
+{
+"v": 1,
+"idx": 112,
+"ref": "1 John 3–5",
+"title": "Love, truth, assurance",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Ephesus was the city of Artemis. Her temple was counted among the wonders of the world. The last line of this letter, a short warning against idols, lands differently once you know where its first readers lived. Before he gets there, John says the simplest and largest thing anyone has said about God.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 1–2 set out three tests of real fellowship with God: obedience, love for fellow believers, and true belief about Jesus. They ended with the thought of being born of God (2:29). Chapters 3–5 go round the same three tests again, more deeply, and bring them together in the love of God shown at the cross.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>John starts in wonder that we are called God’s children, and are (3:1–3). What we shall be is not yet seen. When Christ appears we shall be like Him, and that hope purifies. Sin is therefore out of place in a child of God. Christ appeared to take sins away and to destroy the devil’s works, and whoever is born of God does not make a practice of sin (3:4–10).</p><p>Love is the next mark (3:11–18). Cain is the pattern of its opposite. Hatred is murder in seed. Love is known by one act: Jesus laid down His life for us (<a href=\"#/bible/62/3/16\">3:16</a>). So it must be shown in deed, to the brother in need. When the heart accuses, God is greater than the heart and knows everything (3:19–24).</p><p>Belief comes third (4:1–6). Spirits are to be tested. The Spirit of God confesses Jesus Christ come in the flesh.</p><p>Then John returns to love and reaches the centre of the letter (<a href=\"#/bible/62/4/7\">4:7–21</a>). Love is from God, for God is love. His love was shown in the sending of His only Son. It did not begin with our love for Him. He loved us and sent His Son as the atoning sacrifice. No one has seen God, yet when believers love one another He lives in them. Such love drives out fear of judgment. Anyone who claims to love the unseen God while hating a visible brother is lying.</p><p>Chapter 5 ties faith, love and obedience together (5:1–5). God’s commands are not heavy, since faith overcomes the world. Jesus came by water and blood, and the Spirit bears witness with them (5:6–8). God’s own testimony is that He has given eternal life, and that life is in His Son (5:11–12). John states his purpose in 5:13: that believers may know they have eternal life. He ends with confidence in prayer, three statements beginning “we know”, and the warning about idols.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The “water and blood” of 5:6 are most often taken as Jesus’ baptism and His death. The teachers who had left seem to have held that the divine Christ came upon Jesus at the Jordan and departed before the cross. John answers that He came not by water only. The one baptised is the one who bled.</p><p>John’s favourite verb is <a href=\"#/word/G3306\">menō</a>, to stay or remain, which older versions translate “abide”. It runs all through these chapters: God’s seed remains in the believer (3:9), God remains in those who love (4:12), and they in Him. Christian life, for John, is settled residence in God.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Verses 3:6 and 3:9 say that one born of God does not sin, though 1:8 forbade anyone to claim sinlessness. Most interpreters note the Greek present tense and understand a settled practice of sin. <a href=\"#/comm/CALVIN/62/3/9\">Calvin on 3:9</a> says God’s children still sin daily, while the Spirit keeps sin from ruling. Wesleyan teaching finds here the promise that a heart perfected in love (4:18) can be kept from wilful sin in this life.</p><p>The “sin that leads to death” (5:16–17) is one source of the Catholic distinction between mortal and venial sin. Protestant readers usually think of deliberate, final rejection of Christ, such as the departed teachers showed. John does not define it, and his point is to encourage prayer for a brother who sins.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>This passage contains the best-known textual problem in the New Testament. The King James Version at 5:7–8 names three witnesses in heaven, the Father, the Word and the Holy Spirit, who are one. Those words are missing from every early Greek manuscript and from the early translations, and the Greek fathers never quote them, even when arguing for the Trinity. They appear first in Latin writers, and entered printed Greek Testaments with Erasmus’s third edition of 1522. Modern translations omit them. The app’s Greek word list for 5:7 still shows them, since it follows the traditional printed text.</p><p>A minority defends the words. <a href=\"#/comm/MHC/62/5/7\">Matthew Henry</a> appeals to a line in Cyprian, and Calvin accepted them with hesitation. Sceptics cite the case as proof that Scripture was altered. It shows something else as well: the addition can be identified, and has been removed, because the manuscript evidence is so plentiful. The doctrine of the Trinity was confessed at Nicaea without this verse and does not depend on it.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>John defines love by pointing to the cross (3:16; 4:9–10). The Son was sent, and He laid down His life. That is how we know what the word means. The letter’s final description of Him is in 5:20, which most naturally reads as calling Jesus Christ the true God and eternal life. And 3:2 holds out the promise that those who see Him as He is will be made like Him.</p>"
+}
+],
+"carry": {
+"quote": "We love because He first loved us",
+"ref": "1 John 4:19 (BSB)",
+"question": "Who is the brother or sister in need I have seen this week, and what would love in deed look like?"
+},
+"book_end": "This reading completes 1 John. Next comes 2 John.",
+"doorways": [],
+"checks": [
+{
+"claim": "‘Abides’ at 3:9 and 4:12 is menō (G3306): to stay, remain, abide",
+"source": "words 62 3:9, 4:12; lexicon G3306",
+"result": "ok"
+},
+{
+"claim": "4:8 reads ho theos agapē estin, God is love (agapē, G26); 4:10 ‘atoning sacrifice’ is hilasmos (G2434) – described, words not cited",
+"source": "words 62 4:8, 4:10; lexicon G26",
+"result": "ok"
+},
+{
+"claim": "The app’s word list for 5:7 includes ‘in heaven, the Father, the Word and the Holy Spirit, and these three are one’",
+"source": "words 62 5:7",
+"result": "kept – the data follows the traditional printed text; the commentary describes these words as a later addition, as the BSB text and modern editions treat them"
+},
+{
+"claim": "Calvin on 5:7: the Greek copies do not agree; he is inclined to receive the clause",
+"source": "CALVIN 62 5:7",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 5:7: Cyprian’s words seem a firm testimony to the verse",
+"source": "MHC 62 5:6-9",
+"result": "ok"
+},
+{
+"claim": "Calvin on 3:9: the children of God are not free from sins and sin daily, yet the Spirit restrains sin",
+"source": "CALVIN 62 3:9",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 4:8 read: love is natural and essential to God, yet not the only conception of Him (not cited); Calvin on 5:16 read (not cited)",
+"source": "MHC 62 4:7-13; CALVIN 62 5:16",
+"result": "ok"
+},
+{
+"claim": "3:12 refers to Genesis 4; 4:9 parallels John 3:16",
+"source": "xref 62 3:12, 4:9",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/62 4:19",
+"result": "ok"
+},
+{
+"claim": "Artemis of Ephesus; the secessionists’ view of the baptism and the cross; the history of 5:7–8 in the manuscripts, the Latin tradition and Erasmus’s 1522 edition; the traditions on sinlessness and mortal sin – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
