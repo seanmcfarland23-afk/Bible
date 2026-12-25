@@ -1,0 +1,91 @@
+{
+"v": 1,
+"idx": 111,
+"ref": "1 John 1–2",
+"title": "Light and fellowship",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Jerome passes on a story about the apostle John in extreme old age at Ephesus. Too weak to preach, he was carried into the assembly and said only, “Little children, love one another.” Asked why he always said the same thing, he replied that it was the Lord’s command and that it was enough. Whether or not it happened, the story fits the voice of this letter.</p>",
+"sections": [
+{
+"h": "Before you begin: 1 John",
+"html": "<p>The letter is anonymous. It has no greeting, no signature and no named recipients. From the second century the church attributed it to John the apostle, the son of Zebedee, writing from Ephesus near the end of the first century. Irenaeus quotes it as John’s. Its vocabulary and style are so close to the Fourth Gospel that common authorship has seemed obvious to most readers, as Matthew Henry’s introduction argues.</p><p>Many critical scholars agree that the letter and the Gospel come from the same circle, and differ on whether they come from the same hand. Some assign the letters to a “John the Elder” mentioned by Papias, since 2 and 3 John are sent from “the elder”. The writer himself claims in his opening lines to have seen and touched the Word of life.</p><p>The occasion is a division. A group has left the church (2:19), denying that Jesus is the Christ come in the flesh. The letter steadies those who stayed. It does not argue in a straight line. It circles three tests, and returns to each from a new angle: right belief about Jesus, obedience to God’s commands, and love for fellow believers. Its stated aim is assurance (5:13).</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>2 Peter closed with a warning about teachers who twist the truth and a call to grow in the knowledge of Christ. 1 John meets a similar danger a generation later, from people who have already walked out. It answers with tests by which real knowledge of God can be recognised.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The opening sentence echoes the first line of John’s Gospel (<a href=\"#/bible/62/1/1\">1:1–4</a>). What was from the beginning has been heard, seen and handled. The writer proclaims it so that his readers may share fellowship with the apostles, and so with the Father and the Son.</p><p>The message itself comes in 1:5. God is light, with no darkness in Him. Three false claims are tested against it, each introduced by “if we say” (1:6, 1:8, 1:10). To claim fellowship with God while walking in darkness is a lie. To claim to be without sin is self-deception. To claim never to have sinned makes God a liar. Each has its remedy: walking in the light, where the blood of Jesus cleanses, and confessing sins to a God who is faithful and just to forgive (1:7, 1:9).</p><p>John writes so that they will not sin. When someone does, there is an advocate with the Father, Jesus Christ the righteous, who is the atoning sacrifice for sins (<a href=\"#/bible/62/2/1\">2:1–2</a>).</p><p>The first two tests follow. Whoever knows God keeps His commands and walks as Jesus walked (2:3–6). Whoever is in the light loves his brother, a command both old and new (2:7–11). John assures the whole church, children, fathers and young men, that their sins are forgiven and that they know God (2:12–14). They must not love the world, with its cravings and its pride, since it is passing away (2:15–17).</p><p>The third test is belief (2:18–27). It is the last hour, and many antichrists have appeared. They went out from the church. The liar is whoever denies that Jesus is the Christ, and to deny the Son is to lose the Father. The readers have an anointing from the Holy One and should hold to what they heard from the beginning. They are to abide in Him and so be unashamed at His coming (2:28–29).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The teaching John opposes resembles what was later called Docetism, the idea that the Son of God only seemed to have a human body. Irenaeus connects John’s last years at Ephesus with a teacher named Cerinthus, who separated the man Jesus from the heavenly Christ. This explains the stress on hearing, seeing and touching in the first verse. The word “antichrist” occurs only in John’s letters in the New Testament, and here it is plural and present: people who deny the Son.</p><p>In 2:2 Jesus is called the <a href=\"#/word/G2434\">hilasmos</a> for sins, an atonement. English versions divide between “propitiation”, which stresses that God’s just anger against sin is turned away, and “expiation”, which stresses that sin is removed. C. H. Dodd argued for the second and Leon Morris for the first. The verse joins the term to a <a href=\"#/word/G3875\">paraklētos</a>, an advocate, the same word Jesus uses for the Holy Spirit in John 14–16.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The phrase “the whole world” in 2:2 bears on the extent of the atonement. Wesleyan, Lutheran, Catholic and Orthodox teaching holds that Christ died for every person. Many Reformed teachers hold that His death was intended to save the elect. <a href=\"#/comm/CALVIN/62/2/2\">Calvin on 2:2</a> grants the old formula that Christ suffered sufficiently for all and effectively for the elect, and reads “whole world” here as believers in every place.</p><p>On 1:9, Catholic and Orthodox Christians connect confession with the ministry of a priest (John 20:23). Protestants generally understand confession made directly to God, and where helpful to one another.</p><p>Reformed readers take 2:19 to show that those who finally leave never truly belonged. Others see a comment on this one group.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>John begins with the body of Jesus. He heard that voice and his hands touched Him. The one he touched was “from the beginning” and is the eternal life that was with the Father (1:2). The same Jesus now stands before the Father on our behalf, and the case He presents is His own sacrifice. He is the advocate and the offering together. John tells his readers to walk as He walked, and expects that to be possible, since Jesus lived a human life in a human body and showed what such a life looks like.</p>"
+}
+],
+"carry": {
+"quote": "God is light, and in Him there is no darkness at all",
+"ref": "1 John 1:5 (BSB)",
+"question": "Is there something I am keeping out of His light that I could name to Him today?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Atoning sacrifice’ at 2:2 is hilasmos (G2434): propitiation, atonement",
+"source": "words 62 2:2; lexicon G2434",
+"result": "ok"
+},
+{
+"claim": "‘Advocate’ at 2:1 is paraklētos (G3875): an intercessor, advocate, comforter",
+"source": "words 62 2:1; lexicon G3875",
+"result": "ok"
+},
+{
+"claim": "‘Antichrist’ at 2:18 is antichristos (G500), singular and plural in the same verse; ‘anointing’ at 2:20 and 2:27 is chrisma (G5545) – described, words not cited",
+"source": "words 62 2:18, 2:20, 2:27; lexicon G500, G5545",
+"result": "ok"
+},
+{
+"claim": "Calvin: allows ‘sufficiently for the whole world, efficiently only for the elect’ as true but not the point here; ‘whole’ designates those who should believe throughout the world",
+"source": "CALVIN 62 2:2",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry’s introduction argues from style and titles that the letter is by the writer of John’s Gospel",
+"source": "MHC 62 0",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 2:2 read: the propitiation is not confined to one nation but reaches all who shall believe (not cited)",
+"source": "MHC 62 2:1-2",
+"result": "ok"
+},
+{
+"claim": "1:1 parallels John 1:1–18; 2:7 parallels Leviticus 19:18 and John’s love command",
+"source": "xref 62 1:1, 2:7",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/62 1:5",
+"result": "ok"
+},
+{
+"claim": "Jerome’s story of the aged John; Irenaeus on the letter and on Cerinthus; Papias and John the Elder; Docetism; ‘antichrist’ only in John’s letters; Dodd and Morris on hilasmos; the traditions on the atonement and confession – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
