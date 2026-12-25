@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 105,
+"ref": "Hebrews 11–13",
+"title": "Faith, endurance, final words",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Every Greek city of any size had a running track, with the crowd banked along both sides. The author of Hebrews fills the banks with Abel, Abraham, Moses and Rahab. He sets his tired readers on the track. Then he tells them where to look.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 10 ended with a line from Habakkuk: the righteous one will live by faith, and must not shrink back. The readers had begun well and were now tempted to give up. Chapter 11 shows what living by faith has looked like since the beginning, and chapters 12–13 turn that history into a summons.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Faith is defined first (<a href=\"#/bible/58/11/1\">11:1–3</a>). It is a settled assurance about what is hoped for and a conviction about what cannot yet be seen. Then come the examples, in the order of Scripture. Abel, Enoch and Noah lived before the flood (11:4–7). Abraham left home without knowing his destination and lived in tents, looking for a city whose builder is God (11:8–10). The patriarchs died without receiving what was promised and called themselves strangers on the earth (11:13–16). When Abraham offered Isaac, he reckoned that God could raise the dead (11:17–19).</p><p>Moses chose ill-treatment with God’s people over the treasures of Egypt (11:23–28). The sea, Jericho and Rahab follow. Then the author runs out of time and lists in a rush (11:32–38). Some shut lions’ mouths and routed armies. Others, in the same sentence, were tortured, stoned and sawn in two. Faith is the common factor, and rescue is not. All of them still wait, and God’s plan is that they reach the goal together with us (11:39–40).</p><p>So run (12:1–3). Put off whatever weighs you down, and look to Jesus, who endured the cross for the joy ahead of Him. Hardship is the training a father gives to sons he loves, as Proverbs 3 says (12:4–11). Lift the drooping hands. Do not trade the inheritance for a meal, as Esau did (12:12–17).</p><p>Two mountains are set side by side (<a href=\"#/bible/58/12/22\">12:18–24</a>). Sinai was fire, darkness and a voice no one could bear. The readers have come to Zion, the city of the living God, with angels in festival, the righteous made perfect, and Jesus, whose blood speaks a better word than Abel’s. That is no reason for ease. God will shake everything that can be shaken, and He is a consuming fire (12:25–29).</p><p>Chapter 13 is brief and practical. Love the brothers, welcome strangers, remember prisoners, honour marriage, be content. Remember your leaders. Jesus suffered outside the gate, so go out to Him and bear His reproach (13:12–14). The sacrifices that remain are praise and doing good. A blessing follows, with news of Timothy’s release and greetings from Italy.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Lists of heroes were a known Jewish form. Sirach 44–50 praises famous men at length. This list is different in that it ends unfinished. Some of its details come from beyond the Hebrew Bible. Those who refused release under torture (11:35) match the mother and seven sons of 2 Maccabees 7, a book Catholic and Orthodox Christians receive as Scripture and Protestants read as history. “Sawn in two” (11:37) reflects an old Jewish tradition about the death of Isaiah under Manasseh.</p><p>The word for assurance in 11:1 is <a href=\"#/word/G5287\">hupostasis</a>, literally what stands under a thing. The author used it in 1:3 for God’s very being and in 3:14 for confidence. Greek business papyri use it for documents that prove ownership, and some scholars hear that sense here: faith as the title deed to what is hoped for. <a href=\"#/comm/MHC/58/11/1\">Matthew Henry on 11:1</a> says something close. Faith gives the soul a kind of possession of those things already.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The cloud of witnesses (12:1) is read in two ways. Catholic and Orthodox Christians see the saints as present and concerned for us, and find here support for asking their prayers. Most Protestants take “witnesses” as those who testify by their lives that God is faithful. They are examples for us and are not addressed in prayer. The stadium image allows the first reading. The use of the related verb all through chapter 11 for their being commended favours the second.</p><p>The altar of 13:10 is likewise taken either as the Lord’s Table or as the cross itself.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The list of chapter 11 has no last name until 12:2. Jesus is called the <a href=\"#/word/G747\">archēgos</a> of faith, its founder and chief leader, and its finisher. He ran the whole course first. <a href=\"#/comm/CHRYS/58/12/2\">Chrysostom on 12:2</a> takes it further: He put the beginning of faith in us and He will add the end. The cross was a shame He chose to disregard, and He is now seated. He is the same yesterday, today and for ever (13:8). The One who kept Abraham and Moses will keep those who look to Him now.</p>"
+}
+],
+"carry": {
+"quote": "Jesus Christ is the same yesterday and today and forever",
+"ref": "Hebrews 13:8 (BSB)",
+"question": "What weight am I still carrying on the track that He is asking me to put down?"
+},
+"book_end": "This reading completes Hebrews. Next comes the letter of James.",
+"doorways": [],
+"checks": [
+{
+"claim": "‘Assurance’ at 11:1 is hupostasis (G5287): a setting under, support; essence or assurance. Also at 1:3 and 3:14",
+"source": "words 58 11:1, 1:3, 3:14; lexicon G5287",
+"result": "ok"
+},
+{
+"claim": "‘Founder’ at 12:2 is archēgos (G747): founder, chief leader; ‘perfecter’ is teleiōtēs (G5051): finisher, completer",
+"source": "words 58 12:2; lexicon G747, G5051",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: faith gives the soul a kind of possession and present fruition of the things hoped for",
+"source": "MHC 58 11:1-3",
+"result": "ok"
+},
+{
+"claim": "Chrysostom: He put the beginning into us, He will also put on the end",
+"source": "CHRYS 58 12:2",
+"result": "ok"
+},
+{
+"claim": "‘Witnesses’ at 12:1 is martus (G3144); the verb for ‘commended’ in chapter 11 is martureō (G3140)",
+"source": "words 58 12:1, 11:2, 11:39; lexicon G3140",
+"result": "ok"
+},
+{
+"claim": "Calvin on 11:1 read: chapter 11 continues the Habakkuk quotation at the end of chapter 10 (agrees; not cited)",
+"source": "CALVIN 58 11:1",
+"result": "ok"
+},
+{
+"claim": "12:5–6 quotes Proverbs 3:11–12",
+"source": "xref 58 12:5",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/58 13:8",
+"result": "ok"
+},
+{
+"claim": "Sirach 44–50; 2 Maccabees 7 behind 11:35; the tradition of Isaiah sawn in two; hupostasis in the papyri as a title deed; the traditions on the cloud of witnesses and the altar of 13:10 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
