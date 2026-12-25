@@ -1,0 +1,81 @@
+{
+"v": 1,
+"idx": 108,
+"ref": "1 Peter 1–2",
+"title": "A living hope and a holy people",
+"date": "2026-12-25",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Jesus once looked at a fisherman named Simon and called him Rock. Thirty years on, the Rock writes to small congregations across what is now Turkey and tells them about stones: one that the builders threw aside, and many that are being laid upon it. He should know. He was there when the builders made their decision.</p>",
+"sections": [
+{
+"h": "Before you begin: 1 Peter",
+"html": "<p>The letter names its author as Peter, an apostle of Jesus Christ. It was written with the help of Silvanus (5:12) from “Babylon” (5:13), which most readers from early times have taken as a guarded name for Rome. On the traditional view it dates to the early 60s, shortly before Peter died under Nero.</p><p>Many critical scholars regard it as written in Peter’s name between about 70 and 90. They point to its accomplished Greek, its use of the Greek Old Testament, and hostility that might suit a later period. Those who hold Peter’s authorship answer that Silvanus may account for the style, that the trouble described is local slander and social pressure and not state persecution, and that the letter was accepted early and without dispute. Polycarp quotes it, and Eusebius lists it among the books no one questioned.</p><p>The readers lived in five Roman provinces of Asia Minor. Most seem to have been Gentiles (1:14, 1:18, 2:10), yet Peter addresses them in Israel’s language throughout. The letter moves from who they are (1:1–2:10), to how they should live among neighbours who distrust them (2:11–4:11), to how to suffer well (4:12–5:14).</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>James wrote to scattered believers about a faith that shows itself in conduct. Peter writes to scattered believers too and comes to conduct soon enough. But he starts further back, with what God has done, and builds everything on it.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The greeting names Father, Spirit and Jesus Christ together (1:1–2). Then comes one long sentence of praise (<a href=\"#/bible/60/1/3\">1:3–12</a>). God has given new birth into a living hope through the resurrection of Jesus. An inheritance is kept for them, and they are kept for it. Trials meanwhile test their faith as fire tests gold. They love a Lord they have never seen, which Peter, who had seen Him, clearly finds moving (1:8). The prophets searched for the time of this salvation, and angels long to look into it.</p><p>The commands follow from that (1:13–2:3). Set your hope fully on the grace to come. Be holy, as He is holy, in the words of Leviticus. They were ransomed from an empty way of life with the blood of Christ, a lamb without blemish, and not with silver or gold. So love one another earnestly. They have been born of seed that does not perish, the word of God, which outlasts all flesh (Isaiah 40:6–8). Newborns should crave milk.</p><p>Then the stones (<a href=\"#/bible/60/2/4\">2:4–10</a>). Christ is the living stone, rejected by men and chosen by God. Those who come to Him are built into a spiritual house and serve in it as priests. Peter joins three texts: Isaiah 28:16, Psalm 118:22 and Isaiah 8:14. The same stone is a foundation for some and a stumbling block for others. Then he gives his Gentile readers the titles God gave Israel at Sinai: a chosen race, a royal priesthood, a holy nation.</p><p>From 2:11 he turns to daily life. As resident foreigners, they should live so well that slander is put to shame. They are to respect the emperor and governors, as free people who are God’s servants (2:13–17). Household slaves with harsh masters have Christ as their pattern. He did not answer abuse with abuse, and He bore our sins in His body on the tree (2:18–25).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Peter calls his readers <a href=\"#/word/G3927\">parepidēmos</a>, resident foreigners (1:1; 2:11). In a Greek city the word described people who lived in a place without holding its citizenship. They had fewer rights and were easily suspected. Scholars differ on whether Peter’s readers were literally of that class or whether conversion had made them outsiders in their own towns. In either case the word is paired at once with “chosen”. They are out of place locally because they belong elsewhere.</p><p>The three stone texts also appear together in Romans 9:33, and Jesus applied Psalm 118:22 to Himself (Mark 12:10). Peter had used it before the Sanhedrin (Acts 4:11). The emperor to be honoured in 2:17, if the early date holds, was Nero.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The “royal priesthood” of 2:9 was central to the Reformation. Luther and later Protestants concluded that every believer has direct access to God and a priestly calling, with no separate order of sacrificing priests. <a href=\"#/comm/MHC/60/2/5\">Matthew Henry on 2:5</a> stresses that Peter speaks of Christians in general. Catholic and Orthodox teaching also affirms a priesthood of all the baptised, and holds that it stands alongside an ordained priesthood, as Israel was called a kingdom of priests in Exodus 19:6 and still had the sons of Aaron.</p><p>On “chosen according to foreknowledge” (1:2), Reformed readers take foreknowledge as God’s prior love and choice of persons. Wesleyan and many Catholic and Orthodox readers take it as His knowing in advance who would believe.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>In 2:22–25 Peter describes the trial and death of Jesus almost entirely in phrases from Isaiah 53: no deceit in His mouth, wounds that heal, sheep gone astray. The disciple who once rebuked Jesus for speaking of the cross now explains it as the Servant’s work, foretold and intended. He is the lamb known before the world’s foundation (1:19–20), the cornerstone, and finally the Shepherd and Overseer of souls (2:25). Peter had denied Him by a fire and been restored by another. He writes as one of the strays brought back.</p>"
+}
+],
+"carry": {
+"quote": "now you are the people of God",
+"ref": "1 Peter 2:10 (BSB)",
+"question": "Where do I feel most out of place for belonging to Him, and can I receive that as a mark of where home is?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Exiles’ at 1:1 and 2:11 is parepidēmos (G3927): an alien alongside, a resident foreigner; paired with eklektos (G1588), chosen",
+"source": "words 60 1:1, 2:11; lexicon G3927, G1588",
+"result": "ok"
+},
+{
+"claim": "‘Priesthood’ at 2:5 and 2:9 is hierateuma (G2406); ‘Overseer’ at 2:25 is episkopos (G1985) – described, words not cited",
+"source": "words 60 2:5, 2:9, 2:25; lexicon G2406, G1985",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: the apostle speaks of the generality of Christians; all good Christians are a holy priesthood",
+"source": "MHC 60 2:4-12",
+"result": "ok"
+},
+{
+"claim": "Calvin on 2:5 and 2:24 read: one temple built of all the faithful; Peter takes the substance of 2:24 from Isaiah (agrees; not cited)",
+"source": "CALVIN 60 2:5, 2:24",
+"result": "ok"
+},
+{
+"claim": "2:6 quotes Isaiah 28:16 (parallel Romans 9:32–33); 2:9 draws on Exodus 19:5–6; 2:22 quotes Isaiah 53:9; 1:24–25 quotes Isaiah 40:6–8",
+"source": "xref 60 1:24, 2:6, 2:9, 2:22",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/60 2:10",
+"result": "ok"
+},
+{
+"claim": "Babylon as Rome; dating and authorship arguments; Polycarp and Eusebius on the letter; status of resident foreigners; Psalm 118:22 in Mark 12:10 and Acts 4:11; Nero; Luther on the priesthood of believers; the readings of foreknowledge – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
