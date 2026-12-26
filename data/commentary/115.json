@@ -1,0 +1,100 @@
+{
+"v": 1,
+"idx": 115,
+"ref": "Jude",
+"title": "Contend for the faith",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Jude sat down to write one letter and wrote another. He had planned a letter about the salvation he shared with his readers. News reached him that changed the plan, and what came out instead is twenty-five verses of the most vivid writing in the New Testament.</p>",
+"sections": [
+{
+"h": "Before you begin: Jude",
+"html": "<p>The author names himself as Jude, servant of Jesus Christ and brother of James. The only James well enough known to need no further introduction was the leader of the Jerusalem church, the Lord’s brother. That makes Jude one of the brothers of Jesus named in Mark 6:3, men who did not believe during His ministry and did afterwards. He does not claim the family tie. He calls himself a servant.</p><p>The traditional view accepts this and dates the letter anywhere from the 50s to the 80s. Its heavy use of Jewish tradition suits a Palestinian Jewish Christian. The critical view holds that a later writer used Jude’s name near the end of the century. It points to verse 17, which seems to look back on the apostles, and to the polished Greek. Defenders answer that verse 17 says only that the apostles had spoken to these readers, and that Greek was widely used in Galilee.</p><p>Much of Jude reappears in 2 Peter 2. Most scholars think 2 Peter drew on Jude; a minority reverses the order. The audience is unknown. The layout: greeting (1–2), purpose (3–4), examples and charges (5–19), instructions (20–23), doxology (24–25). Jude likes to arrange things in threes.</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>2 and 3 John dealt with teachers arriving at the door. In Jude the wrong people are already inside, sharing the church’s common meals. The General Letters end here, on the same concern they have carried throughout: keeping hold of the faith under pressure.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The readers are called, loved and kept (1–2). Then Jude explains the change of plan (<a href=\"#/bible/65/1/3\">3–4</a>). They must fight for the faith that was handed to God’s people once for all. Certain people have slipped in who treat God’s grace as permission for immorality and so deny the only Master, Jesus Christ.</p><p>Verses 5–7 give three reminders from Scripture that privilege does not prevent judgment: the generation rescued from Egypt that died in the wilderness, the angels who left their place, and Sodom and Gomorrah. Verse 8 applies them. The intruders appeal to dreams, defile the body, reject authority and insult the glorious ones. Even the archangel Michael, Jude says, would not pronounce an abusive judgment on the devil and left the rebuke to the Lord (9–10).</p><p>Three more examples follow in one verse: Cain, Balaam and Korah (11). Then come five images from nature (12–13): hidden reefs at the love feasts, rainless clouds, dead trees, wild waves, wandering stars. All of them promise something and deliver nothing. A prophecy of Enoch about the Lord coming to judge closes the case (14–16).</p><p>At verse 17 the tone turns. The apostles said scoffers would come, so no one should be shaken. The readers are to build themselves up in the faith, pray in the Holy Spirit, keep themselves in God’s love and wait for Christ’s mercy (20–21). They are to show mercy to those who waver and pull others out of the fire (22–23). The letter ends by praising the God who is able to keep them from falling (<a href=\"#/bible/65/1/24\">24–25</a>).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Jude expects his readers to know Jewish traditions beyond the Old Testament. The angels of verse 6 reflect a widespread reading of Genesis 6:1–4, developed at length in the book of 1 Enoch, in which heavenly beings abandoned their station. The love feasts of verse 12 were the shared meals at which early churches celebrated the Lord’s Supper, so the intruders were at the table.</p><p>The verb in verse 3 is <a href=\"#/word/G1864\">epagōnizomai</a>, to contend or struggle for something. It is built on the word for an athletic contest, the root of our “agony”. A second word holds the letter together: <a href=\"#/word/G5083\">tēreō</a>, to keep or guard. Believers are kept for Christ (1), rebel angels are kept for judgment (6), and the readers must keep themselves in God’s love (21).</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Verses 1 and 24 say God keeps His people; verse 21 tells them to keep themselves. Reformed readers stress the first: those truly called will be preserved to the end, and their effort is the means God uses. Wesleyan, Catholic and Orthodox readers stress that the command and the warning examples are real, and that a believer can fall away. Both sides agree that Jude intends the two statements to stand together.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>The objection is plain. In verses 14–15 Jude quotes a prophecy found almost word for word in 1 Enoch 1:9, a Jewish work compiled in the centuries before Christ, and verse 9 refers to a dispute over Moses’ body that the Old Testament does not record. Early writers such as Origen traced it to a work called the Assumption of Moses. Jerome reports that many rejected Jude for this reason.</p><p>Three responses are offered. Most hold that quoting a book does not make it Scripture; Paul quotes pagan poets. Jude cites what his readers respected because what it said here was true. <a href=\"#/comm/CALVIN/65/1/14\">Calvin on verse 14</a> thought the saying came down through unwritten tradition. A few, including Tertullian, argued that Enoch itself deserved a hearing; the Ethiopian Orthodox Church counts it as Scripture today. How much historical weight Jude gives these traditions remains open.</p><p>One textual note. In verse 5 some of the oldest manuscripts say that “Jesus” saved the people from Egypt; many others read “the Lord”, as the app’s Greek word list does.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The brother who grew up in the same house calls Jesus his only Master and Lord (4). If the older reading of verse 5 is right, Jude also sees Him at work in the exodus, long before Bethlehem. The letter closes with the church waiting for His mercy (21) and with glory given to God through Him from before all ages (25). He is the one for whom believers are kept, and the one who will present them without fault.</p>"
+}
+],
+"carry": {
+"quote": "contend earnestly for the faith entrusted once for all to the saints",
+"ref": "Jude 3 (BSB)",
+"question": "What would it look like for me to contend for the faith and still show mercy to those who doubt?"
+},
+"book_end": "This reading completes Jude. Next comes Revelation.",
+"doorways": [],
+"checks": [
+{
+"claim": "‘Contend’ in verse 3 is epagōnizomai (G1864): to contend, struggle for",
+"source": "words 65 1:3; lexicon G1864",
+"result": "ok"
+},
+{
+"claim": "‘Kept’ in verse 1 and ‘keep’ in verse 21 are tēreō (G5083): to keep, guard; verse 24 uses a different verb, phulassō (G5442), so the commentary does not list verse 24 under tēreō",
+"source": "words 65 1:1, 1:21, 1:24; lexicon G5083, G5442",
+"result": "corrected – verse 24 removed from the tēreō list"
+},
+{
+"claim": "‘Hidden reefs’ in verse 12 is spilas (G4694): a reef",
+"source": "words 65 1:12; lexicon G4694",
+"result": "ok"
+},
+{
+"claim": "Verse 5: the app’s word list reads kurios (Lord); the BSB reads ‘Jesus’",
+"source": "words 65 1:5; data/bible/BSB/65 1:5",
+"result": "kept – a real manuscript variant, reported as such"
+},
+{
+"claim": "Calvin on verse 14: he thinks the prophecy was unwritten tradition rather than taken from an apocryphal book",
+"source": "CALVIN 65 1:14",
+"result": "ok"
+},
+{
+"claim": "Calvin on verse 9 read: the Moses story came from tradition and the epistle should not be suspected for it (not cited)",
+"source": "CALVIN 65 1:9",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on verses 8–15 and 16–25 read (not cited)",
+"source": "MHC 65 1:8-15, 1:16-25",
+"result": "ok"
+},
+{
+"claim": "Verse 9 cross-references Zechariah 3:2, Deuteronomy 34:6 and 2 Peter 2:11; verse 14 cross-references Genesis 5:18",
+"source": "xref 65 1:9, 1:14",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/65 1:3",
+"result": "ok"
+},
+{
+"claim": "1 Enoch 1:9 as the source of verses 14–15; Origen on the Assumption of Moses; Jerome on Jude’s reception; Tertullian on Enoch; the Ethiopian canon; the relation to 2 Peter; authorship arguments – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
