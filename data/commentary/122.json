@@ -1,0 +1,91 @@
+{
+"v": 1,
+"idx": 122,
+"ref": "Revelation 12–14",
+"title": "The woman, the dragon, the beasts",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The cities of Asia knew a story about a dragon. The goddess Leto, pregnant with Apollo, was hunted by the serpent Python, and her son grew up to kill it. Emperors liked to be pictured as Apollo. John tells a story with the same shape and a different child, and in his version Rome is on the dragon’s side.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The seventh trumpet in chapter 11 announced that the world’s kingdom belongs to Christ. Chapters 12–14 step back to explain the conflict behind everything so far. They show why the church suffers, who is behind its persecutors, and how the struggle ends. The bowls of wrath follow in chapter 15.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 12 opens with a woman crowned with twelve stars, in labour, and a seven-headed dragon waiting to devour her child (<a href=\"#/bible/66/12/1\">12:1–4</a>). The child is the one who will rule the nations with an iron rod, the Messiah of Psalm 2. He is caught up to God’s throne, and the woman flees to the wilderness (12:5–6). Michael and his angels then drive the dragon out of heaven. He is named plainly: the ancient serpent, the devil, Satan, the accuser (12:7–10). Believers conquer him by the Lamb’s blood and by their testimony (12:11). Thrown down and furious, he pursues the woman, fails, and turns on the rest of her children (12:13–17).</p><p>Chapter 13 shows his two agents. A beast rises from the sea with the features of all four beasts of Daniel 7. It has a head that was mortally wounded and healed, it receives the dragon’s throne, it is worshipped, and it makes war on the saints for forty-two months (13:1–10). A second beast rises from the land, lamb-like in look and dragon-like in speech. It promotes the worship of the first, gives its image breath, and allows no one to buy or sell without the beast’s mark (<a href=\"#/bible/66/13/16\">13:11–18</a>).</p><p>Chapter 14 answers with the Lamb on Mount Zion and the 144,000, marked with His name and His Father’s (14:1–5). Three angels follow, with an eternal gospel for every nation, the announcement that Babylon has fallen, and a warning against the beast’s mark (14:6–11). A voice blesses those who die in the Lord (14:13). The chapter closes with two harvests, of grain and of grapes, the second trodden in the winepress of God’s wrath (14:14–20).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The woman’s sun, moon and twelve stars come from Joseph’s dream in Genesis 37:9, where they stand for the family of Israel. In Asia the second beast would have suggested the local machinery of emperor worship: the provincial council and priesthoods that built temples and images to Caesar and made participation a test of loyalty. Trade and civic life ran through it.</p><p>The mark is a <a href=\"#/word/G5480\">charagma</a>, a stamp or engraved impression. The word was used for the emperor’s seal on documents and his image on coins. It is the beast’s copy of God’s seal on the foreheads of His servants (7:3; 14:1). The beast imitates throughout: a death-wound healed, set against the Lamb who was slain; a chant that no one is like the beast, set against Michael, whose name means “who is like God?”</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The woman is read as the people of God, Israel and the church together, from whom the Messiah came; <a href=\"#/comm/MHC/66/12/1\">Matthew Henry on 12:1</a> calls her the church. Catholic tradition also sees Mary, the mother of the child, and uses this chapter on the feast of her Assumption; many Catholic interpreters hold both senses together. Dispensational interpreters take her as national Israel.</p><p>The first beast is the Roman empire for preterists. The Reformers and their heirs, Henry and <a href=\"#/comm/BARNES/66/13/18\">Barnes</a> among them, applied the beasts to the papacy. Futurists expect a final Antichrist and his empire. Idealists see every state that demands the worship owed to God. The mark is accordingly a literal brand still to come, or a symbol of allegiance.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Critics note that 666 has been pinned on a long list of figures, and that some early manuscripts read 616. Does anyone know what John meant? Ancient readers did add up the number values of letters in names; examples survive in graffiti at Pompeii. The name Nero Caesar written in Hebrew letters comes to 666, and a spelling based on the Latin form comes to 616, which would account for both readings. Many scholars therefore think Nero is in view, perhaps as the pattern of a persecutor to come. Irenaeus, about AD 180, knew both readings, defended 666 from the older copies, and admitted he did not know the name. The uncertainty is old, and honest.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>One verse carries His whole earthly course from birth to ascension (12:5). The serpent of Genesis 3 lay in wait for the woman’s offspring and lost Him to the throne of God. From then on the accuser has no case, because the blood of the Lamb has answered every charge (12:10–11). Jesus appears twice more: as the Lamb standing with His own on Zion, and as one like a son of man on a cloud, crowned, with a sickle (14:14), the figure of Daniel 7:13 come to reap.</p>"
+}
+],
+"carry": {
+"quote": "They have conquered him by the blood of the Lamb",
+"ref": "Revelation 12:11 (BSB)",
+"question": "Whose mark shows in how I earn, spend and speak, and what accusation do I need to answer with the blood of the Lamb?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Mark’ in 13:16–17 is charagma (G5480): a scratch or etching, a stamp",
+"source": "words 66 13:16; lexicon G5480",
+"result": "ok"
+},
+{
+"claim": "‘Accuser’ in 12:10 is from katēgoreō (G2723): to accuse – described, word not cited",
+"source": "words 66 12:10; lexicon G2723",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 12:1: the church is represented as a woman, the spouse of Christ; he links the chapter to Genesis 3:15",
+"source": "MHC 66 12:1-11",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 13:11–18: interpreters take the second beast as papal Rome or the papacy’s spiritual power",
+"source": "MHC 66 13:11-18",
+"result": "ok"
+},
+{
+"claim": "Barnes on 13:18: applies the number to the papacy by way of the word Lateinos",
+"source": "BARNES 66 13:18",
+"result": "ok"
+},
+{
+"claim": "12:5 cross-references Psalm 2:9–10 and 19:15; 12:9 cross-references Genesis 3:1 and John 12:31; 13:2 cross-references Daniel 7:4–7",
+"source": "xref 66 12:5, 12:9, 13:2",
+"result": "ok"
+},
+{
+"claim": "The app’s word list for 13:18 was checked for the number; the commentary reports the 616 variant from outside the app’s data",
+"source": "words 66 13:18",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 12:11",
+"result": "ok"
+},
+{
+"claim": "The Leto and Python myth and imperial use of Apollo; the provincial imperial cult in Asia; uses of charagma; the meaning of Michael’s name; Nero Caesar and the 666/616 readings; Pompeii graffiti; Irenaeus on the number; Catholic liturgical use of chapter 12 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
