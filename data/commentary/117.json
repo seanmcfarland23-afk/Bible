@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 117,
+"ref": "Revelation 2–3",
+"title": "Letters to the seven churches",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Laodicea had no good water of its own. It was piped in through an aqueduct and reached the city tepid. Every person in that church knew the taste. Jesus speaks to seven congregations in these two chapters, and He knows each town as well as its own residents did.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 1 ended with the risen Christ standing among seven lampstands, holding seven stars, and telling John to write. Chapters 2–3 are what He dictates. Each of the seven churches gets its own message before the visions of heaven begin in chapter 4, so the book’s first readers hear their own names first.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The seven messages share a pattern. Christ introduces Himself with a detail from the vision of chapter 1. He says “I know”. He commends, corrects, commands, and makes a promise to the one who conquers. Each ends with a call to hear what the Spirit says to the churches, in the plural. Every church was meant to overhear the other six.</p><p>Ephesus (<a href=\"#/bible/66/2/1\">2:1–7</a>) is hard-working and sound in doctrine. It has tested false apostles. But it has left the love it had at first, and its lampstand is at risk. Smyrna (2:8–11) is poor and slandered, and prison is coming. It receives no rebuke, only a call to be faithful to death and a promise of the crown of life. Pergamum (2:12–17) lives where Satan’s throne is and has already lost Antipas to martyrdom. Yet some there follow teaching like Balaam’s, which made room for idol feasts and sexual sin. Thyatira (2:18–29) is growing in love and service but tolerates a prophetess, given the name Jezebel, who teaches the same compromise.</p><p>Sardis (3:1–6) has a reputation for life and is dead. It is told to wake up. Philadelphia (3:7–13) has little strength but has kept Christ’s word. Like Smyrna it is not rebuked. An open door is set before it that no one can shut. Laodicea (<a href=\"#/bible/66/3/14\">3:14–22</a>) thinks itself rich and is told it is poor, blind and naked. It alone receives no praise. Yet it is told that Christ’s rebuke is a sign of His love, and it gets the most tender invitation of the seven: He is at the door, knocking, ready to share a meal.</p><p>The promises reach forward to the end of the book: the tree of life, escape from the second death, a new name, the new Jerusalem, a seat on the throne.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Local detail runs through every message. Pergamum had the first temple in Asia dedicated to a living emperor and a huge altar of Zeus on its hill; either may lie behind the throne of Satan. Thyatira was known for its trade guilds, whose dinners honoured patron gods, so refusing idol meat could cost a craftsman his living. Sardis sat on a cliff thought impregnable and had twice been captured by surprise because the cliff was left unwatched. Laodicea was a banking centre, produced black wool and a well-known eye ointment, and after an earthquake in AD 60 rebuilt without help from Rome. Against that, Christ offers it gold, white clothing and salve.</p><p>The repeated promise is to the one who conquers, <a href=\"#/word/G3528\">nikaō</a>. It is the verb behind the name of Nike, goddess of victory. In Revelation the victory is won by staying faithful, as the Lamb did.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The “angels” of the churches are understood in three ways: as heavenly guardians of each congregation, as their human leaders or bishops (so <a href=\"#/comm/BARNES/66/1/20\">Barnes on 1:20</a>, who takes them as those presiding over the churches), or as a personification of each church’s character.</p><p>Most interpreters treat these as seven real churches whose conditions recur in every age. Some historicist and dispensational teachers also see seven successive periods of church history, ending in a lukewarm last age. Critics of that scheme note that the text gives no hint of it.</p><p>The promise in 3:10 is a key text in debates about the end. Those who hold to a rapture before the tribulation read it as removal from the time of trial. Others read it as protection through the trial, comparing John 17:15. On 3:5, Wesleyan readers see a real possibility that a name could be blotted out; Reformed readers take it as a strong assurance that it never will be.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>He walks among the lampstands (2:1). That is the picture to hold on to. He knows the works, the address and the secret condition of every congregation, and His verdicts often reverse the public ones: the poor church is rich, the lively one is dead. He rebukes those He loves (3:19). And the ruler of God’s creation (3:14) stands outside the door of His own church and asks to be let in. The invitation in 3:20 is first of all to believers who have left Him out.</p>"
+}
+],
+"carry": {
+"quote": "Behold, I stand at the door and knock",
+"ref": "Revelation 3:20 (BSB)",
+"question": "If Jesus wrote to me this morning, what would He commend, and what would He say He has against me?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘The one who overcomes’ (2:7 and the other promises) is nikaō (G3528): to conquer",
+"source": "words 66 2:7; lexicon G3528",
+"result": "ok"
+},
+{
+"claim": "‘Lukewarm’ in 3:16 is chliaros (G5513): tepid – described, word not cited",
+"source": "words 66 3:16; lexicon G5513",
+"result": "ok"
+},
+{
+"claim": "Barnes on 1:20: the angels are addressed as those presiding over or representing the churches",
+"source": "BARNES 66 1:20",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 2:1–7 and 3:14–22 read (not cited)",
+"source": "MHC 66 2:1-7, 3:14-22",
+"result": "ok"
+},
+{
+"claim": "Barnes on 2:6 read: the Nicolaitans’ teaching cannot be known for certain beyond the link with Balaam in 2:15 (not cited)",
+"source": "BARNES 66 2:6",
+"result": "ok"
+},
+{
+"claim": "3:20 cross-references Luke 12:36–37 and John 14:21–23; promises to the conqueror cross-reference chapters 21–22",
+"source": "xref 66 3:20, 2:7",
+"result": "ok"
+},
+{
+"claim": "3:14: the draft’s ‘ruler of God’s creation’ renders archē, which can mean beginning, origin or ruler; the BSB has ‘Originator’",
+"source": "words 66 3:14",
+"result": "kept – one of the accepted senses of the word"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 3:20",
+"result": "ok"
+},
+{
+"claim": "Laodicea’s aqueduct, banking, wool, eye ointment and the earthquake of AD 60; Pergamum’s imperial temple and altar of Zeus; Thyatira’s guilds; the captures of Sardis; the seven-ages scheme; readings of 3:10 and 3:5 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
