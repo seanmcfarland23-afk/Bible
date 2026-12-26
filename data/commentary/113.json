@@ -1,0 +1,101 @@
+{
+"v": 1,
+"idx": 113,
+"ref": "2 John",
+"title": "Walking in the truth",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A single sheet of papyrus held about as much as this letter says. It is thirteen verses long, and it deals with a practical matter: who gets a bed for the night. In the first century that decision could make or break a travelling teacher’s mission.</p>",
+"sections": [
+{
+"h": "Before you begin: 2 John",
+"html": "<p>The writer calls himself only “the elder”. The early church, from Irenaeus on, mostly identified him with John the apostle, and the vocabulary is plainly that of 1 John and the Fourth Gospel. A second view goes back to a remark of Papias, which may distinguish an elder named John from the apostle; some scholars assign the two short letters to that figure. Many critical scholars speak more loosely of an unnamed leader in the circle that produced the Johannine writings. On any view the letter is usually dated around AD 85–95 and placed in the region of Ephesus.</p><p>It is addressed to “the elect lady and her children”. Most interpreters take this as a figure for a local congregation and its members, with the “elect sister” of verse 13 as the writer’s own church. Others, <a href=\"#/comm/MHC/63/1/1\">Matthew Henry</a> among them, take her to be an individual Christian woman of standing. The letter was slow to gain universal acceptance; Eusebius lists it among the books some disputed.</p><p>The layout is that of an ordinary ancient letter: greeting (1–3), a request (4–6), a warning (7–11), and a close (12–13). It applies the teaching of 1 John to one concrete case.</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>1 John ended with the assurance of eternal life in the Son and a warning against idols. It had described teachers who left the fellowship and denied that Jesus Christ came in the flesh. 2 John meets those same teachers on the road, as they arrive at another congregation’s door.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The greeting (1–3) uses the word “truth” four times in three verses. The elder loves this church in the truth, and so do all who know the truth, because the truth lives in believers and will stay with them. For John truth is a reality one lives inside, and it is bound up with Jesus Himself. Grace, mercy and peace come from the Father and from the Son together, which already says something about who the Son is.</p><p>In <a href=\"#/bible/63/1/4\">verse 4</a> he reports his joy at meeting some of the lady’s children who are living by the truth. Then comes the request (5–6). He has nothing new to ask. The command is the one they had from the beginning, to love one another. He defines love as walking according to God’s commands, and the command is to walk in love. The circle is deliberate. Love and obedience explain each other.</p><p>Verse 7 gives the reason for urgency. Many deceivers have gone out into the world who will not confess Jesus Christ as coming in the flesh. John calls such a person the deceiver and the antichrist. Verse 8 tells the readers to watch themselves, so that the work is not lost and the reward is full. Verse 9 states the principle: whoever pushes on past the teaching of Christ does not have God, and whoever stays in it has both the Father and the Son.</p><p>Verses <a href=\"#/bible/63/1/10\">10–11</a> apply it. A teacher who arrives without this teaching is not to be taken into the house or given a greeting, because the one who greets him shares in his work. The close (12–13) says the elder has more to say but would rather say it face to face, so that joy may be complete.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Inns in the Roman world were few and had a bad name. Christian teachers moved from town to town and depended on believers for food, lodging and money for the next stage. Churches met in homes, so to receive a teacher “into the house” was to give him a platform and a base. An early church manual, the Didache, shows how real the problem was: it tells congregations to welcome travelling teachers, and gives tests for spotting those who abuse the welcome. The greeting John forbids is the ordinary Greek salutation, <a href=\"#/word/G5463\">chairein</a>, literally a wish of joy; in this setting it amounts to a public blessing on the visitor’s mission.</p><p>The verb to notice is <a href=\"#/word/G4043\">peripateō</a>, to walk. It appears three times in verses 4–6. Behind it lies the Hebrew habit of speaking of a person’s whole conduct as a walk. Truth, for John, is something a person walks in, day after day.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Verses 10–11 have been applied in different ways. Some churches have taken them as grounds for strict separation from anyone who teaches error, including refusing ordinary hospitality. Most interpreters limit the rule to its setting. <a href=\"#/comm/BARNES/63/1/10\">Albert Barnes on verse 10</a> argues that it forbids anything that would endorse a person as a religious teacher, and does not forbid kindness to a neighbour, a relative or a stranger in need. Matthew Henry likewise allows relief of such a person’s pressing necessities. The teaching in view is also specific: a denial of the incarnation, which is the centre of the faith. The verses are not about every disagreement among Christians.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The test in verse 7 is whether Jesus Christ is confessed as coming in the flesh. The eternal Son took a real human body, and He has not laid it aside. Verse 9 adds that no one has the Father without the Son. John will not let Jesus be reduced to a spirit, an idea or a teacher of the way to God. Verse 3 names Him as the Son of the Father and, alongside the Father, as a giver of grace, mercy and peace. To hold to Him is to have God.</p>"
+}
+],
+"carry": {
+"quote": "walking in the truth, just as the Father has commanded us",
+"ref": "2 John 4 (BSB)",
+"question": "Where am I tempted to separate truth from love, holding one and letting the other go?"
+},
+"book_end": "This reading completes 2 John. Next comes 3 John.",
+"doorways": [],
+"checks": [
+{
+"claim": "‘Walk’ in verses 4 and 6 is peripateō (G4043): to walk; three occurrences in verses 4–6",
+"source": "words 63 1:4, 1:6; lexicon G4043",
+"result": "ok"
+},
+{
+"claim": "The greeting forbidden in verse 10 is chairein, from chairō (G5463): to rejoice, used as a salutation",
+"source": "words 63 1:10; lexicon G5463",
+"result": "ok"
+},
+{
+"claim": "‘Lady’ in verse 1 is kuria (G2959); the lexicon treats it as a proper name, Cyria – the commentary gives the two usual views (a church, or an individual woman) and does not cite the word",
+"source": "words 63 1:1; lexicon G2959",
+"result": "kept – the lexicon’s proper-name reading is a third, minority option"
+},
+{
+"claim": "Matthew Henry takes the elect lady as an individual Christian matron of rank",
+"source": "MHC 63 1:1-4",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on verse 10: such persons may be relieved in pressing necessities but not encouraged",
+"source": "MHC 63 1:10-11",
+"result": "ok"
+},
+{
+"claim": "Barnes on verse 10: the rule forbids countenancing someone as a religious teacher, not kindness to neighbours, relatives or strangers",
+"source": "BARNES 63 1:10",
+"result": "ok"
+},
+{
+"claim": "Irenaeus quotes 2 John; early attribution to John",
+"source": "JFB 63 0",
+"result": "ok"
+},
+{
+"claim": "Verse 7 parallels 1 John 4:1–3 and 2:18–22; verse 12 parallels 3 John 13–14",
+"source": "xref 63 1:7, 1:12",
+"result": "ok"
+},
+{
+"claim": "The verb for ‘runs ahead’ in verse 9 is not present in the app’s word list for that verse, so it is described without a Greek citation",
+"source": "words 63 1:9",
+"result": "corrected – Greek word removed from the draft"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/63 1:4",
+"result": "ok"
+},
+{
+"claim": "Papias and the ‘elder John’; Eusebius listing 2 John among disputed books; the Didache on travelling teachers; Roman inns – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
