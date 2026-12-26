@@ -1,0 +1,82 @@
+{
+"v": 1,
+"idx": 121,
+"ref": "Revelation 10–11",
+"title": "The little scroll and the two witnesses",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Ezekiel was once handed a scroll and told to eat it. It tasted like honey. John is given the same strange order here, with a difference: this scroll is sweet in the mouth and sour in the stomach. God’s word is good to receive and hard to carry, and the next chapter shows what carrying it costs.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Six trumpets have sounded, and chapter 9 ended with the survivors refusing to repent. Before the seventh trumpet comes an interlude, as chapter 7 came before the seventh seal. That earlier pause showed God’s people protected. This one shows them at work, as witnesses.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>A mighty angel comes down with one foot on the sea and one on the land, holding a small open scroll (<a href=\"#/bible/66/10/1\">10:1–3</a>). Seven thunders speak, and John is told not to write what they said (10:4). It is a reminder that even this book does not disclose everything. The angel swears by the Creator that there will be no more delay: at the seventh trumpet God’s hidden purpose, announced to the prophets, will be complete (10:5–7). John eats the scroll and is told he must prophesy again about many peoples and kings (10:8–11).</p><p>In 11:1–2 he is given a rod and told to measure the temple, the altar and the worshippers. The outer court is left out and handed to the nations for forty-two months. Then come two witnesses, who prophesy in sackcloth for 1,260 days (<a href=\"#/bible/66/11/3\">11:3–6</a>). They are called olive trees and lampstands. They have the powers of Elijah and Moses: fire, drought, water turned to blood, plagues.</p><p>When their testimony is finished, the beast from the Abyss kills them (11:7). Their bodies lie unburied in the great city for three and a half days while the world celebrates. Then God’s breath enters them. They stand, and are called up to heaven in a cloud while their enemies look on (11:11–12). An earthquake follows, and the survivors give glory to God (11:13). That is new. In chapter 9 plagues alone produced no repentance.</p><p>The seventh trumpet sounds at last (11:15–19). Voices in heaven announce that the world’s kingdom now belongs to the Lord and His Christ. The elders give thanks that God has begun to reign and that the time for judgment and reward has come. The heavenly temple opens, and the ark of the covenant is seen.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Three time periods appear here and in the next chapters: forty-two months, 1,260 days, and Daniel’s expression of a time, times and half a time. All equal three and a half years, and all come from Daniel (7:25; 12:7), where the figure marks a limited period of oppression. It is half of seven: severe, but cut short. Elijah’s drought was remembered as lasting the same length (Luke 4:25; James 5:17).</p><p>The olive trees and lampstand come from Zechariah 4, where they stand for the two leaders who rebuilt the temple by God’s Spirit and not by force. Two is also the number of witnesses the law required for valid testimony (Deuteronomy 19:15). Measuring, as in Ezekiel 40, marks something as God’s own and under His protection.</p><p>The word for witness is <a href=\"#/word/G3144\">martus</a>. In a law court it meant one who testifies. In Revelation witnesses so often die for their testimony that the word was becoming our “martyr”.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The two witnesses are identified in several ways. Early writers such as Tertullian and Hippolytus expected Enoch and Elijah, the two men who never died, to return. Many futurists expect Moses and Elijah, or two prophets like them, in a future tribulation. Others take the witnesses as the church itself in its prophetic role, since lampstands are churches in 1:20; <a href=\"#/comm/MHC/66/11/3\">Matthew Henry on 11:3</a> mentions the Enoch and Elijah view and prefers to see God’s faithful ministers, who go on preaching in the worst of times. Historicists pointed to dissenting groups through the medieval centuries.</p><p>The temple of 11:1–2 is read as a rebuilt temple in Jerusalem (dispensational), as the temple standing before AD 70 (a preterist argument for an early date), or as the church, God’s dwelling, kept safe spiritually while exposed to outward attack.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The witnesses’ story is His story repeated. They testify, they are killed in the city where their Lord was crucified (11:8), they are raised, and they go up in a cloud. Revelation called Jesus the faithful witness in its opening lines; His people share both His task and His path. Then the seventh trumpet states the end toward which everything moves: the kingdom is His, and He will reign for ever (11:15). Handel set those words in the “Hallelujah” chorus.</p>"
+}
+],
+"carry": {
+"quote": "He will reign forever and ever",
+"ref": "Revelation 11:15 (BSB)",
+"question": "Where is God asking me to bear witness, knowing that His word is sweet to taste and costly to carry?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Witnesses’ in 11:3 is martus (G3144): a witness; by analogy a martyr",
+"source": "words 66 11:3; lexicon G3144",
+"result": "ok"
+},
+{
+"claim": "‘Mystery’ in 10:7 is mustērion (G3466) – rendered ‘hidden purpose’, word not cited",
+"source": "words 66 10:7; lexicon G3466",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 11:1–2: the measuring refers to Ezekiel 40 (read; the reference is given without attribution)",
+"source": "MHC 66 11:1-2",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 11:3: some think the witnesses are Enoch and Elias; he prefers God’s eminent faithful ministers preaching in the worst of times",
+"source": "MHC 66 11:3-13",
+"result": "corrected – the draft’s vaguer summary was replaced with what he says"
+},
+{
+"claim": "JFB on 11:3: the olive trees and lampstands refer to Zechariah 4 and its two leaders, Joshua and Zerubbabel",
+"source": "JFB 66 11:3",
+"result": "ok"
+},
+{
+"claim": "11:4 cross-references Zechariah 4:2–3, 4:11–14; 10:9 cross-references Ezekiel 2:8–3:3; 11:2 cross-references Daniel 7:25, 12:7 and Ezekiel 40; 11:15 cross-references Daniel 7:14, 7:27",
+"source": "xref 66 11:4, 10:9, 11:2, 11:15",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 11:15",
+"result": "ok"
+},
+{
+"claim": "Tertullian and Hippolytus on Enoch and Elijah; Deuteronomy 19:15; Luke 4:25 and James 5:17; the readings of the temple; Handel’s use of 11:15 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
