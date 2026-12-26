@@ -1,0 +1,82 @@
+{
+"v": 1,
+"idx": 118,
+"ref": "Revelation 4–5",
+"title": "The throne and the Lamb",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Good Roman citizens knew what a throne room looked like, at least from coins and public ceremony: the emperor seated, attendants in ranks, acclamations chanted in unison. John is shown another throne room. Everything in the rest of Revelation depends on who sits at its centre and who is found standing beside Him.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 2–3 looked at seven churches from ground level, with their compromises and their fears. Now a door opens in heaven and John is shown the same world from above. Chapters 4–5 are one scene in two halves, and they are the fixed point from which the seals, trumpets and bowls proceed.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The first thing John sees in heaven is a throne, and someone seated on it (<a href=\"#/bible/66/4/2\">4:2</a>). He does not describe a form. He gives only the colours of precious stones and a rainbow like an emerald. Around the throne are twenty-four elders, crowned and dressed in white. Lightning and thunder come from it, as at Sinai. Seven torches burn before it, and a sea like glass spreads out in front.</p><p>Four living creatures, like a lion, an ox, a man and an eagle, surround the throne (4:6–8). They combine the seraphim of Isaiah 6 with the creatures of Ezekiel 1, and they never stop declaring God holy. Whenever they do, the elders fall down, lay their crowns before the throne, and say that He is worthy because He created all things (4:9–11). Chapter 4 is creation worshipping its Creator.</p><p>Chapter 5 brings a crisis. In God’s right hand is a scroll, written on both sides and sealed with seven seals. An angel asks who is worthy to open it. No one in heaven, on earth or under the earth is found, and John weeps (5:1–4). An elder tells him to stop: the Lion of Judah, the Root of David, has conquered (5:5).</p><p>John looks for the Lion and sees a Lamb, standing as though it had been slaughtered (<a href=\"#/bible/66/5/6\">5:6</a>). The Lamb has seven horns and seven eyes, signs of complete power and complete knowledge. He takes the scroll. Then the worship of chapter 4 begins again in widening circles: the creatures and elders with a new song (5:8–10), countless angels (5:11–12), and finally every creature in the universe (5:13). The song gives the reason. He was slain, and by His blood He bought for God people from every tribe and language.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>A scroll written on both sides recalls the one handed to Ezekiel (Ezekiel 2:9–10). Seven seals would have suggested a legal document; Roman wills were sealed by seven witnesses and could be opened only by someone with the right to do so. Most interpreters take the scroll as God’s plan for judgment and redemption, which cannot go into effect until it is opened.</p><p>The elders’ words in 4:11 had a political edge. The Roman writer Suetonius says that Domitian liked to be addressed as lord and god. How official that title was is debated, but Asia’s cities certainly gave divine honours to emperors. Heaven’s court gives the title to another.</p><p>The word for the Lamb is <a href=\"#/word/G721\">arnion</a>. Outside this book it appears in the New Testament only once (John 21:15). Revelation uses it nearly thirty times, and from here on it is the book’s chief name for Jesus.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The twenty-four elders are taken by many, including <a href=\"#/comm/MHC/66/4/4\">Matthew Henry on 4:4</a>, as the whole people of God, with the number pointing to the twelve tribes and twelve apostles. Others see an order of angels, a heavenly council, or an echo of the twenty-four priestly divisions of 1 Chronicles 24.</p><p>Dispensational interpreters often read the summons to John in 4:1 as a picture of the church being taken up before the tribulation, and note that the word “church” is absent from chapters 4–21. Other readers see only John’s own visionary journey, like those of earlier prophets.</p><p>The bowls of incense in 5:8 are identified as the prayers of the saints. Catholic and Orthodox Christians find here a glimpse of heaven presenting the church’s prayers, and a pattern for liturgy with incense and the thrice-holy hymn. Protestants generally take it as a sign that the prayers of believers on earth reach God’s throne.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>John hears of a Lion and sees a Lamb. The Messiah promised from Judah’s line (Genesis 49:9–10; Isaiah 11:1) has conquered by being killed. The marks of slaughter remain on Him, and He stands. Then comes the most striking fact in the passage. In a book where an angel twice refuses worship, the Lamb receives the same praise as the One on the throne, from every creature, in a single doxology (5:13). The first Christians, who were Jewish monotheists, worshipped Jesus alongside the Father.</p>"
+}
+],
+"carry": {
+"quote": "Worthy is the Lamb, who was slain",
+"ref": "Revelation 5:12 (BSB)",
+"question": "What am I treating as too hopeless to be opened, when the scroll is already in His hands?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Lamb’ in 5:6 is arnion (G721): lamb",
+"source": "words 66 5:6; lexicon G721",
+"result": "ok"
+},
+{
+"claim": "‘Slain’ in 5:6 is sphazō (G4969): to slaughter – described, word not cited",
+"source": "words 66 5:6; lexicon G4969",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 4:4: the elders very probably represent the whole church of God under both Testaments",
+"source": "MHC 66 4:1-11",
+"result": "ok"
+},
+{
+"claim": "Barnes on 4:4 read: the elders have a kingly character and sit on thrones (not cited)",
+"source": "BARNES 66 4:4",
+"result": "ok"
+},
+{
+"claim": "4:8 cross-references Isaiah 6:2–13 and Ezekiel 1:6; 5:5 cross-references Genesis 49:9–10 and Isaiah 11:1, 11:10",
+"source": "xref 66 4:8, 5:5",
+"result": "ok"
+},
+{
+"claim": "Comm link for Matthew Henry points to 4:4, which falls within his entry for 4:1–11",
+"source": "MHC 66 4:1-11",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 5:12",
+"result": "ok"
+},
+{
+"claim": "Roman wills and seven seals; Suetonius on Domitian’s title; frequency of arnion in Revelation and its one other use in John 21:15; the dispensational reading of 4:1; liturgical readings of 5:8 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
