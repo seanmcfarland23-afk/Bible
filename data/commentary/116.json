@@ -1,0 +1,86 @@
+{
+"v": 1,
+"idx": 116,
+"ref": "Revelation 1",
+"title": "The vision of the risen Christ",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Patmos is a rocky island about ten miles long, some forty miles off the coast of what is now Turkey. John was there because of his preaching. On a Sunday he heard a voice behind him, turned round, and saw the friend he had known in Galilee as he now is.</p>",
+"sections": [
+{
+"h": "Before you begin: Revelation",
+"html": "<p>The author gives his name four times: John. He claims no title beyond servant and brother. Justin Martyr and Irenaeus, in the second century, identified him as the apostle, and that remains the traditional view. In the third century Dionysius of Alexandria compared the Greek of Revelation with that of the Gospel, found them too different for one writer, and proposed another John. Many modern scholars agree and speak of a Jewish Christian prophet known to the churches of Asia. Defenders of the apostle point to shared themes, such as the Lamb and the Word, and to the difference of genre and circumstance.</p><p>Irenaeus places the vision near the end of Domitian’s reign, about AD 95, and most scholars accept that. A minority dates it to the late 60s, soon after Nero.</p><p>The book is three things at once: an apocalypse, a prophecy, and a circular letter to seven real churches. It moves from the opening vision (1) and the letters (2–3) to the throne room (4–5), three series of judgments (6–16), the fall of Babylon and the final victory (17–20), and the new creation (21–22). Almost every image comes from the Old Testament. Here the story that began in a garden reaches its end.</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>Jude closed the letters by praising the God who keeps His people and by looking for the Lord’s coming. Revelation opens with that coming announced (1:7) and with the risen Christ already standing among His churches. This is the last book of the New Testament, and it was written to people under the same pressures the letters describe.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The first three verses are a title. The revelation comes from God, through Jesus Christ, by an angel, to John, to the churches. A blessing follows for the one who reads it aloud and for those who hear and keep it. The book was meant to be read out in a gathering, in one sitting.</p><p>Verses 4–8 are a letter opening. Grace and peace come from the eternal God, from the seven Spirits before His throne, and from Jesus Christ. Three titles describe Jesus: faithful witness, firstborn from the dead, ruler of earth’s kings. Then praise breaks out to the one who loves us, has freed us from our sins by His blood, and has made us a kingdom of priests. <a href=\"#/bible/66/1/7\">Verse 7</a> joins Daniel 7:13 and Zechariah 12:10: He comes with the clouds, and those who pierced Him will see Him. In verse 8 God Himself speaks, as the Alpha and the Omega.</p><p>The vision begins at verse 9. John shares with his readers in suffering, kingdom and endurance. He hears a trumpet-like voice telling him to write to seven churches. He turns and sees seven golden lampstands, and among them a figure like a son of man (12–16). The robe and sash, the white hair, the eyes of fire, the feet like bronze, the voice like rushing water all come from Daniel 7 and 10 and Ezekiel 1. The white hair belongs in Daniel to the Ancient of Days. A sword comes from His mouth, and His face shines like the sun.</p><p>John falls down as if dead (<a href=\"#/bible/66/1/17\">17</a>). A hand is laid on him, and he is told not to fear. The speaker is the First and the Last, who died and is alive for ever, and who holds the keys of death. Verse 20 explains two symbols. The lampstands are the churches, and the stars are their angels.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The seven cities lay on a circuit of Roman roads in the province of Asia, listed in the order a courier from Patmos would reach them. Asia was a centre of emperor worship. Its cities competed for the honour of building temples to Caesar. Revelation gives Jesus titles the emperors claimed and tells readers who the real ruler of kings is.</p><p>The book’s first word is <a href=\"#/word/G602\">apokalupsis</a>, a disclosure or unveiling. It names a kind of Jewish writing in which heaven’s view of history is shown through visions and symbols. Numbers, colours and beasts in such writing are a code readers were expected to recognise from the prophets. In verse 10 “the Lord’s” day uses a rare adjective, <a href=\"#/word/G2960\">kuriakos</a>. <a href=\"#/comm/BARNES/66/1/10\">Barnes on 1:10</a> notes it appears elsewhere only of the Lord’s Supper. This is the earliest use of the name Christians gave to Sunday.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Four broad approaches to Revelation run through church history. Preterists hold that most of it was fulfilled in the first century, in the fall of Jerusalem or the struggle with Rome. Historicists, including most of the Reformers, read it as a map of church history from John’s day to the end. Futurists, among them dispensationalists, place chapters 4–22 mainly in a period still to come. Idealists see recurring patterns of conflict between Christ and evil in every age. Many readers combine them. Verse 19 is often taken as an outline; futurists in particular find in it past, present and future sections of the book. These notes will set out the main readings side by side.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>This chapter gives the only extended description of the risen Jesus in the New Testament. John describes Him with features Daniel gave to God, and He takes the divine title of Isaiah 44:6, the first and the last. Yet He says He was dead. The one who shares God’s name has been through the grave and holds its keys. He stands among the lampstands, present with seven struggling congregations. And the hand that holds the stars is the hand He lays on a frightened friend.</p>"
+}
+],
+"carry": {
+"quote": "Do not be afraid. I am the First and the Last",
+"ref": "Revelation 1:17 (BSB)",
+"question": "What fear would lose its grip on me today if I believed He holds the keys of death?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "The first word of the book is apokalupsis (G602): revelation, disclosure",
+"source": "words 66 1:1; lexicon G602",
+"result": "ok"
+},
+{
+"claim": "‘Lord’s’ in 1:10 is kuriakos (G2960): belonging to the Lord",
+"source": "words 66 1:10; lexicon G2960",
+"result": "ok"
+},
+{
+"claim": "Barnes on 1:10: the adjective occurs only here and in 1 Corinthians 11:20, of the Lord’s Supper",
+"source": "BARNES 66 1:10",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry dates the vision to AD 95 and treats the book as given to the apostle John",
+"source": "MHC 66 0, 1:9-20",
+"result": "ok"
+},
+{
+"claim": "1:7 cross-references Daniel 7:13 and Zechariah 12:10; 1:13–14 cross-reference Daniel 7:9, 7:13 and 10:5–6 and Ezekiel 1:26–28",
+"source": "xref 66 1:7, 1:13, 1:14",
+"result": "ok"
+},
+{
+"claim": "‘First and the last’ echoes Isaiah 44:6",
+"source": "xref 66 1:17",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 1:17",
+"result": "ok"
+},
+{
+"claim": "Size and position of Patmos; Justin, Irenaeus and Dionysius of Alexandria on authorship; Domitianic and Neronian dates; the courier route; emperor worship in Asia; the four interpretive approaches – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
