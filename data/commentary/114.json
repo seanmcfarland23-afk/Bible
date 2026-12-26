@@ -1,0 +1,91 @@
+{
+"v": 1,
+"idx": 114,
+"ref": "3 John",
+"title": "Gaius, Diotrephes, Demetrius",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Three men, one small church, and a quarrel over the guest room. Gaius opens his door to travelling preachers. Diotrephes shuts his, and expels anyone who disagrees. This is the shortest book in the New Testament, and it shows the truth of the gospel being tested at the level of ordinary hospitality.</p>",
+"sections": [
+{
+"h": "Before you begin: 3 John",
+"html": "<p>Like 2 John, this letter comes from “the elder”. The same three views apply: John the apostle (the traditional and still widely held position), a separate elder named John, or an unnamed leader of the Johannine circle. Style and phrasing tie it closely to 2 John, and it is usually dated to the same years, around AD 85–95, in the region of Ephesus. Eusebius records that some in the early church hesitated over it, probably because it is brief, private and seldom quoted.</p><p>It is the only one of John’s letters written to a named individual. Gaius was one of the commonest names in the Roman world, and several men in Acts and Paul’s letters bear it; nothing connects any of them to this one with confidence. The letter follows the standard form of a Greek personal letter, including the wish for good health in verse 2.</p><p>The layout is simple: greeting (1–4), praise for Gaius’s hospitality (5–8), the trouble with Diotrephes (9–10), a commendation of Demetrius (11–12), and a close (13–15). It is the mirror image of 2 John. That letter said whom to turn away. This one says whom to welcome.</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>2 John warned a congregation not to house teachers who denied that Christ came in the flesh. 3 John deals with the opposite failure: a church leader refusing to house teachers who were faithful. Read together, the two letters show that hospitality is to be governed by the truth.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The elder greets Gaius as one he loves in the truth and prays that his body may do as well as his soul is doing (1–2). Brothers have arrived with a report that Gaius holds to the truth and lives by it, and the elder says that nothing gives him greater joy than news like that about his children (3–4). The phrase suggests Gaius may have come to faith through him.</p><p>Verses <a href=\"#/bible/64/1/5\">5–8</a> give the substance of the report. Gaius has cared for travelling brothers who were strangers to him, and they have told the elder’s church about it. He is asked to keep doing so and to send them on in a way that honours God. They went out for the sake of the Name and took no support from unbelievers. Those who back them become partners in the work of the truth.</p><p>Then the problem (9–10). The elder wrote to the church, but Diotrephes, who likes to be first, rejects his authority. He spreads malicious talk about the elder, refuses the travelling brothers, forbids others to receive them, and puts those who do out of the church. The elder intends to raise the matter in person.</p><p>Verse 11 turns it into a rule for Gaius: do not copy what is evil, copy what is good. Verse 12 offers a good example. Demetrius, probably the bearer of the letter, is vouched for by everyone, by the truth itself, and by the elder. The close matches 2 John: more to say, better said face to face. It ends with a wish of peace and greetings to friends by name.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Verse 6 uses a near-technical term of early Christian mission, <a href=\"#/word/G4311\">propempō</a>, to send someone forward on a journey. It meant supplying food, money and sometimes companions for the next stage, and Paul uses it when he asks churches for the same help. Verse 7 gives the reason. Wandering philosophers and priests of various cults commonly collected money from their audiences. These preachers refused to, so that the gospel would not look like one more trade. <a href=\"#/comm/BARNES/64/1/7\">Barnes on verse 7</a> makes the same point: they avoided any charge of preaching for gain.</p><p>The description of Diotrephes in verse 9 is one rare Greek word, <a href=\"#/word/G5383\">philoprōteuō</a>, to love being first. It occurs nowhere else in the New Testament. Nothing in the letter accuses him of false teaching. His name means “nourished by Zeus”, which suggests a pagan background. Matthew Henry notes that it is a Gentile name.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The health wish in verse 2 is a centrepiece of prosperity teaching, which takes it as a promise that God wills financial and physical well-being for every believer. Most interpreters across the traditions read it as the customary good wish of an ancient letter, sincere but not a doctrinal promise.</p><p>Diotrephes has been read in more than one way too. Some historians see in him an early example of a single local bishop asserting control, and in the elder an older, wider authority. Others see only a personal clash. Churches with bishops and churches without have each found a warning here against the abuse of office, and the text supports that much without settling questions of church order.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>This letter never uses the words Jesus or Christ. He is present as “the Name” in verse 7, the way devout Jews spoke of God Himself. The missionaries go out for His sake, and what is done for them is done for Him; He had told His disciples that whoever receives them receives Him (Matthew 10:40). Diotrephes stands as His opposite. Jesus said that whoever wants to be first must be servant of all, and He came to serve and to give His life.</p>"
+}
+],
+"carry": {
+"quote": "do not imitate what is evil, but what is good",
+"ref": "3 John 11 (BSB)",
+"question": "Whose work for the gospel could I send forward this month, and where do I like being first?"
+},
+"book_end": "This reading completes 3 John. Next comes Jude.",
+"doorways": [],
+"checks": [
+{
+"claim": "‘Send them on their way’ in verse 6 is propempō (G4311): to send forward, escort or aid in travel",
+"source": "words 64 1:6; lexicon G4311",
+"result": "ok"
+},
+{
+"claim": "‘Loves to be first’ in verse 9 is philoprōteuō (G5383): to love to be first",
+"source": "words 64 1:9; lexicon G5383",
+"result": "ok"
+},
+{
+"claim": "‘Fellow workers’ in verse 8 is sunergos (G4904) – described as partners, word not cited",
+"source": "words 64 1:8; lexicon G4904",
+"result": "ok"
+},
+{
+"claim": "Barnes on verse 7: they took nothing from the Gentiles to avoid the charge of a mercenary spirit",
+"source": "BARNES 64 1:7",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on verse 9: Diotrephes is a Gentile name; his fault is pride and ambition",
+"source": "MHC 64 1:9-11",
+"result": "ok"
+},
+{
+"claim": "Verse 9 cross-references include Matthew 10:40–42 and Mark 10:35–45 (first and servant)",
+"source": "xref 64 1:9",
+"result": "ok"
+},
+{
+"claim": "The BSB numbers 14 verses; the ESV and Greek editions divide the close into 13–15, which the layout summary follows",
+"source": "data/bible/BSB/64",
+"result": "kept – versification differs between editions"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/64 1:11",
+"result": "ok"
+},
+{
+"claim": "3 John as the shortest New Testament book; Eusebius on its disputed status; meaning of the name Diotrephes; itinerant philosophers collecting money; prosperity reading of verse 2; Diotrephes as an early bishop – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
