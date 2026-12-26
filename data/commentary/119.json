@@ -1,0 +1,86 @@
+{
+"v": 1,
+"idx": 119,
+"ref": "Revelation 6–7",
+"title": "The seals",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A denarius was a labourer’s pay for one day. In the third seal it buys a single quart of wheat, enough bread for one person and nothing for the family. John’s readers could do that sum in their heads. The four horsemen ride through the world they already lived in.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>In chapter 5 the slain Lamb took the sealed scroll from God’s hand and all creation worshipped. Now He opens it, one seal at a time. Chapter 6 covers six seals. Chapter 7 is a pause before the seventh, and it answers the question on which chapter 6 ends.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The first four seals belong together (<a href=\"#/bible/66/6/1\">6:1–8</a>). Each time, a living creature calls and a horse and rider come out. The white horse carries a conqueror with a bow. The red takes peace from the earth. The black carries scales and brings famine prices. The pale horse carries Death, with Hades behind, and a quarter of the earth is given over to sword, hunger, disease and wild animals. The colours come from the horses of Zechariah 1 and 6. The list of woes is Ezekiel’s four judgments (Ezekiel 14:21). The riders act only as they are permitted, and it is the Lamb who breaks each seal.</p><p>The fifth seal changes the scene (6:9–11). Under the altar are those killed for God’s word. They ask how long it will be before He judges. Each is given a white robe and told to rest until the number of their fellow servants is complete. The sixth seal (6:12–17) brings the collapse of the created order: earthquake, darkened sun, falling stars, the sky rolled up. Kings and slaves alike hide in caves and call on the rocks to cover them from God’s face and from the wrath of the Lamb. They ask who can stand.</p><p>Chapter 7 answers. Four angels hold back the winds until God’s servants are sealed on their foreheads (7:1–3). John hears the number: 144,000, twelve thousand from each of twelve tribes (7:4–8). Then he looks and sees a crowd no one could count, from every nation, in white robes with palm branches, before the throne (<a href=\"#/bible/66/7/9\">7:9–12</a>). An elder explains that they have come out of the great tribulation and washed their robes in the Lamb’s blood (7:13–14). The chapter ends with promises from Isaiah: no hunger, no thirst, no scorching sun, and every tear wiped away (7:15–17).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The order of the seals follows Jesus’ own teaching on the Mount of Olives: war, famine, plague, persecution, then signs in sun, moon and stars (Matthew 24; Mark 13; Luke 21). The sealing draws on Ezekiel 9:4, where a mark on the forehead protects the faithful in Jerusalem before judgment falls. A seal marked ownership. Here it protects against God’s judgments, though not against martyrdom, as the fifth seal shows.</p><p>The list of tribes is unusual. Judah, the Messiah’s tribe, comes first. Dan is missing, and Joseph and Manasseh are both named. No Old Testament list matches it.</p><p>The fourth horse is <a href=\"#/word/G5515\">chlōros</a>, the ordinary Greek word for green, as of grass. Applied to a horse it means a sickly, greenish pallor. It is the colour of a corpse.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The first rider divides interpreters. An old view, held by <a href=\"#/comm/MHC/66/6/2\">Matthew Henry on 6:2</a>, sees Christ and the advance of the gospel, since Christ rides a white horse in 19:11. Many modern interpreters see military conquest, or a counterfeit of Christ, because the other three riders are all disasters.</p><p>The 144,000 are read in three main ways. Dispensational interpreters take them as Jewish believers from the literal tribes during a future tribulation, distinct from the Gentile crowd. Many Reformed, Catholic and other interpreters take the number as a symbol of the whole church as God’s Israel, and the crowd as the same people seen from another angle: John hears a number and sees a multitude, as he heard of a Lion and saw a Lamb. Others think of Jewish Christians in every age. The great tribulation is likewise taken either as a final period or as the church’s suffering throughout history.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>The moral objection here is that the martyrs’ prayer in 6:10 sounds like a demand for revenge, at odds with Jesus’ command to love enemies. The replies deserve weighing. The martyrs do not avenge themselves; they hand the matter to God, as Romans 12:19 directs. Their words echo the Psalms and Jesus’ own parable about God giving justice to those who cry to Him (Luke 18:7–8). And a God who never judged murder would not be good. What remains hard is the delay. They are told to wait, and that more will die.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Two phrases about the Lamb stand side by side. The world’s powerful flee from the wrath of the Lamb (6:16). The crowd in white is led by the Lamb as their shepherd (7:17). He is the same in both. The one who was slain is the judge no one can evade, and He is the shepherd of Psalm 23 leading His flock to living water. Those who can stand on the great day are those washed in His blood.</p>"
+}
+],
+"carry": {
+"quote": "God will wipe away every tear from their eyes",
+"ref": "Revelation 7:17 (BSB)",
+"question": "Whose tears, mine or another’s, do I need to place today in the hands of the Lamb who shepherds?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Pale’ in 6:8 is chlōros (G5515): green, greenish",
+"source": "words 66 6:8; lexicon G5515",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 6:2: the rider on the white horse is the Lord Jesus",
+"source": "MHC 66 6:1-2",
+"result": "ok"
+},
+{
+"claim": "JFB on 6:2 also identifies the rider as Christ (read, not cited)",
+"source": "JFB 66 6:2",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 7:4–8 notes that Dan is omitted and the order of tribes altered (read; the fact is stated without attribution)",
+"source": "MHC 66 7:1-12",
+"result": "ok"
+},
+{
+"claim": "7:3 cross-references Ezekiel 9:4; 6:10 cross-references Luke 18:7–8, Romans 12:19 and Zechariah 1:12; 7:16–17 cross-reference Isaiah 49:10, 25:8 and Psalm 23",
+"source": "xref 66 7:3, 6:10, 7:16, 7:17",
+"result": "ok"
+},
+{
+"claim": "Comm link for Matthew Henry points to 6:2, which falls within his entry for 6:1–2",
+"source": "MHC 66 6:1-2",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 7:17",
+"result": "ok"
+},
+{
+"claim": "The denarius as a day’s wage; Ezekiel 14:21 and the Olivet discourse as background to the seals; readings of the 144,000 and the great tribulation – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
