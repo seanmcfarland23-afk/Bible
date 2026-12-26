@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 120,
+"ref": "Revelation 8–9",
+"title": "The trumpets",
+"date": "2026-12-26",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Heaven has been loud for four chapters: thunder, songs, the cry of martyrs, the shout of a crowd past counting. When the seventh seal is opened it all stops. For about half an hour there is silence. Then an angel walks to the altar with a censer, and the prayers of God’s people go up.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Six seals were opened in chapter 6, and chapter 7 showed God’s people sealed and safe before the throne. The seventh seal now opens into a new series of seven trumpets. This reading covers the first six. As with the seals, there will be a pause before the seventh.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The silence of <a href=\"#/bible/66/8/1\">8:1</a> is followed by a scene at the altar (8:2–5). Seven angels receive trumpets. Another angel offers incense with the prayers of all the saints, and the smoke rises before God. Then he fills the censer with fire from the same altar and throws it on the earth. The order matters. The judgments that follow are, in part, God’s answer to prayer, including the “how long” of the martyrs in 6:10.</p><p>The first four trumpets strike the natural world (8:7–12): the land, the sea, the fresh water, and the lights of heaven. Hail and fire burn the trees. Something like a blazing mountain falls into the sea. A star called Wormwood turns rivers bitter, and people die of the water. A third of the day goes dark. Each time it is a third that is struck, never the whole. An eagle then announces three woes for the three trumpets still to come (8:13).</p><p>The fifth trumpet (<a href=\"#/bible/66/9/1\">9:1–12</a>) opens the Abyss. Out of its smoke come locusts unlike any insect: they look like war horses, with human faces and scorpions’ tails. They may not touch plants, or anyone who has God’s seal. They may torment the rest for five months but not kill. Their king is the angel of the Abyss. The sixth trumpet (9:13–19) releases four angels held at the Euphrates and a mounted army beyond counting, and a third of humanity dies.</p><p>The last two verses give the point of it all (9:20–21). Those who survive do not repent. They keep their idols, their violence, their sorcery, their immorality and their theft. The trumpets were warnings, and the warnings went unheeded.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Much of this is the exodus over again. Hail and fire, water turned to blood, darkness and locusts were all plagues on Egypt (Exodus 7–10), and the locust army also draws on Joel 1–2. In Israel trumpets sounded alarms, called assemblies and brought down Jericho on the seventh day. The fractions matter too. The seals touched a quarter; the trumpets touch a third. Judgment is growing heavier but is still partial, leaving room to turn back.</p><p>The Euphrates was Rome’s eastern frontier. Beyond it lay the Parthians, whose mounted archers had beaten Roman armies. An invasion from that direction was the standing nightmare of the eastern provinces.</p><p>The locusts’ king has two names in 9:11. The Hebrew is Abaddon, “destruction”, used in Job and Proverbs for the realm of the dead. The Greek is <a href=\"#/word/G623\">Apolluōn</a>, “destroyer”. <a href=\"#/comm/BARNES/66/9/11\">Barnes on 9:11</a> explains both.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Preterists connect the trumpets with the Jewish war of AD 66–70 and the horrors of Jerusalem’s siege. Historicists matched them to later events. <a href=\"#/comm/MHC/66/9/1\">Matthew Henry</a>, writing in that Protestant tradition, links the fallen star of the fifth trumpet with the rise of papal claims and the sixth trumpet with the Turkish power. Futurists expect these judgments in a tribulation still ahead, some taking the details as literal ecological disaster and the armies as demonic or human forces. Idealists see warning judgments that recur through the whole age.</p><p>A second question is sequence. Some read seals, trumpets and bowls as one continuous timeline. Others, following a line of interpretation as old as Victorinus in the third century, think each series covers the same ground again with greater intensity, since each ends at the final judgment.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus is not named in these two chapters, but He frames them. It is the Lamb who opens the seventh seal (8:1), so the trumpets sound under His authority. Those marked as His are not touched by the torment from the Abyss (9:4). And the purpose of the plagues matches His own preaching. When people told Him of disasters, He said that unless they repented they too would perish (Luke 13:1–5). Even here judgment is held to a fraction, and the door to repentance is open.</p>"
+}
+],
+"carry": {
+"quote": "the smoke of the incense, together with the prayers of the saints",
+"ref": "Revelation 8:4 (BSB)",
+"question": "Do I pray as though my prayers reach the throne and matter to what God does in the world?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "The Greek name in 9:11 is Apolluōn (G623): destroyer; the Hebrew name is Abaddōn (G3)",
+"source": "words 66 9:11; lexicon G623, G3",
+"result": "ok"
+},
+{
+"claim": "Abaddon means ‘destruction’; the lexicon glosses G3 as ‘a destroying angel’",
+"source": "lexicon G3; BARNES 66 9:11",
+"result": "kept – ‘destruction’ is the meaning of the Hebrew noun, as Barnes also says"
+},
+{
+"claim": "Barnes on 9:11: Abaddon means destruction; Apollyon, from the verb to destroy, means destroyer",
+"source": "BARNES 66 9:11",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 9:1–12: the fallen star is connected with the bishop of Rome’s claim to be universal bishop",
+"source": "MHC 66 9:1-12",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 9:13–21: the Turkish power arose at the Euphrates and seems to be the subject of the vision",
+"source": "MHC 66 9:13-21",
+"result": "ok"
+},
+{
+"claim": "‘Repent’ in 9:20–21 is metanoeō (G3340) – described, word not cited",
+"source": "words 66 9:20; lexicon G3340",
+"result": "ok"
+},
+{
+"claim": "8:7 cross-references Exodus 9:23–25; 9:3 cross-references Exodus 10:4–15 and Joel 1:4, 2:25; 8:3 cross-references Psalm 141:2 and 5:8",
+"source": "xref 66 8:7, 9:3, 8:3",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 8:4",
+"result": "ok"
+},
+{
+"claim": "Parthia and the Euphrates frontier; Abaddon in Job and Proverbs; preterist, futurist and idealist readings; Victorinus and recapitulation – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
