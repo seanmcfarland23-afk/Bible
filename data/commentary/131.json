@@ -1,0 +1,83 @@
+{
+"v": 1,
+"idx": 131,
+"ref": "Genesis 10–11",
+"title": "The nations and Babel",
+"date": "2026-12-27",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Babylon’s great temple tower was called Etemenanki, the house of the foundation of heaven and earth. King Nabopolassar recorded that his god had ordered him to set its base in the underworld and raise its top to rival the sky. Genesis has its own view of that project, and tells it with some humour.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The flood is over, and Noah’s three sons have been told to fill the earth. Chapter 9 ended with a blessing on Shem and a curse on Canaan. Chapters 10–11 show the family becoming the nations, explain why they are divided, and then narrow to a single household in Mesopotamia. This is the last reading before Abraham.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 10 is a map in the form of a family tree. Japheth’s descendants come first, the distant peoples of the north and the coasts (10:2–5). Ham’s follow: Egypt, Cush, Canaan, and the great cities of Mesopotamia founded by Nimrod (10:6–20). Shem’s come last, because the story will continue through them (10:21–31). Seventy peoples are named by the usual count. Israel is not among them. It does not yet exist, and when it does it will be one family among many, all descended from one man (<a href=\"#/bible/1/10/32\">10:32</a>).</p><p>Three times the chapter says the nations spread out by their languages. Chapter 11 then steps back to say how that happened. People with one language settle in Shinar and decide to build a city and a tower with its top in the heavens. They name two motives: to make a name for themselves, and to avoid being scattered (<a href=\"#/bible/1/11/4\">11:1–4</a>). God had told them to fill the earth. <a href=\"#/comm/CALVIN/1/11/4\">Calvin on 11:4</a> calls this the world’s perpetual folly: to neglect heaven and seek immortality on earth. The story turns at verse 5. The tower meant to reach heaven is so small that the LORD comes down to see it. Their “come, let us” is answered by His, their speech is confused, and they are scattered after all (11:5–9).</p><p>Then a second genealogy of Shem runs ten generations to Terah (11:10–26). The lifespans shrink steadily. Terah’s family leaves Ur for Canaan and stops halfway, in Haran (<a href=\"#/bible/1/11/31\">11:27–32</a>). One detail is left hanging: Abram’s wife Sarai has no child (11:30). The line that carries the promise appears to end here.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Shinar is Babylonia, the river plain of southern Iraq. It has no building stone, so its builders fired clay bricks and set them in bitumen, as 11:3 describes for readers in stony Canaan. Its cities were dominated by ziggurats, stepped temple towers that priests thought of as stairways between earth and the gods.</p><p>The Babylonians explained their city’s name as “gate of the god”. Genesis gives it another meaning by a pun on the verb <a href=\"#/word/H1101A\">balal</a>, to mix or confuse. To Israel, the proud city’s name sounded like babble.</p><p>A second wordplay matters more. The builders want a name, in Hebrew <i>shem</i>. The genealogy that follows is the line of Shem, and in the next chapter God promises Abram the great name that Babel tried to seize.</p><p>One historical note. The Chaldeans appear in Mesopotamian records only from about the ninth century BC, long after Abraham. Most scholars take “Ur of the Chaldeans” as a later scribe’s clarification for his readers. Some propose a different, northern Ur.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Luke carries Jesus’ ancestry through these same names: Terah, Nahor, Serug, back to Shem (Luke 3:34–36). The New Testament also presents His work as the healing of Babel. At Pentecost the Spirit comes down and people from many nations hear the same message, each in his own language (Acts 2:4–11). The languages remain, and the division between the peoples is overcome. Paul told the Athenians that God made every nation from one man (Acts 17:26). And where the builders of Babel sought a name for themselves, God gave Jesus the name above every name (Philippians 2:9), because He went down and did not grasp.</p>"
+}
+],
+"carry": {
+"quote": "that we may make a name for ourselves",
+"ref": "Genesis 11:4 (BSB)",
+"question": "What am I building mainly so that my own name will last, and what would it mean to receive a name from God instead?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Confused’ in 11:7 and 11:9 is balal (H1101A): to mix, mingle, confuse; Babel (H894) is glossed ‘confusion (by mixing)’",
+"source": "words 1 11:7, 11:9; lexicon H1101A, H894",
+"result": "ok"
+},
+{
+"claim": "‘Name’ in 11:4 is shem (H8034): name, reputation, fame",
+"source": "words 1 11:4; lexicon H8034",
+"result": "ok"
+},
+{
+"claim": "‘Came down’ in 11:5 is yarad (H3381); ‘barren’ in 11:30 is aqar (H6135); the verb ‘make bricks’ in 11:3 is lavan (H3835) – described, words not cited",
+"source": "words 1 11:5, 11:30, 11:3; lexicon H3381, H6135, H3835",
+"result": "ok"
+},
+{
+"claim": "The phrase ‘by their languages’ occurs three times in chapter 10 (10:5, 20, 31); the Shem genealogy of 11:10–26 runs ten generations from Shem to Abram",
+"source": "data/bible/BSB/1 ch. 10–11",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 11:5–9 (God defeats proud projects by dividing tongues) and Calvin on 11:4 (‘to neglect heaven, and to seek immortality on earth’) were read; Calvin is cited in the text",
+"source": "MHC 1 11:5-9; CALVIN 1 11:4",
+"result": "ok"
+},
+{
+"claim": "11:7 cross-references Acts 2:4–11; 10:32 and 11:9 cross-reference Acts 17:26",
+"source": "xref 1 11:7, 10:32, 11:9",
+"result": "ok"
+},
+{
+"claim": "Luke 3:34–36 and Philippians 2:9 – not among the app’s cross-references for these verses",
+"source": "xref 1 11:4, 11:10",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 11:4",
+"result": "ok"
+},
+{
+"claim": "Etemenanki and Nabopolassar’s building inscription; ziggurats; Bab-ili as ‘gate of the god’; the count of seventy nations; the date of the Chaldeans and the northern Ur proposal – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
