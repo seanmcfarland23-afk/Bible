@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 130,
+"ref": "Genesis 7–9",
+"title": "The flood and the covenant",
+"date": "2026-12-27",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>In 1872 George Smith, an assistant at the British Museum, pieced together a clay tablet from the ruins of Nineveh and found himself reading about a great flood: a boat, animals, a mountain landing, birds sent out, a sacrifice. It was the eleventh tablet of Gilgamesh. London was astonished. The questions it raised are still worth asking, and Genesis holds up under them.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 6 ended with the ark built and Noah obedient in every detail. The earth was filled with violence, and God had announced both judgment and a covenant. Chapters 7–9 tell the flood itself, the new start afterwards, and the first sign that the new start has the old problem.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Noah is told to board, with seven pairs of each clean animal and one pair of the rest (7:1–5). The family and the animals enter, and the LORD Himself shuts the door (<a href=\"#/bible/1/7/16\">7:16</a>). Then creation is undone. On day two God had separated the waters above from the waters below; now the deep bursts up, the sky opens, and the two meet again (7:11). The waters rise over the mountains and everything that breathes on land dies (7:17–24).</p><p>The turn comes in one sentence: God remembered Noah (<a href=\"#/bible/1/8/1\">8:1</a>). From here the story runs backwards through its own steps. The waters fall, the mountains appear, and the periods of days repeat in reverse. A wind moves over the water as the Spirit did in 1:2. The ark grounds on Ararat. Noah sends a raven, then a dove three times, and waits (8:6–12). He does not leave until God tells him to (8:15–19).</p><p>His first act is worship. God accepts the offering and resolves never again to destroy all life, though the human heart has not changed (8:20–22). Noah is then addressed as a second Adam: be fruitful, fill the earth (9:1). There are differences. Animals now fear people, meat is permitted, blood is not, and human life is protected because it carries God’s image (9:2–6). God binds Himself by covenant to every living creature and sets His bow in the clouds as the sign (<a href=\"#/bible/1/9/13\">9:8–17</a>).</p><p>The reading ends in a vineyard. Noah lies drunk and exposed, Ham dishonours him, and the other brothers cover him. Noah’s curse falls on Ham’s son Canaan (9:20–27). As with Adam, the new beginning has a garden, fruit, nakedness and a curse.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>When God “remembered” Noah, the verb is <a href=\"#/word/H2142\">zakhar</a>. In Hebrew it does not imply that He had forgotten. To remember is to act on a commitment, as when God remembers Rachel or His covenant with Abraham. <a href=\"#/comm/MHC/1/8/1\">Matthew Henry on 8:1</a> adds the human side: shut in with no word about how long, Noah may well have thought himself forgotten.</p><p>The word for the sign in 9:13 is the ordinary one for an archer’s bow. Many readers take it as God’s weapon hung up, a sign of peace.</p><p>Ararat is not a single peak in the text but a region, the ancient kingdom of Urartu around Lake Van in modern eastern Turkey and Armenia.</p><p>The curse in 9:25 names Canaan, ancestor of the peoples Israel later met in the land. It says nothing about Africa or skin colour. Its use to defend the enslavement of Africans was a serious abuse of the text.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Three objections are commonly raised.</p><p><b>Borrowing.</b> Mesopotamian flood stories are older in written form than Genesis and share striking details. Some conclude that Genesis adapts them. Others answer that shared details are what one expects if several peoples remembered a real catastrophe. Either way the differences are large. The Mesopotamian gods send the flood on a whim, cower at it, and crowd hungrily around the sacrifice. Genesis has one God, a moral cause, and a covenant.</p><p><b>Sources.</b> Critics see two accounts spliced together: one pair of animals or seven, forty days or a hundred and fifty. Defenders of unity note that the extra clean animals are needed for the sacrifice, that the day-counts fit one calendar, and that the whole narrative is built as a mirror around 8:1.</p><p><b>Geology.</b> Mainstream geology finds no evidence of a single flood covering the planet. Young-earth interpreters read the rock record differently and defend a global flood. Others hold that the flood was vast but regional, described from the standpoint of those within it, and point out that “all the earth” can mean the known world, as in Genesis 41:57. Christians hold both views, and the matter is not settled.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament treats the flood as a pattern of final judgment and rescue. Peter sets it beside the coming day of the Lord (2 Peter 3:6–7). Noah’s sacrifice is called a pleasing aroma, and Paul uses that phrase for Christ’s self-offering (Ephesians 5:2). Noah’s offering held back judgment, and Christ’s bore it. Through Isaiah, God compared His promise to Noah with a covenant of peace that will not be removed (Isaiah 54:9–10). And when John is shown heaven’s throne, a rainbow encircles it (Revelation 4:3). God rules with the covenant sign in view.</p>"
+}
+],
+"carry": {
+"quote": "But God remembered Noah",
+"ref": "Genesis 8:1 (BSB)",
+"question": "Where do I feel shut in and forgotten, and can I wait there, as Noah did, until God says to come out?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Remembered’ in 8:1 is zakhar (H2142): to remember, recall, call to mind",
+"source": "words 1 8:1; lexicon H2142; xref 1 8:1 (Genesis 30:22; Exodus 2:24)",
+"result": "ok"
+},
+{
+"claim": "‘Rainbow’ in 9:13 is qeshet (H7198), the word for a hunting or battle bow – described, word not cited",
+"source": "words 1 9:13; lexicon H7198",
+"result": "ok"
+},
+{
+"claim": "‘Wind’ in 8:1 is ruach (H7307), the word used of the Spirit in 1:2; ‘deep’ in 7:11 is tehom (H8415), as in 1:2; ‘image’ in 9:6 is tselem (H6754) – described, words not cited",
+"source": "words 1 8:1, 7:11, 9:6; lexicon H7307, H8415, H6754",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 8:1: Noah seemed to be forgotten in the ark and perhaps began to think himself so, not having been told how long he would be confined",
+"source": "MHC 1 8:1-3",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 9:24–27 and Keil and Delitzsch on 7:17–24 were read; not cited in the text",
+"source": "MHC 1 9:24-27; KD 1 7:17-24",
+"result": "ok"
+},
+{
+"claim": "8:21 cross-references Ephesians 5:2, 2 Peter 3:6–7 and Isaiah 54:9–10; 9:13 cross-references Revelation 4:3; 7:11 cross-references Genesis 1:7",
+"source": "xref 1 8:21, 9:13, 7:11",
+"result": "ok"
+},
+{
+"claim": "Genesis 41:57 as an example of ‘all the earth’ for the known world – not among the app’s cross-references for these verses",
+"source": "none",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 8:1",
+"result": "ok"
+},
+{
+"claim": "George Smith and the Gilgamesh flood tablet (1872); details of the Mesopotamian flood stories; Ararat as Urartu; the mirror structure around 8:1; the misuse of 9:25 to defend slavery; the state of geological opinion – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
