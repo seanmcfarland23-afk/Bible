@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 125,
+"ref": "Revelation 19–20",
+"title": "The Rider, the thousand years, the judgment",
+"date": "2026-12-27",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>When Handel needed words for the best-known chorus in <i>Messiah</i>, his librettist went to this reading. The Hallelujah, the Lord God reigning, the King of kings and Lord of lords: all of it is Revelation 19. The same two chapters hold the most disputed six verses in the book.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 18 ended in silence, with Babylon’s music stopped and heaven told to rejoice. Chapter 19 opens with heaven doing so. The prostitute is gone, and John now watches the remaining enemies fall in the reverse order of their arrival: the beast and false prophet, then the dragon, then death itself.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>A vast crowd in heaven praises God for judging the prostitute (19:1–5). Then the praise turns from a funeral to a wedding: the marriage of the Lamb has come, and His bride is dressed in fine linen, which John says stands for the righteous deeds of the saints (<a href=\"#/bible/66/19/7\">19:6–9</a>). Overwhelmed, John falls before the angel and is told sharply to worship God alone (19:10).</p><p>Heaven opens and a rider appears on a white horse (19:11–16). He has four names: Faithful and True, a name no one knows but Himself, the Word of God, and King of kings and Lord of lords. His robe is dipped in blood. His only weapon is the sword from His mouth. The beast and the kings gather to fight Him, and no fighting is narrated. The beast and false prophet are seized and thrown into the lake of fire, and the rest fall to the sword of His word (19:17–21).</p><p>Chapter 20 deals with the dragon. An angel binds him in the abyss for a thousand years so that he cannot deceive the nations (20:1–3). John sees thrones, and the souls of the martyrs, who live and reign with Christ for the thousand years. He calls this the first resurrection (<a href=\"#/bible/66/20/4\">20:4–6</a>). Afterwards Satan is released, gathers Gog and Magog against the camp of the saints, and is destroyed by fire from heaven (20:7–10). Then a great white throne. Earth and sky flee. The dead stand before it, books are opened, and each is judged by what he has done. Another book, the book of life, decides the outcome. Death and Hades are themselves thrown into the lake of fire (20:11–15).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The word <a href=\"#/word/G239\">hallēlouia</a> is Hebrew carried into Greek letters: praise Yah, the short form of God’s name. It closes many psalms, yet in the New Testament it appears only here, four times in six verses.</p><p>The rider is drawn from Isaiah. The blood-stained robe and the winepress come from Isaiah 63:1–6, where God returns alone from judging Edom. The sword of His mouth is from Isaiah 11:4. Gog and Magog come from Ezekiel 38–39, where Gog is a northern prince; John widens the name to cover the nations at the four corners of the earth. The opened books come from Daniel 7:10. Ancient cities kept citizen rolls, and a name could be struck off; the book of life is the register of the city about to appear in chapter 21.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The thousand years divide Christians more than any other passage in Revelation.</p><p><b>Premillennial.</b> Christ returns in chapter 19 and then reigns on earth for the thousand years of chapter 20. The sequence reads naturally, and “came to life” is taken as bodily in both 20:4 and 20:5. Justin Martyr and Irenaeus held this in the second century. Dispensational premillennialists add a distinct future for national Israel in that kingdom.</p><p><b>Amillennial.</b> Chapter 20 goes back to the start, as chapter 12 did. Satan was bound at Christ’s first coming (Matthew 12:29), so that the nations can now hear the gospel. The thousand years are the present age, and the first resurrection is either new birth or the life of departed believers with Christ. Augustine argued this, and it became the common view of Catholic, Orthodox, Lutheran and many Reformed churches.</p><p><b>Postmillennial.</b> The gospel will prevail widely in history, producing a long era of peace, and Christ returns after it. <a href=\"#/comm/MHC/66/20/1\">Matthew Henry on 20:1–10</a> leans this way, expecting a long season of peace for the church and a reign he calls spiritual, not secular.</p><p>All three confess what the creeds confess: Christ will return bodily, the dead will be raised, and He will judge.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>John’s Gospel opens by calling Him the Word. Here the title returns on a battlefield (19:13). The same chapter calls Him the Lamb and a bridegroom, and the three belong together. Many readers since the early church have taken the blood on His robe, there before any battle, as His own. He conquers by speaking, as He created. And the one whom the beast’s victims refused to deny is named Faithful and True, the reliable witness of 3:14. The judge of chapter 20 is the same person as the bridegroom of chapter 19.</p>"
+}
+],
+"carry": {
+"quote": "the marriage of the Lamb has come",
+"ref": "Revelation 19:7 (BSB)",
+"question": "Do I think of the end of all things more as a courtroom or as a wedding, and what does that say about how I see Him?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Hallelujah’ in 19:1, 3, 4, 6 is G239: praise ye Jah",
+"source": "words 66 19:1; lexicon G239",
+"result": "kept – the verse word list transliterates hallēlouia (rough breathing), the lexicon allēlouia; the word-list form is used"
+},
+{
+"claim": "‘Word’ in 19:13 is logos (G3056) – described, word not cited",
+"source": "words 66 19:13; lexicon G3056",
+"result": "ok"
+},
+{
+"claim": "‘Thousand’ in 20:2–7 is chilioi (G5507) – described, word not cited",
+"source": "words 66 20:2, 20:4; lexicon G5507",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 20:1–10: the church has a considerable time of peace and prosperity; the resurrection may be taken literally or figuratively; the saints’ authority is ‘rather of a spiritual than of a secular nature’",
+"source": "MHC 66 20:1-10",
+"result": "ok"
+},
+{
+"claim": "Barnes on 20:4 was read: he argues against a literal resurrection and personal earthly reign; not cited in the text",
+"source": "BARNES 66 20:4",
+"result": "ok"
+},
+{
+"claim": "19:13 cross-references Isaiah 63:1–6 and John 1:1; 19:15 cross-references Isaiah 11:4; 20:8 cross-references Ezekiel 38:1–39:1; 20:12 cross-references Daniel 7:10",
+"source": "xref 66 19:13, 19:15, 20:8, 20:12",
+"result": "ok"
+},
+{
+"claim": "Matthew 12:29 as the amillennial parallel for the binding of Satan – not among the app’s cross-references for 20:2",
+"source": "xref 66 20:2",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 19:7",
+"result": "ok"
+},
+{
+"claim": "Handel’s Hallelujah chorus text; Justin, Irenaeus and Augustine on the millennium; ancient citizen registers – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
