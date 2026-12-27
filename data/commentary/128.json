@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 128,
+"ref": "Genesis 3–4",
+"title": "The fall, Cain and Abel",
+"date": "2026-12-27",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>In the Epic of Gilgamesh the hero finds a plant that restores youth, and a snake carries it off while he bathes. The ancient world already linked serpents with lost immortality. Genesis tells it differently. Nothing is stolen here. A man and a woman are talked out of trusting God, and they hand life over themselves.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 2 ended with a man and a woman in a garden, at work, unashamed, under one command. Chapters 3–4 explain why the world we know does not look like that. They move from the first sin to the first murder in a single generation, and by the end a man is boasting of killing.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The serpent opens with a question that distorts God’s command, then flatly denies the penalty and suggests God is holding something back (3:1–5). The woman looks, takes and eats; the man, who was with her, eats too (<a href=\"#/bible/1/3/6\">3:6</a>). Their eyes do open, and what they see is their own nakedness. They sew leaves and hide (3:7–8).</p><p>God comes looking and asks questions He knows the answers to (3:9–13). The man blames the woman and, behind her, God. The woman blames the serpent. Sentence follows in the order of the offence. The serpent is cursed, and told that the woman’s offspring will crush his head at the cost of a wounded heel (<a href=\"#/bible/1/3/15\">3:14–15</a>). The woman will know pain in childbearing and strain in marriage (3:16). The man will fight the ground for bread until he returns to it (3:17–19). Only the serpent and the ground are cursed, not the couple. God clothes them in skins and sends them out, and cherubim guard the way back to the tree of life (3:21–24).</p><p>Chapter 4 repeats the pattern one generation on. Two brothers bring offerings. God accepts Abel’s and not Cain’s, warns Cain that sin is lying in wait for him, and is ignored (4:1–7). Cain kills his brother in a field. Again God asks a question, again there is evasion, a curse, and banishment eastward, and again mercy: a mark to protect the murderer (<a href=\"#/bible/1/4/9\">4:8–16</a>). Cain’s line builds a city and invents music and metalwork, and ends with Lamech, who takes two wives and sings about revenge (4:17–24). The chapter closes quietly with Seth, a new son, and people beginning to call on the LORD’s name (4:25–26).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The serpent is called <a href=\"#/word/H6175\">arum</a>, shrewd or crafty. One verse earlier the couple were <i>arummim</i>, naked. The Hebrew reader hears the pun: they reach for shrewdness and end up only exposed. Genesis itself does not say who the serpent is. It is presented as a creature God made, which rules out a rival god. Later Scripture names the power behind it (Revelation 12:9).</p><p>A second echo ties the chapters together. The rare word for the woman’s “desire” in 3:16 returns in 4:7 for sin’s desire for Cain, paired with the same verb for ruling. Sin is pictured as an animal crouching at the door.</p><p>Cherubim were not infants with wings. In the ancient Near East winged composite creatures guarded thrones and temple gates. Israel later embroidered them on the tabernacle curtain and set them over the ark. Eden is being described as a sanctuary, and its entrance faces east like the tabernacle’s.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p><b>The promise of 3:15.</b> From Justin and Irenaeus onward Christians have called this the first gospel, fulfilled in Christ’s victory over Satan. The old Latin Bible read “she” will crush, and Catholic devotion came to see Mary here beside her Son; modern Catholic translations follow the Hebrew, where the pronoun refers to the offspring. <a href=\"#/comm/CALVIN/1/3/15\">Calvin on 3:15</a> rejected the Latin reading and took the seed first as the woman’s posterity as a whole, whose victory comes through Christ its head.</p><p><b>What Adam passed on.</b> The Western church after Augustine teaches original sin: all share Adam’s guilt and a corrupted nature. Reformed theology explains this by Adam’s role as covenant representative. The Orthodox speak of ancestral sin: we inherit mortality and a bent toward sin, but not Adam’s personal guilt. Wesleyans affirm inherited corruption and add that grace already goes before every person, enabling a response.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament returns to these chapters often. Paul sets Adam and Christ side by side: through one man sin and death, through one man righteousness and life (Romans 5:12–19). He tells the Romans that God will soon crush Satan under their feet (Romans 16:20), and Hebrews says the Son took flesh so that by dying He might destroy the one who holds the power of death (Hebrews 2:14). Abel’s blood cried from the ground for justice; Hebrews 12:24 says the blood of Jesus speaks a better word. And where Lamech swore vengeance seventy-sevenfold, Jesus took the same number and made it the measure of forgiveness (Matthew 18:22).</p>"
+}
+],
+"carry": {
+"quote": "Where are you?",
+"ref": "Genesis 3:9 (BSB)",
+"question": "If God asked me that this morning, what would I be hiding behind, and whom would I be tempted to blame?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Crafty’ in 3:1 is arum (H6175): subtle, shrewd, crafty; ‘naked’ in 2:25 is the plural of arom (H6174), written arummim in the commentary (the word list gives 'arumim)",
+"source": "words 1 3:1, 2:25; lexicon H6175, H6174",
+"result": "ok"
+},
+{
+"claim": "‘Desire’ in 3:16 and 4:7 is the same word, teshuqah (H8669); ‘crouching’ in 4:7 is from ravats (H7257), to lie down – described, words not cited",
+"source": "words 1 3:16, 4:7; lexicon H8669, H7257",
+"result": "ok"
+},
+{
+"claim": "‘Offspring’ in 3:15 is zera (H2233), seed; the verb for crush and strike is shuph (H7779) in both halves – described, words not cited",
+"source": "words 1 3:15; lexicon H2233, H7779",
+"result": "ok"
+},
+{
+"claim": "Cherubim (H3742) as guardians of Eden and figures over the ark",
+"source": "words 1 3:24; lexicon H3742",
+"result": "ok"
+},
+{
+"claim": "Calvin on 3:15: rejects the Vulgate’s feminine reading and its application to Mary; does not take ‘seed’ as Christ alone but as the posterity of the woman generally, victorious through Christ",
+"source": "CALVIN 1 3:15",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 3:14–15 and 3:21 was read (the sentence on the serpent; God’s fatherly care in clothing the couple); not cited in the text",
+"source": "MHC 1 3:14-15, 3:21",
+"result": "ok"
+},
+{
+"claim": "3:15 cross-references Romans 16:20, Hebrews 2:14–15 and Revelation 12:7–13; 3:6 cross-references Romans 5:12–19; 4:10 cross-references Hebrews 12:24; 4:24 cross-references Matthew 18:22",
+"source": "xref 1 3:15, 3:6, 4:10, 4:24",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 3:9",
+"result": "ok"
+},
+{
+"claim": "The Gilgamesh episode of the snake and the plant; Near Eastern guardian figures; Justin and Irenaeus on 3:15; the Vulgate’s ‘ipsa’; Western, Reformed, Orthodox and Wesleyan accounts of Adam’s sin – not in app data (the Vulgate reading is confirmed by Calvin’s note)",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
