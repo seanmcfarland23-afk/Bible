@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 123,
+"ref": "Revelation 15–16",
+"title": "The seven bowls",
+"date": "2026-12-27",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>In 539 BC the army of Cyrus took Babylon in a night. Herodotus says the Persians turned the Euphrates aside and walked in along the riverbed. Six centuries later John sees the same river dry up again, and another Babylon about to fall. First, though, he hears singing.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 12–14 showed the war behind history: the dragon, his two beasts, and the Lamb with His people on Zion. They closed with the earth harvested. Chapters 15–16 now give the third and last series of sevens. After the seals and the trumpets come the bowls, and with them, John says, God’s wrath is finished.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 15 is the shortest in the book and it is a prelude. John sees seven angels with the seven last plagues (<a href=\"#/bible/66/15/1\">15:1</a>). Before they move, he sees those who conquered the beast standing beside a sea of glass mixed with fire, holding harps. They sing the song of Moses and of the Lamb (15:2–4). The song has no word about their own suffering. It is about God: His works, His ways, His holiness, and the nations that will come to worship Him. Then the heavenly sanctuary opens, the angels come out dressed like priests, and one of the living creatures hands them seven golden bowls. Smoke from God’s glory fills the temple and no one can enter until the work is done (15:5–8).</p><p>Chapter 16 moves quickly. The first four bowls strike earth, sea, fresh water and sun (16:1–9), the same four spheres the first four trumpets struck. The trumpets touched a third; the bowls have no limit. Sores break out on those who carry the beast’s mark. Sea and rivers turn to blood, and an angel declares the sentence fitting: those who shed the blood of saints and prophets are given blood to drink (<a href=\"#/bible/66/16/5\">16:5–7</a>). The fifth bowl darkens the beast’s own throne (16:10–11). Twice John records that the people cursed God and did not repent.</p><p>The sixth bowl dries the Euphrates for the kings from the east. Three froglike spirits go out from the dragon, the beast and the false prophet to gather the world’s kings to a place called Armageddon (16:12–16). In the middle of this, Jesus Himself speaks one sentence, a warning and a blessing (16:15). The seventh bowl is poured on the air. A voice from the throne says it is done. The greatest earthquake in human history splits the great city, Babylon is remembered before God, and huge hailstones fall (16:17–21). No battle is described. That waits for chapter 19.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Nearly every bowl repeats a plague of Egypt: sores, water turned to blood, darkness, frogs, hail. That is why the conquerors sing Moses’ song beside a sea. John is describing a second exodus, with the beast in Pharaoh’s place, hardening under each blow.</p><p>The <a href=\"#/word/G5357\">phialē</a> was a broad, shallow bowl, the kind used in worship for pouring out offerings. In 5:8 golden bowls hold the prayers of the saints. Here the same vessels come back full of judgment, which suggests the bowls are God’s answer to those prayers.</p><p>The Euphrates was Rome’s eastern frontier, and beyond it lay Parthia, the one empire Rome feared. Armageddon most likely means “mountain of Megiddo”. Megiddo guarded the main pass into the Jezreel valley, where Deborah’s army defeated Sisera and where King Josiah died. There is no mountain there, only a mound and a plain, so the name is probably symbolic.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Historicist Protestants read the bowls as successive blows on papal Rome. <a href=\"#/comm/MHC/66/16/12\">Matthew Henry on 16:12</a> reports two views of the Euphrates in his day: the Turkish empire, or the Tiber as the river of mystical Babylon. Preterists place the bowls in the first century, in the fall of Jerusalem or the troubles of Rome. Futurists expect literal plagues at the end of the age and a real gathering of armies in northern Israel. Idealists see a picture of how God judges every beastly power, most fully at the end.</p><p>Readers also differ on sequence. Some take seals, trumpets and bowls as three consecutive periods. Others note that each series ends with the same storm and earthquake and conclude that John is describing the same period three times, with rising intensity.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>He is named in the song. Moses sang after the Red Sea; these singers have come through a greater rescue, and their deliverer is the Lamb. His voice then breaks into the sixth bowl without introduction (16:15). He is coming like a thief, as He said in Matthew 24:43 and to Sardis in 3:3, and He blesses the one who stays awake and dressed. And the cry from the throne, that it is done, answers His cry from the cross in John 19:30. What He finished there is carried through here.</p>"
+}
+],
+"carry": {
+"quote": "Behold, I am coming like a thief",
+"ref": "Revelation 16:15 (BSB)",
+"question": "If He came today, what would He find me doing, and what am I putting off as though there were more time?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Bowl’ in 15:7 and 16:1 is phialē (G5357): a broad shallow cup",
+"source": "words 66 15:7; lexicon G5357",
+"result": "ok"
+},
+{
+"claim": "Armageddon (G717) is formed from Har Megiddo – described, word not cited in Greek",
+"source": "words 66 16:16; lexicon G717; BARNES 66 16:16",
+"result": "ok"
+},
+{
+"claim": "The cry in 16:17 is gegonen, from ginomai (G1096) – described, word not cited",
+"source": "words 66 16:17; lexicon G1096",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 16:12: some take the Euphrates of the Turkish empire, others of the Tiber as the river of mystical Babylon",
+"source": "MHC 66 16:12-16",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 15:1–4 applies the plagues to the destruction of antichrist and Babylon (historicist reading)",
+"source": "MHC 66 15:1-4",
+"result": "ok"
+},
+{
+"claim": "Barnes on 16:16 derives the name from Mountain of Megiddo and notes Josiah’s battle there",
+"source": "BARNES 66 16:16",
+"result": "ok"
+},
+{
+"claim": "15:3 cross-references Exodus 15:1–18; 16:15 cross-references Matthew 24:42–43 and Revelation 3:3–4; 16:16 cross-references Judges 5:19 and 2 Kings 23:29–30; 16:17 cross-references John 19:30",
+"source": "xref 66 15:3, 16:15, 16:16, 16:17",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 16:15",
+"result": "ok"
+},
+{
+"claim": "Herodotus on Cyrus diverting the Euphrates; Parthia beyond Rome’s Euphrates frontier; the libation use of the phialē; the absence of a mountain at Megiddo – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
