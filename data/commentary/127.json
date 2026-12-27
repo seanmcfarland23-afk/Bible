@@ -1,0 +1,100 @@
+{
+"v": 1,
+"idx": 127,
+"ref": "Genesis 1–2",
+"title": "Creation",
+"date": "2026-12-27",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Babylon told its children that the world began with a war. The god Marduk killed the sea-goddess Tiamat, split her body to make sky and earth, and had humans made from a rebel god’s blood to do the gods’ chores. Israel’s account has one God and no fight. He speaks, and it is so.</p>",
+"sections": [
+{
+"h": "Before you begin: Genesis",
+"html": "<p>Genesis names no author. Jewish and Christian tradition assigned it, with the rest of the Pentateuch, to Moses, in the fifteenth or thirteenth century BC depending on the date of the exodus. Jesus and the apostles speak of the Law as Moses’ (John 5:46). Since the nineteenth century most critical scholars have held that Genesis weaves together several older sources, conventionally labelled J, E and P, and reached its present form around the exile in the sixth century BC. They point to shifts in the divine name, to stories told twice, and to remarks that look back from a later time, such as 36:31 on Israel’s kings. Many conservative scholars now hold a middle position: Mosaic substance, drawing on older records, with later editorial updating.</p><p>The book arranges itself. A recurring heading, “these are the generations of”, marks its sections. Chapters 1–11 cover the whole human race: creation, fall, flood, Babel. Chapters 12–50 narrow to one family: Abraham, Isaac, Jacob, and Joseph. Its first audience was Israel, learning who their God was and why they existed. Everything later in Scripture stands on it: covenant, promise, blessing for all nations, and the need for a redeemer.</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>This is the first reading of the Old Testament. You come to it straight from Revelation 22, which ended with a river, a tree of life and God living among His people. Genesis 1–2 shows where those images began. Nothing comes before this passage; its own first words say so.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The first verse states the whole: God made everything (<a href=\"#/bible/1/1/1\">1:1</a>). Verse 2 gives the starting condition: an earth unformed and empty, dark, with God’s Spirit hovering over the water. The six days then answer those two problems in order. On days one to three God gives form, separating light from dark, sky from sea, land from water. On days four to six He fills what He formed: lights for the day and night, birds and fish for sky and sea, animals and humans for the land. Each day runs to a pattern of command, fulfilment, and approval.</p><p>The pattern breaks at humanity. God deliberates before acting, and makes man and woman in His own image to rule the earth on His behalf (<a href=\"#/bible/1/1/26\">1:26–28</a>). <a href=\"#/comm/MHC/1/1/26\">Matthew Henry on 1:26</a> notes that the word of command here becomes a word of consultation. The verdict rises from good to very good (1:31). On the seventh day God rests and makes the day holy, and it has no closing formula of evening and morning (2:1–3).</p><p>At 2:4 the camera moves in. The name changes from God to the LORD God, the personal name of Israel’s covenant Lord. He shapes a man from dust and breathes life into him (2:7), plants a garden, and gives him work, freedom, and one prohibition (2:15–17). For the first time something is not good: the man is alone. The animals are named and none is his match. God builds a woman from his side, the man greets her with the Bible’s first poem, and the narrator draws out marriage: leaving, holding fast, one flesh (<a href=\"#/bible/1/2/24\">2:18–25</a>).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Israel’s neighbours worshipped sun, moon and sea. Genesis 1 will not even name the sun and moon; they are the greater and lesser lights, made on day four as lamps and calendar markers. The sea monsters that other nations feared are creatures God made (1:21).</p><p>The verb for “created” is <a href=\"#/word/H1254A\">bara</a>. In the Old Testament its subject is always God; people make and shape, but only He does this. “Image” is <a href=\"#/word/H6754\">tselem</a>, the ordinary word for a statue. Ancient kings set up their statues in distant provinces to mark their rule, and in Egypt and Mesopotamia the king alone was called a god’s image. Genesis gives that title to every man and woman.</p><p>In 2:7 the man, <i>adam</i>, is formed from the ground, <i>adamah</i>. The pun ties humanity to the soil it will work.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>All Christians confess that God made everything from nothing and made it good. They differ on the days. Young-earth creationists take six ordinary days, a few thousand years ago; evening and morning and the Sabbath command of Exodus 20:11 are their main texts. Day-age interpreters read the days as long eras, noting that “day” already has a wider sense in 2:4. The framework view sees a literary arrangement, three days of forming matched by three of filling, teaching who made the world and not how long it took. Augustine thought creation was instantaneous and the days a teaching device. Catholic teaching allows that the human body may have developed through natural processes while insisting that God creates each soul directly. <a href=\"#/comm/CALVIN/1/1/16\">Calvin on 1:16</a>, a literal-day reader, still insisted that Moses wrote in a popular style and was not teaching astronomy.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>The sharpest internal objection is that there seem to be two creation stories that disagree. In chapter 1 plants come first, then animals, then man and woman together. In chapter 2 the man is formed when no shrub has yet grown, the animals appear after him, and the woman last. Critical scholars assign the chapters to two sources.</p><p>The main reply is that chapter 2 is not a second account of the whole. It returns to day six and to one garden. The plants of 2:5 are field crops that need rain and a farmer. The verb in 2:19 can be read “had formed”, as the ESV translates it. Others accept two sources and hold that the editor set them side by side on purpose, a wide view and a close one. Whether the order in chapter 2 is chronological or topical remains debated.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament reads this chapter with Christ in it. John opens his Gospel with its opening phrase and says the Word through whom all things were made is the one who became flesh (John 1:1–3). Paul says all things were created through Him and for Him, and calls Him the image of the invisible God (Colossians 1:15–16), the true human that Adam was meant to be. Jesus Himself quoted 1:27 and 2:24 together as His Father’s design for marriage (Matthew 19:4–5), and Paul saw in that one-flesh union a picture of Christ and the church (Ephesians 5:31–32).</p>"
+}
+],
+"carry": {
+"quote": "in the image of God He created him",
+"ref": "Genesis 1:27 (BSB)",
+"question": "Whom do I find it hardest to treat as someone who carries God’s image, and what would change today if I did?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Created’ in 1:1 is bara (H1254A): to create, in the Qal always with God as subject",
+"source": "words 1 1:1; lexicon H1254A",
+"result": "ok"
+},
+{
+"claim": "‘Image’ in 1:26 is tselem (H6754): image, used also of idols",
+"source": "words 1 1:26; lexicon H6754",
+"result": "ok"
+},
+{
+"claim": "In 2:7 the man is adam (H120) and the ground adamah (H127)",
+"source": "words 1 2:7; lexicon H120, H127",
+"result": "ok"
+},
+{
+"claim": "‘Formless’ in 1:2 is tohu (H8414); ‘rested’ in 2:2 is shavat (H7673), to cease; ‘generations’ in 2:4 is toledot (H8435) – described, words not cited",
+"source": "words 1 1:2, 2:2, 2:4; lexicon H8414, H7673, H8435",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 1:26: the word of command is turned into a word of consultation",
+"source": "MHC 1 1:26-28",
+"result": "ok"
+},
+{
+"claim": "Calvin on 1:16: Moses wrote in a popular style; astronomers show Saturn is larger than the moon; on 1:6, he who would learn astronomy should go elsewhere",
+"source": "CALVIN 1 1:16, 1:6",
+"result": "ok"
+},
+{
+"claim": "1:1 cross-references John 1:1–3 and Colossians 1:16–17; 1:26 cross-references Colossians 1:15; 1:27 cross-references Matthew 19:4; 2:24 cross-references Matthew 19:3–9 and Ephesians 5:28–31; 2:2 cross-references Exodus 20:8–11",
+"source": "xref 1 1:1, 1:26, 1:27, 2:24, 2:2",
+"result": "ok"
+},
+{
+"claim": "ESV renders 2:19 ‘had formed’ – stated from knowledge of the ESV; the ESV page could not be fetched in this session to confirm",
+"source": "none",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 1:27",
+"result": "ok"
+},
+{
+"claim": "Enuma Elish (Marduk, Tiamat, humans made from a slain god’s blood); royal statues and the king as a god’s image; the documentary hypothesis; Augustine on instantaneous creation; Catholic teaching on the body and the soul – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
