@@ -1,0 +1,101 @@
+{
+"v": 1,
+"idx": 129,
+"ref": "Genesis 5–6",
+"title": "From Adam to Noah",
+"date": "2026-12-27",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Ten names, ten lifespans, and one phrase tolling like a bell: and he died. Chapter 5 looks like a list to skim. Read it aloud and it becomes a funeral procession, broken once by a man who walked off the page without dying. Then chapter 6 tells us what God felt as He watched.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 4 followed Cain’s line into cities, craft and violence, then turned at the end to Seth and to people calling on the LORD. Chapter 5 follows Seth’s line down ten generations to Noah. Chapter 6 shows the state of the world by Noah’s time and God’s decision to judge it and to save through it.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The genealogy opens by restating creation: humanity made in God’s likeness, male and female, and blessed (<a href=\"#/bible/1/5/1\">5:1–2</a>). Adam then fathers a son in his own likeness (5:3). The image is handed on, and so is mortality. Each entry follows a fixed form: age at the son’s birth, years after, total, death. God had said that eating would bring death, and the serpent had denied it. The list settles the question eight times over.</p><p>Two entries break the form. Enoch walked with God, and instead of dying he is simply taken (<a href=\"#/bible/1/5/24\">5:21–24</a>). And Lamech names his son Noah in the hope of relief from the cursed ground (5:28–29). This Lamech is the opposite of Cain’s Lamech in chapter 4, who sang of revenge.</p><p>Chapter 6 opens with a dark and brief episode: the sons of God take the daughters of men, God limits human days, and the Nephilim are mentioned (6:1–4). Then comes the verdict. In chapter 1 God saw that everything was very good. Now He sees that human thoughts are evil continually, and He is grieved to the heart (6:5–7). Against that stands one sentence about Noah and favour (<a href=\"#/bible/1/6/8\">6:8</a>).</p><p>A new heading begins Noah’s story (6:9). He is righteous, blameless among his contemporaries, and like Enoch he walks with God. The earth is ruined by violence, and God tells Noah what He will do and what Noah must build: an ark of set dimensions, three decks, sealed with pitch (6:13–16). God promises a covenant, the first use of that word in the Bible (6:18). The chapter ends with Noah’s complete obedience (6:22).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Mesopotamia had its own list of rulers before a great flood. The Sumerian King List gives eight kings, each reigning for tens of thousands of years. Genesis shares the form and changes the point: its figures are fathers, not kings, far shorter-lived, and every one of them dies.</p><p>A Hebrew wordplay runs across the two chapters. Lamech hopes Noah will bring comfort, using the verb <a href=\"#/word/H5162G\">nacham</a> (5:29). The same verb returns in 6:6, where it means that the LORD was sorry He had made man. The relief Lamech hoped for comes, by way of God’s grief.</p><p>The ark is a <i>tevah</i>, a word used elsewhere only for the basket that carried the infant Moses on the Nile. It has no rudder or sail. At about 450 feet long, it is a chest built to float and preserve life.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Who are the sons of God in 6:2? The oldest known reading, found in Jewish writings before Christ and in early fathers such as Justin and Tertullian, takes them as angels who left their place; its defenders point to Job 1:6, where the phrase means heavenly beings, and to 2 Peter 2:4 and Jude 6. From Augustine onward most Western interpreters have taken them as the godly line of Seth marrying into Cain’s line. <a href=\"#/comm/CALVIN/1/6/1\">Calvin on 6:1</a> dismisses the angel view as absurd, and <a href=\"#/comm/MHC/1/6/1\">Matthew Henry</a> calls the sin mixed marriages. A third view, with roots in ancient Jewish interpretation, sees tyrant kings gathering harems. The text is brief enough that each view remains live.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Nobody lives 969 years. The objection is simple, and it deserves a plain answer: no one knows for certain how these numbers were meant.</p><p>Some take them as literal, with lifespans shortening after the flood as the text itself describes. Others observe that the figures are not random. Every age in the chapter ends in 0, 2, 5, 7 or 9, Enoch’s 365 matches the days of a solar year, and Lamech’s 777 looks deliberate, all of which suggests a symbolic or honorific system now lost to us. The ancient versions also differ: the Greek Septuagint and the Samaritan text give different figures from the Hebrew for several of these men, so the numbers were handled with some freedom early on. What the chapter teaches does not depend on the solution. Life comes from God, and death reigns.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Luke traces Jesus’ ancestry back through this very list: Noah, Lamech, Methuselah, Enoch, Seth, Adam (Luke 3:36–38). He belongs to the family under the sentence of chapter 5, and He is the one member of it whom death could not hold. Jesus used Noah’s days as the picture of His own return, when people carry on unaware until it comes (Matthew 24:37–39). Peter saw the ark, which brought eight people safely through the water, as a pattern of baptism into the risen Christ (1 Peter 3:20–21).</p>"
+}
+],
+"carry": {
+"quote": "Noah, however, found favor in the eyes of the LORD",
+"ref": "Genesis 6:8 (BSB)",
+"question": "Enoch and Noah both walked with God while the world went another way; what would walking with Him look like in my ordinary day?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Comfort’ in 5:29 and ‘regretted’ in 6:6 are the same verb, nacham (H5162): to be sorry, regret, comfort",
+"source": "words 1 5:29, 6:6; lexicon H5162G, H5162H",
+"result": "ok"
+},
+{
+"claim": "‘Ark’ in 6:14 is tevah (H8392), used of Noah’s vessel and of the basket of Moses",
+"source": "words 1 6:14; lexicon H8392; xref 1 6:14 (Exodus 2:3)",
+"result": "ok"
+},
+{
+"claim": "‘Favor’ in 6:8 is chen (H2580); ‘blameless’ in 6:9 is tamim (H8549); ‘covenant’ in 6:18 is berit (H1285), its first occurrence – described, words not cited",
+"source": "words 1 6:8, 6:9, 6:18; lexicon H2580, H8549, H1285",
+"result": "ok"
+},
+{
+"claim": "Ages in chapter 5 all end in 0, 2, 5, 7 or 9; ‘and he died’ occurs eight times; Enoch 365; Lamech 777",
+"source": "data/bible/BSB/1 ch. 5",
+"result": "ok"
+},
+{
+"claim": "Calvin on 6:1: the notion of angels and women is ‘refuted by its own absurdity’; the sons of God are the sons of the pious",
+"source": "CALVIN 1 6:1",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 6:1–2: the sons of God are professors of religion, the posterity of Seth; the sin is mixed marriages",
+"source": "MHC 1 6:1-2",
+"result": "ok"
+},
+{
+"claim": "Calvin on 6:6 was read (God’s repentance as accommodation to our understanding); not cited in the text",
+"source": "CALVIN 1 6:6",
+"result": "ok"
+},
+{
+"claim": "5:1 cross-references Luke 3:36–38; 6:14 cross-references Matthew 24:38 and 1 Peter 3:20",
+"source": "xref 1 5:1, 6:14",
+"result": "ok"
+},
+{
+"claim": "Job 1:6, 2 Peter 2:4 and Jude 6 for the angel view – not among the app’s cross-references for 6:2",
+"source": "xref 1 6:2",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 6:8",
+"result": "ok"
+},
+{
+"claim": "The Sumerian King List; early Jewish and patristic readings of the sons of God; Augustine’s Sethite view; the Septuagint and Samaritan figures; the ark’s length in feet – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
