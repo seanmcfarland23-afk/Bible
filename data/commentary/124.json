@@ -1,0 +1,86 @@
+{
+"v": 1,
+"idx": 124,
+"ref": "Revelation 17–18",
+"title": "The fall of Babylon",
+"date": "2026-12-27",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A bronze coin struck under the emperor Vespasian shows the goddess Roma as a noblewoman in armour, seated at ease on seven hills with the Tiber at her feet. John draws the same lady, seated on the same seven hills. He changes her clothes, puts a cup in her hand, and gives her another name.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The seventh bowl ended with Babylon remembered before God and handed the cup of His wrath (16:19). That took one verse. Chapters 17–18 slow down and show the fall at length. One of the bowl angels is John’s guide, so these chapters belong to the seventh bowl. They do not describe a later event.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The angel promises to show the judgment of the great prostitute (<a href=\"#/bible/66/17/1\">17:1–2</a>). John sees her in a wilderness: a woman in purple and scarlet, covered in gold and pearls, riding the seven-headed beast of chapter 13. Her name is on her forehead. She is drunk on the blood of Jesus’ witnesses (17:3–6). John is astonished, and the angel explains. The beast once was, is not, and will rise again from the abyss on its way to destruction, a dark copy of the God who was and is and is to come (17:8). Its seven heads are seven hills and also seven kings; its ten horns are ten kings who rule briefly with it and make war on the Lamb (17:9–14). Then comes the surprise. The beast and its allies turn on the woman and destroy her, and God is the one who put it in their hearts (17:16–17). Evil consumes its own. The last verse identifies her: the great city that rules the kings of the earth (17:18).</p><p>Chapter 18 is a funeral. An angel announces the fall (18:1–3). A voice calls God’s people to come out of her (<a href=\"#/bible/66/18/4\">18:4–8</a>). Then three groups mourn from a safe distance: kings, merchants, and sea captains (18:9–19). Each cries woe, and each is grieving chiefly for its own loss. The merchants’ cargo list runs from gold down through spices, wheat and cattle to its final entry, human beings (18:12–13). Heaven is told to rejoice (18:20). An angel hurls a millstone into the sea, and the chapter lists the sounds that stop: music, craftsmen, the mill, the voices of bride and groom (18:21–24).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>John builds these chapters from the prophets. The call to come out and the stone thrown into the water are from Jeremiah 50–51, on old Babylon. The queen who says she will never be a widow is from Isaiah 47. The merchants’ lament follows Ezekiel 27, on the trading city of Tyre. Babylon had destroyed the first temple; Rome destroyed the second in AD 70, and Jewish writers of the period began calling Rome Babylon. Peter’s first letter appears to do the same (1 Peter 5:13).</p><p>The cargo list matches what Rome really imported: citron-wood tables from North Africa, silk from China, cinnamon from the far east. The last item is literally “bodies”. The Greek <a href=\"#/word/G4983\">sōma</a>, body, was ordinary trade language for a slave. John adds a second phrase, the souls of men, to say what the market left out.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Most early interpreters, and most modern scholars, see imperial Rome. The Reformers and their heirs saw papal Rome; <a href=\"#/comm/MHC/66/17/7\">Matthew Henry on 17:7–13</a> takes the seven hills as Rome’s and the seven kings as seven forms of Roman government. Some preterists argue for Jerusalem, the city charged with the blood of the prophets in Matthew 23:35. Many futurists expect a final world capital or system, religious and commercial. Idealists take Babylon as every society that grows rich by seduction and bloodshed, with Rome as John’s example. Catholic interpreters generally read pagan Rome and that wider pattern.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Two objections. First, the seven kings (17:10). Five have fallen and one reigns, which looks like a date stamp, yet no count of emperors gives a clean answer. Starting from Augustus the sixth is Galba, or Vespasian if the three brief emperors of AD 69 are left out, while early tradition puts John under Domitian. Some conclude the book is earlier, some that John reused an older oracle. Others, noting how John uses seven everywhere else, take the number as symbolic of the full run of imperial power. This remains unsettled.</p><p>Second, Rome did not burn in an hour. It declined over centuries, and was sacked in 410. Those who see Rome reply that prophetic laments describe a certain end in compressed form, as Isaiah did for Babylon. Futurists reply that the final Babylon has not yet fallen.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>He is named once, at the centre of the angel’s explanation (17:14). Ten kings and the beast go to war against a Lamb, and the Lamb wins, for He is Lord of lords and King of kings. Those were titles the rulers of old Babylon and Persia liked to claim, and Deuteronomy 10:17 gives them to God. With Him are people described as called, chosen and faithful. The woman’s power lay in seduction and purchase. The Lamb she opposes holds His people because He was slain for them, and He outlasts her.</p>"
+}
+],
+"carry": {
+"quote": "He is Lord of lords and King of kings",
+"ref": "Revelation 17:14 (BSB)",
+"question": "Where has the comfort and wealth of my own Babylon bought my loyalty, and what would coming out of her look like this week?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Slaves’ in 18:13 is literally ‘bodies’, sōma (G4983); the lexicon lists ‘slave’ among its uses; followed by psuchas anthrōpōn, souls of men",
+"source": "words 66 18:13; lexicon G4983, G5590",
+"result": "ok"
+},
+{
+"claim": "‘Prostitute’ in 17:1 is pornē (G4204) – described, word not cited",
+"source": "words 66 17:1; lexicon G4204",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 17:7–13: seven heads are the seven hills of Rome and seven sorts of Roman government",
+"source": "MHC 66 17:7-13",
+"result": "ok"
+},
+{
+"claim": "Jamieson-Fausset-Brown on 17:10 was read for an alternative (seven world empires); not cited in the text",
+"source": "JFB 66 17:10",
+"result": "ok"
+},
+{
+"claim": "18:4 cross-references Jeremiah 51:6, 45 and 50:8; 18:21 cross-references Jeremiah 51:63–64 and Ezekiel 26:21; 18:7 cross-references Isaiah 47:7–9; 17:14 cross-references Deuteronomy 10:17",
+"source": "xref 66 18:4, 18:21, 18:7, 17:14",
+"result": "ok"
+},
+{
+"claim": "Ezekiel 27 as the model for the merchants’ lament – the app’s cross-references for 18:21 give Ezekiel 26:21; chapter 27 cited from outside",
+"source": "xref 66 18:21",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/66 17:14",
+"result": "ok"
+},
+{
+"claim": "The Vespasian coin showing Roma on seven hills; Jewish use of Babylon for Rome after AD 70; origins of the cargo goods; the counts of emperors; the sack of Rome in 410 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
