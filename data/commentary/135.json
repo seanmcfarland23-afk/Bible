@@ -1,0 +1,91 @@
+{
+"v": 1,
+"idx": 135,
+"ref": "Genesis 18–19",
+"title": "Sodom and Gomorrah",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Three seahs of fine flour is more than twenty litres, far too much bread for three travellers. Add a calf from the herd, curds and milk, and an old man running in the midday heat to serve it. Abraham does not yet know who his guests are. By evening he will be bargaining with one of them for the life of a city.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>God has renamed Abraham and Sarah, given the sign of circumcision, and promised a son within the year. Now He comes to the tent in person to say it in Sarah’s hearing. From the same visit He goes down to Sodom, where Lot has moved from the city’s outskirts to a seat in its gate.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The narrator tells us at once that the LORD appeared; Abraham sees three men (<a href=\"#/bible/1/18/1\">18:1–2</a>). He offers a little water and a bit of bread and then lays on a feast (18:3–8). The promise is repeated, and Sarah, listening behind the tent flap, laughs as Abraham had (18:9–12). The reply is a question that does not wait for an answer (<a href=\"#/bible/1/18/14\">18:14</a>).</p><p>The scene then shifts to a hillside above Sodom. God decides not to hide His plans from the man He has chosen to teach his household righteousness and justice (18:17–19). Abraham draws near and argues from God’s own character: the Judge of all the earth must do right (18:23–25). He works down from fifty righteous to ten, and each time God agrees (18:26–32). <a href=\"#/comm/MHC/1/18/23\">Matthew Henry on 18:23–33</a> calls it the first solemn prayer recorded in the Bible, and notes that it is a prayer for Sodom.</p><p>Chapter 19 mirrors chapter 18 scene by scene. Two angels arrive at evening. Lot, like his uncle, bows and presses hospitality on them (19:1–3). Then every man of the city, young and old, surrounds the house and demands the guests for sex (19:4–5). Lot offers his daughters instead, which the narrator reports without a word of approval (19:8). The angels strike the mob blind and tell Lot to get his family out. His sons-in-law think he is joking. He himself lingers and has to be dragged out by the hand, because the LORD was merciful to him (19:12–16).</p><p>Fire and sulphur fall at sunrise (19:24–25). Lot’s wife looks back and is lost. Abraham sees only smoke, and the narrator explains the rescue: God remembered Abraham (19:27–29). The chapter ends in a cave, with Lot drunk and his daughters conceiving Moab and Ammon by him (19:30–38).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>In a world without inns, a stranger’s safety depended on whoever took him in, and a host answered for his guest with his own honour. Abraham’s welcome and Sodom’s assault are set side by side as the best and worst a traveller could meet.</p><p>The “outcry” against Sodom (18:21; 19:13) is <a href=\"#/word/H6818\">tsaaqah</a>, a cry of distress, especially one that God hears. It is the word for Israel’s cry under Egyptian slavery (Exodus 3:7). It implies victims. In 18:19–21 it stands close to its near-twin <a href=\"#/word/H6666\">tsedaqah</a>, righteousness, a pairing Isaiah 5:7 later turns into a pun: God looked for one and heard the other.</p><p>The city gate, where Lot sits, was the seat of business and law. He has become a man of standing in Sodom. The mob still calls him a foreigner.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Who are the three? Eastern Christians have long seen in them an image of the Trinity, as in Rublev’s icon, and Augustine found a hint of it in Abraham’s shifts between singular and plural. Others, from Justin Martyr to many Reformed writers, identify one visitor as the LORD, often the pre-incarnate Son, with two angels, since two go on to Sodom while Abraham still stands before the LORD (18:22; 19:1).</p><p>On Sodom’s sin, the historic reading in every major tradition is that same-sex acts were part of it, citing Jude 7 and Leviticus 18:22. Some modern interpreters hold that the offence was attempted gang rape and violated hospitality, and point to Ezekiel 16:49, which names pride, plenty and neglect of the poor. Traditional readers reply that Ezekiel 16:50 goes on to speak of abomination. Both agree that the cruelty was real.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>No excavated ruin has been securely identified as Sodom. Bab edh-Dhra and Numeira, on the south-east shore of the Dead Sea, were burned and abandoned in the Early Bronze Age, which most chronologies place centuries before Abraham. Tall el-Hammam, north-east of the sea, has its advocates, but the date and the claimed cause of its destruction are disputed. What can be said is modest: the region has bitumen, sulphur and salt in abundance and lies on an active rift, and cities there did die by fire. The location remains unknown.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus treats Sodom as history and as warning. The day of the Son of Man will come on people eating, buying and building, as it did there, and He adds three words about Lot’s wife (Luke 17:28–32). He says Capernaum, which saw His works, will answer for more than Sodom (Matthew 11:23–24). Gabriel’s word to Mary echoes the question put to Sarah (Luke 1:37). And from Moab, born in that cave, came Ruth, who stands in the Messiah’s genealogy (Matthew 1:5).</p>"
+}
+],
+"carry": {
+"quote": "Is anything too difficult for the LORD?",
+"ref": "Genesis 18:14 (BSB)",
+"question": "Abraham stopped asking at ten; for whom have I stopped praying too soon?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Outcry’ in 18:21 and 19:13 is tsaaqah (H6818), lexicon ‘cry of distress (especially as heard by God)’; 18:20 uses the variant zeaqah (H2201)",
+"source": "words 1 18:20, 18:21, 19:13; lexicon H6818, H2201",
+"result": "ok"
+},
+{
+"claim": "‘Righteousness’ in 18:19 is tsedaqah (H6666)",
+"source": "words 1 18:19; lexicon H6666",
+"result": "ok"
+},
+{
+"claim": "18:14 ‘too difficult’ is a Niphal of pala (H6381), to be wonderful, beyond one’s power – described, not cited",
+"source": "words 1 18:14; lexicon H6381",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: Abraham’s intercession is ‘the first solemn prayer we have upon record in the Bible; and it is a prayer for the sparing of Sodom’",
+"source": "MHC 1 18:23-33",
+"result": "ok"
+},
+{
+"claim": "Calvin on 18:2 and Matthew Henry on 19:26 read; Henry links Lot’s wife to Luke 17:32 – read, not cited",
+"source": "CALVIN 1 18:2; MHC 1 19:26",
+"result": "ok"
+},
+{
+"claim": "Luke 17:28–32 and Matthew 11:23–24 are cross-references for 19:24 and 19:26; Luke 1:37 for 18:14; Jude 7, Leviticus 18:22 and Ezekiel 16:49 for 19:5",
+"source": "xref 1 19:24, 19:26, 18:14, 19:5",
+"result": "ok"
+},
+{
+"claim": "Exodus 3:7, Isaiah 5:7, Ezekiel 16:50 and Matthew 1:5 are cited from outside the app’s cross-references for the verses checked",
+"source": "xref 1 18:21, 19:37",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 18:14",
+"result": "ok"
+},
+{
+"claim": "Size of a seah, Rublev’s icon, Augustine and Justin Martyr on the three visitors, Bab edh-Dhra, Numeira and Tall el-Hammam – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
