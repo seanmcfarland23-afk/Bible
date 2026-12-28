@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 137,
+"ref": "Genesis 22–23",
+"title": "The binding of Isaac, and Sarah's burial",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The narrator tells you something in the first verse that Abraham is never told: this is a test. Hold on to that, because nothing else in the chapter offers any relief. There is no protest, no bargaining of the kind Abraham managed for Sodom, and almost no speech. A man gets up early and splits wood.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Isaac has been born and weaned, Ishmael has been sent away, and Abraham has a well and a treaty at Beersheba. Every hope now rests on one boy. Chapter 22 asks for him. Chapter 23 then records the first death in the family of promise and the first plot of the promised land Abraham ever owns.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The command piles up the cost phrase by phrase: your son, your only one, the one you love, Isaac (<a href=\"#/bible/1/22/2\">22:2</a>). It also echoes the first call. Then it was “go” to a land God would show him. Now it is “go” to a mountain God will show him. The first call cost Abraham his past. This one asks for his future.</p><p>The journey takes three days and passes in silence (22:3–4). At the foot of the mountain Abraham tells the servants that he and the boy will worship and come back, both verbs plural (22:5). He lays the wood on Isaac and carries the fire and knife himself. Isaac asks the one question of the chapter: where is the lamb? Abraham answers that God will see to it (<a href=\"#/bible/1/22/8\">22:7–8</a>). Twice we are told that the two walked on together.</p><p>The pace slows almost to a stop at the altar: built, arranged, bound, laid, hand stretched out, knife taken (22:9–10). Then the angel of the LORD calls his name twice. The boy is not to be touched. Abraham has shown that he fears God (22:11–12). He looks up and sees a ram caught by its horns, and offers it in place of his son (22:13). He names the place for what he said on the way up: the LORD will provide (22:14). God then swears by Himself, the only time He does so in the patriarchal stories, and repeats the promise of offspring and blessing for all nations (22:15–18).</p><p>A short genealogy introduces Rebekah (22:20–24). Sarah dies at Hebron, and Abraham, a resident alien, negotiates at the city gate for a burial cave. He declines it as a gift and pays Ephron’s full price before witnesses (23:3–18).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Abraham’s answer in 22:8 and the place name in 22:14 use the ordinary verb for seeing, <a href=\"#/word/H7200J\">raah</a>. God will “see to” the lamb. English “provide” makes the same move, from the Latin for seeing ahead. It is the verb Hagar used when she named the God who sees.</p><p>The land of Moriah is named once more in Scripture: 2 Chronicles 3:1 puts Solomon’s temple on Mount Moriah. On that reading, the ram died where Israel’s sacrifices would later be offered.</p><p>Chapter 23 follows the form of a land sale: public hearing at the gate, the property described down to its trees, the silver weighed, the witnesses named. Ephron’s “I give it to you” is courtesy, and four hundred shekels is a steep price. Abraham wants a deed, not a favour. Jews call the story of chapter 22 the Aqedah, the binding, from the rare verb in 22:9.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>The objection here is moral, and it should be put plainly: a God who orders a father to kill his child seems monstrous, and a father who agrees seems worse. Kierkegaard built <i>Fear and Trembling</i> on the horror of it.</p><p>Several things can be said. The reader is told from the start that it is a test, and the story ends with the knife stayed and a substitute given. In a world where children were in fact sacrificed, Abraham’s God forbids it, and the law later calls the practice an abomination (Deuteronomy 12:31). Abraham said that both of them would return, and Hebrews 11:19 says he reasoned that God could raise the dead. None of this removes the fact that God asked. The text does not soften it, and readers should not either.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament hears this chapter everywhere. “Only son” and “whom you love” return in the Father’s words about Jesus and in John 3:16. Paul says God did not spare His own Son (Romans 8:32), using the Greek Old Testament’s wording for 22:12 and 22:16. The son carries the wood up the hill (John 19:17). Isaac’s question is answered by the Baptist’s cry in John 1:29. <a href=\"#/comm/MHC/1/22/11\">Matthew Henry on 22:11–14</a> takes the angel who stayed the knife to be the eternal Word Himself. On Moriah a father was spared the loss of his son. At Calvary the Father was not.</p>"
+}
+],
+"carry": {
+"quote": "God Himself will provide the lamb for the burnt offering",
+"ref": "Genesis 22:8 (BSB)",
+"question": "What is the Isaac I would find hardest to place in God’s hands, and why that one?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Provide’ in 22:8 and 22:14 is the verb raah, to see (H7200J at 22:8, H7200N and H7200G at 22:14); same verb as Hagar’s naming in 16:13",
+"source": "words 1 22:8, 22:14, 16:13; lexicon H7200J, H7200N, H7200G",
+"result": "ok"
+},
+{
+"claim": "‘Only’ in 22:2 is yachid (H3173); ‘tested’ in 22:1 is nasah (H5254G); ‘bound’ in 22:9 is aqad (H6123) – described, not cited",
+"source": "words 1 22:2, 22:1, 22:9; lexicon H3173, H5254G, H6123",
+"result": "ok"
+},
+{
+"claim": "Moriah (H4179): the lexicon identifies it with the mount on which Solomon built the temple; 2 Chronicles 3:1 is a cross-reference for 22:2",
+"source": "lexicon H4179; xref 1 22:2",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: the angel of the LORD is ‘God himself, the eternal Word, the angel of the covenant’",
+"source": "MHC 1 22:11-14",
+"result": "ok"
+},
+{
+"claim": "Calvin on 22:2 read (the command seemed to destroy the promise itself) – not cited",
+"source": "CALVIN 1 22:2",
+"result": "ok"
+},
+{
+"claim": "John 3:16 and Romans 8:32 are cross-references for 22:2 and 22:12; John 19:17 for 22:6; John 1:29 for 22:8; Hebrews 11:19 for 22:5",
+"source": "xref 1 22:2, 22:12, 22:6, 22:8, 22:5",
+"result": "ok"
+},
+{
+"claim": "Deuteronomy 12:31 is not among the app’s cross-references for the verses checked",
+"source": "xref 1 22:2, 22:12",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 22:8",
+"result": "ok"
+},
+{
+"claim": "Romans 8:32 echoing the Septuagint of 22:12, 16; Kierkegaard’s Fear and Trembling; the form of ancient land sales; God’s oath by Himself being unique in the patriarchal narratives – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
