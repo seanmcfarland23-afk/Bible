@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 138,
+"ref": "Genesis 24",
+"title": "A bride for Isaac",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>This is the longest chapter in Genesis, and God does not speak in it once. There is no vision, no angel at the roadside, no fire. There is an old servant, a prayer at a well, and a girl with a water jar who turns up before he has finished praying. The chapter shows what God’s guidance looks like on an ordinary day.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Sarah is buried in the cave at Machpelah. Abraham is old, Isaac is unmarried, and the promise of descendants cannot move forward without a wife for him. The genealogy at the end of chapter 22 has already slipped her name in: Rebekah, granddaughter of Abraham’s brother Nahor.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Abraham makes his senior servant swear two things (24:1–9). Isaac must not marry a Canaanite, and Isaac must not go back to Mesopotamia. The first protects the family’s faith and the second protects its hold on the land. If the woman will not come, the servant is released. Abraham is sure she will, because the God who brought him out will send His angel ahead (<a href=\"#/bible/1/24/7\">24:7</a>). These are his last recorded words.</p><p>The servant arrives at Nahor’s town and prays (24:12–14). He asks for a sign, but look at the sign he chooses. A stranger who offers to water ten camels unasked is generous, energetic and kind to foreigners. He is asking God to show him character. <a href=\"#/comm/MHC/1/24/10\">Matthew Henry on 24:10–28</a> notes that he did not mean to limit God by it; it was a prayer for a good wife. Rebekah appears and does exactly that, running (24:15–20). The servant watches in silence, then gives gifts, learns her family, and bows in worship on the spot (<a href=\"#/bible/1/24/27\">24:26–27</a>).</p><p>Laban, her brother, sees the gold first and the visitor second (24:29–31), a detail worth remembering when Jacob meets him. The servant refuses to eat until he has told the whole story again (24:34–49). The retelling is deliberate. He stresses the Lord’s leading at each step, and the family concedes that the matter comes from the LORD (24:50–51).</p><p>Next morning the family asks for delay. Rebekah is consulted and answers in one Hebrew word: I will go (24:55–58). Like Abraham, she leaves country and kindred and father’s house for a land she has not seen. They bless her with words that echo God’s oath on Moriah (24:60). She meets Isaac in a field at evening, and he loves her and is comforted (24:62–67).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>What the servant asks God to show, and then praises Him for, is <a href=\"#/word/H2617A\">chesed</a> (24:12, 14, 27). The lexicon gives goodness, kindness, faithfulness. It is love that keeps its commitments. In 24:27 it is paired with <a href=\"#/word/H571G\">emet</a>, faithfulness or truth, the same pair God uses of Himself at Sinai (Exodus 34:6).</p><p>Marriages were arranged between families, with gifts to the bride and her kin, and marriage within the wider clan was preferred. Even so, Rebekah’s consent is sought. The meeting of a traveller and a future bride at a well recurs with Jacob (Genesis 29) and Moses (Exodus 2), and readers have long noticed the pattern. Placing a hand under the thigh for an oath appears again only at 47:29. A thirsty camel can drink some hundred litres. Rebekah had ten to water, by jar.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>The camels are a well-known problem. Excavated camel bones in Israel become common only from about the tenth century BC, and a 2013 study of copper-mining sites in the Aravah concluded that domesticated camels arrived then. On that evidence many scholars regard the camels of Genesis as an anachronism from the writers’ own day.</p><p>Others answer that scattered texts, figurines and bones point to some domestication elsewhere in the Near East during the second millennium, and that Genesis treats camels as rare and costly, owned by a rich man with Mesopotamian ties, while donkeys do the ordinary work. Bones from mining camps tell us when camels became common freight animals, not when the first wealthy owner had ten. The evidence for the early period is thin, and the question has not been settled.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament never quotes this chapter, so caution is right. Many Christians have seen a picture in it, a father sending his servant to bring home a bride for his son, but that is the church’s reading and not the apostles’. Two links are firmer. The pair of words in 24:27 stands behind John’s description of Jesus as full of grace and truth (John 1:14). And John sets Jesus beside a well in a foreign place, asking a woman for a drink (John 4), shortly after the Baptist has called Him the bridegroom (John 3:29).</p>"
+}
+],
+"carry": {
+"quote": "who has not withheld His kindness and faithfulness from my master",
+"ref": "Genesis 24:27 (BSB)",
+"question": "Looking back over this past year, where can I trace the LORD’s leading that I did not see at the time?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Kindness’ in 24:12 and 24:27 is chesed (H2617A): goodness, kindness, faithfulness; also 24:14",
+"source": "words 1 24:12, 24:14, 24:27; lexicon H2617A",
+"result": "ok"
+},
+{
+"claim": "‘Faithfulness’ in 24:27 is emet (H571G): firmness, faithfulness, truth",
+"source": "words 1 24:27; lexicon H571G",
+"result": "ok"
+},
+{
+"claim": "Rebekah’s answer in 24:58 is the single word elekh (H1980G), ‘I will go’",
+"source": "words 1 24:58",
+"result": "ok"
+},
+{
+"claim": "Camels in 24:10 are gamal (H1581); the ring of 24:22 is nezem (H5141), nose ring – described, not cited",
+"source": "words 1 24:10, 24:22; lexicon H1581, H5141",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: the servant proposes a sign ‘not by it to limit God’; it is a prayer that God would provide a good wife",
+"source": "MHC 1 24:10-28",
+"result": "ok"
+},
+{
+"claim": "Calvin on 24:12 read (the servant’s prayer as evidence of piety and faith) – not cited",
+"source": "CALVIN 1 24:12",
+"result": "ok"
+},
+{
+"claim": "24:60 cross-references Genesis 22:17; 24:27 does not cross-reference Exodus 34:6 or John 1:14, which are cited from outside the app data",
+"source": "xref 1 24:60, 24:27",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 24:27",
+"result": "ok"
+},
+{
+"claim": "The 2013 Aravah camel-bone study; second-millennium evidence for camel domestication; how much a camel drinks – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
