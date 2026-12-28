@@ -1,0 +1,96 @@
+{
+"v": 1,
+"idx": 133,
+"ref": "Genesis 14–15",
+"title": "Melchizedek and the covenant",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Four eastern kings march the length of the Jordan valley, crush everything in their path, and carry off the population of Sodom. One of the captives is Abram’s nephew. So the man of altars and tents arms 318 household men and goes after an army. What happens on his way home, and under the stars afterward, the New Testament never stopped thinking about.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Abram has answered God’s call, survived Egypt, and parted from Lot, who pitched his tent toward Sodom. Chapter 14 shows what that choice cost Lot. Chapter 15 returns to the question still hanging over the promise: Abram has no child.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The chapter opens like a royal chronicle (14:1–12). Five city-kings of the Dead Sea plain rebel against Chedorlaomer of Elam after twelve years of tribute. He and three allies sweep south, win in the Valley of Siddim, and leave with plunder and prisoners, Lot among them.</p><p>Abram, here called “the Hebrew”, pursues with his men and his Amorite allies, attacks at night, and recovers everyone (14:13–16). Two kings meet him on his return. Melchizedek, king of Salem and priest of God Most High, brings bread and wine and blesses him, and Abram gives him a tenth (<a href=\"#/bible/1/14/18\">14:18–20</a>). The king of Sodom offers him the goods. Abram refuses even a sandal strap, so that no one but God can claim to have made him rich (14:21–24).</p><p>Chapter 15 begins with God’s word in a vision: do not fear; He is Abram’s shield (15:1). Abram answers with the first words he speaks to God in Genesis, and they are a complaint. He is childless, and a household servant will inherit (15:2–3). God takes him outside and shows him the stars. Then comes the sentence on which so much later theology rests: Abram believed, and it was credited to him as righteousness (<a href=\"#/bible/1/15/6\">15:6</a>).</p><p>Abram asks how he can know. God answers with a ceremony (15:9–11). Animals are cut in two and laid in facing rows. At sunset a deep sleep and a dreadful darkness fall on Abram, and God tells him the hard part: his descendants will be enslaved in a foreign land for four hundred years before they return (15:12–16). Then a smoking firepot and a flaming torch pass between the pieces (<a href=\"#/bible/1/15/17\">15:17</a>). Abram does not walk the path. God walks it alone, and names the land’s borders (15:18–21).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Hebrew does not say that a covenant is “made”. It says it is cut: the verb in 15:18 is <a href=\"#/word/H3772H\">karat</a>, to cut, with <a href=\"#/word/H1285\">berit</a>, covenant. The rite explains the idiom. Jeremiah 34:18–19 describes men who passed between the halves of a calf and broke their oath, and God says He will make them like the calf. To walk between the pieces was to call that fate down on yourself if you failed. In Genesis 15 only God passes through.</p><p>Fire and smoke are how God appears at the bush and at Sinai. <a href=\"#/comm/MHC/1/15/17\">Matthew Henry on 15:17</a> takes the furnace as Israel’s affliction in Egypt and the lamp as the deliverance to come.</p><p>The verb “believed” is <a href=\"#/word/H539\">aman</a>, to be firm or faithful, the root of our “amen”. Abram leaned his weight on what God had said.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Genesis 15:6 stands at the centre of the Reformation debate. Lutheran and Reformed readers follow Paul’s use of it in Romans 4: righteousness is credited to the one who believes, apart from works, and <a href=\"#/comm/CALVIN/1/15/6\">Calvin on 15:6</a> insists that Abram was reckoned righteous by imputation. Catholic teaching agrees that justification begins in faith and is unearned, but holds that God truly makes the believer righteous and that faith must be living and active. It points to James 2:21–23, which quotes this verse alongside the offering of Isaac. Orthodox writers tend to avoid the courtroom categories of both and speak of faith as a trusting union with God.</p><p>Melchizedek’s bread and wine divide readers too. Catholic and Orthodox tradition sees a figure of the Eucharist. Most Protestants see a king’s provision for tired soldiers and locate the typology where Hebrews does, in his priesthood.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Sceptics note that none of the four invading kings has been identified in any inscription, and that 14:14 names Dan, a city called Laish until the time of the judges (Judges 18:29). Both points are fair. The reply is that the names fit their regions: Chedorlaomer has a recognisably Elamite form, Tidal resembles the Hittite royal name Tudhaliya, and Arioch resembles a name known from Mari. “Dan” is most naturally a later scribe’s update of an old place name, as the chapter’s own glosses (“that is, Zoar”) suggest. The four hundred years of 15:13 beside the 430 of Exodus 12:40 is usually explained as a round number. The campaign itself remains unconfirmed outside the Bible.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Melchizedek appears without genealogy, a king of righteousness and of peace who is also a priest. Psalm 110:4 promises a ruler who will be a priest forever in his order, and Hebrews 7 argues that Jesus is that priest: not from Levi, never replaced, greater than Abraham who paid the tithe. Paul reads 15:6 as the pattern for everyone who trusts the God who raised Jesus (Romans 4:23–25). And many Christians see in the lone torch a pledge that God would bear the covenant’s curse Himself, which Paul says Christ did (Galatians 3:13).</p>"
+}
+],
+"carry": {
+"quote": "Abram believed the LORD, and it was credited to him as righteousness",
+"ref": "Genesis 15:6 (BSB)",
+"question": "God bound Himself by oath while Abram slept; where am I still trying to walk between the pieces myself?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Made a covenant’ in 15:18 is karat (H3772H, to cut) with berit (H1285, covenant)",
+"source": "words 1 15:18; lexicon H3772H, H1285",
+"result": "ok"
+},
+{
+"claim": "‘Believed’ in 15:6 is a form of aman (H539), lexicon ‘be faithful; to support, confirm’; ‘credited’ is chashav (H2803H), ‘righteousness’ tsedaqah (H6666) – the last two described, not cited",
+"source": "words 1 15:6; lexicon H539, H2803H, H6666",
+"result": "ok"
+},
+{
+"claim": "Melchizedek is ‘priest’ (kohen, H3548) of God Most High; the lexicon notes the name as ‘my king is righteous(ness)’",
+"source": "words 1 14:18; lexicon H4442, H3548",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: the smoking furnace signifies the affliction in Egypt, the burning lamp comfort and deliverance",
+"source": "MHC 1 15:17-21",
+"result": "ok"
+},
+{
+"claim": "Calvin on 15:6: Abram obtained righteousness before God ‘by imputation’, following Paul in Romans 4",
+"source": "CALVIN 1 15:6",
+"result": "ok"
+},
+{
+"claim": "Jeremiah 34:18–19 is a cross-reference for 15:17; Psalm 110:4 and Hebrews 7 for 14:18; Romans 4 and James 2:23 for 15:6; Exodus 12:40–41 for 15:13",
+"source": "xref 1 15:17, 14:18, 15:6, 15:13",
+"result": "ok"
+},
+{
+"claim": "Galatians 3:13 and Judges 18:29 are not among the app’s cross-references for these verses",
+"source": "xref 1 15:17, 14:14",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Matthew Henry notes that many Christian writers took Melchizedek to be an appearance of the Son of God, and that the commonest view makes him a Canaanite prince – read, not cited",
+"source": "MHC 1 14:17-20",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 15:6",
+"result": "ok"
+},
+{
+"claim": "Elamite form of Chedorlaomer, Tidal/Tudhaliya, Arioch and Mari, Laish renamed Dan, the confessional readings of 15:6 and of the bread and wine – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
