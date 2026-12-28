@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 141,
+"ref": "Genesis 29–30",
+"title": "Leah and Rachel",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The stone on the well at Haran was heavy enough that the shepherds waited until everyone had gathered before shifting it. Jacob sees Rachel coming with her father’s sheep and moves it by himself. It is the last thing that goes smoothly for him for twenty years. The man who tricked a blind father is about to meet his match, in the dark.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Jacob left home with a stolen blessing, a brother who wanted him dead, and a promise from God at Bethel that he would be kept and brought back. He now reaches his mother’s family in Haran. These two chapters cover his marriages and the births of eleven sons and a daughter, the beginnings of the tribes of Israel.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The meeting at the well recalls the servant’s meeting with Rebekah, with one difference. That man came with ten camels of gifts and prayed. Jacob comes with nothing and no prayer is recorded (29:1–12). Laban welcomes him as family and within a month is discussing wages. Jacob offers seven years’ work for Rachel, and they pass like days (29:15–20).</p><p>On the wedding night Laban substitutes Leah. In the morning Jacob asks why he has been deceived, and Laban’s reply is aimed with care: here we do not put the younger before the firstborn (<a href=\"#/bible/1/29/25\">29:25–26</a>). Jacob has no answer. <a href=\"#/comm/MHC/1/29/15\">Matthew Henry on 29:15–30</a> says he was paid in his own coin. He gets Rachel a week later, for seven more years.</p><p>The rest of chapter 29 turns to Leah, and the narrator’s sympathy is plain. The LORD sees that she is unloved and gives her sons (29:31). The names record her hopes. With Reuben, Simeon and Levi she hopes her husband will finally love her. With the fourth she stops asking for that and simply praises the LORD (<a href=\"#/bible/1/29/35\">29:35</a>).</p><p>Chapter 30 is a contest. Rachel, loved and childless, gives Jacob her maid, as Sarah once did, and Leah answers in kind (30:1–13). The sisters bargain over mandrakes for a night with their husband (30:14–16). Then God remembers Rachel, and Joseph is born (30:22–24). Jacob asks to go home. Laban, who admits he has prospered because of him, wants him to stay, and they agree that Jacob’s wages will be the off-coloured animals. Laban promptly removes them (30:25–36). Jacob responds with peeled branches and careful breeding, and grows rich (30:37–43).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>A groom normally paid a bride-price to the bride’s family. Jacob had no money, so he paid in labour. Seven years was a high price. The bride was brought veiled and at night, and the feast ran a full week (29:27; compare Judges 14:12).</p><p>Jacob’s complaint in 29:25 uses the verb <i>ramah</i>, to deceive. It is the root of the noun Isaac used when he told Esau that his brother had come with deceit (27:35). Genesis lets the word come back on him.</p><p>Leah’s fourth son is <a href=\"#/word/H3063G\">Yehudah</a>, Judah, from <a href=\"#/word/H3034\">yadah</a>, to give thanks or praise. The word Jew comes from this name. Mandrakes were believed to help conception. In the story they do nothing: Leah, who gave them away, conceives, and Rachel waits until God acts. Israel’s later law forbade a man to marry two sisters at once (Leviticus 18:18). The narrative shows why without comment.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>The peeled branches of 30:37–42 trouble modern readers. Jacob seems to assume that what animals see while mating shapes their young, a folk belief with no basis in genetics. Is the Bible teaching bad biology?</p><p>Three things are worth weighing. The narrator reports what Jacob did and does not explain how it worked. Jacob also bred selectively from the stronger animals (30:41–42), and plain-coloured stock can carry recessive traits for spots and dark wool, so his results are not impossible on natural grounds. Most important, Jacob himself later says the increase came from God, who showed him in a dream what was happening in the flock (31:9–12). <a href=\"#/comm/CALVIN/1/30/37\">Calvin on 30:37</a> reads it that way, taking chapter 31 as the explanation of chapter 30. The text credits God, not the sticks.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Matthew’s genealogy runs through Judah (Matthew 1:2), and Hebrews 7:14 takes it as known that our Lord came from that tribe. Revelation 5:5 calls Him the Lion of the tribe of Judah. So the Messiah’s line passes through Leah, the wife nobody chose, and through the son she named when she stopped competing and gave thanks. Rachel was loved. Leah was seen by God. The pattern is one Paul recognised: God chooses what the world thinks little of (1 Corinthians 1:27–28).</p>"
+}
+],
+"carry": {
+"quote": "This time I will praise the LORD",
+"ref": "Genesis 29:35 (BSB)",
+"question": "Whose approval am I still working for, when I could stop and give thanks?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "Judah is Yehudah (H3063G); ‘I will praise’ in 29:35 is a Hiphil of yadah (H3034): to give thanks, laud, praise",
+"source": "words 1 29:35; lexicon H3063G, H3034",
+"result": "ok"
+},
+{
+"claim": "‘Deceived’ in 29:25 is ramah (H7411B), to beguile, deceive; ‘deceitfully’ in 27:35 is mirmah (H4820), from the same root",
+"source": "words 1 29:25, 27:35; lexicon H7411B, H4820",
+"result": "ok"
+},
+{
+"claim": "‘Unloved’ in 29:31 is literally ‘hated’, a participle of sane (H8130); mandrakes are duday (H1736), lexicon ‘favouring procreation’; 30:22 ‘remembered’ is zakhar (H2142) – described, not cited",
+"source": "words 1 29:31, 30:14, 30:22; lexicon H8130, H1736, H2142",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: ‘Jacob was paid in his own coin’",
+"source": "MHC 1 29:15-30",
+"result": "ok"
+},
+{
+"claim": "Calvin on 30:37 says the narrative is told out of order and that Jacob acted on the divine direction reported in chapter 31",
+"source": "CALVIN 1 30:37",
+"result": "ok"
+},
+{
+"claim": "Matthew 1:2 is a cross-reference for 29:35; Genesis 27:35–36 for 29:25",
+"source": "xref 1 29:35, 29:25",
+"result": "ok"
+},
+{
+"claim": "Hebrews 7:14, Revelation 5:5, 1 Corinthians 1:27–28, Judges 14:12 and Leviticus 18:18 are cited from outside the app’s cross-references for these verses",
+"source": "xref 1 29:35, 29:31",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 29:35",
+"result": "ok"
+},
+{
+"claim": "Bride-price customs; recessive coat-colour traits in sheep and goats; ‘Jew’ deriving from Judah – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
