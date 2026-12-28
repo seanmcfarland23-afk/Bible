@@ -1,0 +1,82 @@
+{
+"v": 1,
+"idx": 136,
+"ref": "Genesis 20–21",
+"title": "Abimelech, and the birth of Isaac",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Sarah has laughed once already in this story, behind a tent flap, and then denied it. In chapter 21 she laughs again, out loud, with a newborn in her arms, and invites everyone who hears to join her. Twenty-five years of waiting end in a single verse. But first Abraham nearly throws it all away, one more time.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Sodom is ash, Lot is in a cave, and the son has been promised within the year. Abraham moves south into the Negev, to Gerar. Sarah is about to conceive, which is exactly when the old lie about her puts the promise at risk again.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Abraham tells the people of Gerar that Sarah is his sister, and King Abimelech takes her (20:1–2). God stops it in a dream. The pagan king protests his innocence, and God agrees: it was He who kept Abimelech from touching her (20:3–7). The dawn interview is humbling. Abimelech asks what Abraham thought he was doing, and Abraham’s answer is that he assumed no one here feared God (20:9–11). Everyone in the chapter fears God more than he expected. Yet God calls him a prophet, and it is at his prayer that the wombs of Abimelech’s house are opened (20:17–18).</p><p>Then the LORD does for Sarah exactly what He had said (<a href=\"#/bible/1/21/1\">21:1–2</a>). The narrator says it three times over in two verses: as He had said, as He had promised, at the time God had spoken of. Isaac is named, circumcised on the eighth day, and laughed over (21:3–7).</p><p>At the weaning feast Sarah sees Hagar’s son laughing, or mocking, and demands that both be sent away (21:8–10). Abraham is grieved. God tells him to comply, because the line of promise runs through Isaac, and adds that Ishmael too will become a nation (<a href=\"#/bible/1/21/12\">21:12–13</a>). Hagar is in the desert a second time, the water gone, the boy under a bush. God hears the boy’s voice, which is the meaning of his name, and opens her eyes to a well (21:14–19). Ishmael grows up under God’s care.</p><p>The reading closes with a treaty. Abimelech has noticed that God is with Abraham and wants an oath of good faith. Abraham raises a dispute over a well, and seven ewe lambs settle his claim to it (21:22–32). He plants a tamarisk and calls on the LORD as the Everlasting God (21:33).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>In the Negev a well was title to the land around it. Whoever could prove he had dug it could stay. The first piece of the promised land Abraham can call his own is a hole in the ground, and he has to argue for it.</p><p>The name Beersheba plays on two words that sound almost alike. Seven is <a href=\"#/word/H7651\">sheva</a>, and to swear is <a href=\"#/word/H7650\">shava</a>; the place is both the well of seven and the well of the oath. Hebrew oaths and the number seven are tied together at the root.</p><p>The word for what Ishmael was doing in 21:9 comes from the same root as Isaac’s name, and it can mean innocent play or scorn. <a href=\"#/comm/CALVIN/1/21/9\">Calvin on 21:9</a> takes it as scorn, and observes that both boys are in their way sons of laughter. Paul reads it as persecution (Galatians 4:29).</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Two objections are common. First, the wife-as-sister story appears three times in Genesis (chapters 12, 20 and 26). Source critics treat these as variants of one tale from different documents, noting that chapter 20 calls God Elohim throughout. Others reply that the accounts differ in place, king and outcome, that 20:13 says this was Abraham’s standing policy, and that Genesis repeats scenes on purpose so that readers will compare them.</p><p>Second, 21:32–34 speaks of the land of the Philistines, though the Philistines known to history settled the coast around 1175 BC, long after any date for Abraham. This may be a later name applied to the region, as “Dan” was in chapter 14. Some suggest earlier Aegean settlers. These Philistines do look unlike the later ones: one king at Gerar, peaceable, not five city lords. The question is open.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>A child born when birth was impossible, at the time God set, to parents who had only a promise: the New Testament sees the shape of things to come. Paul quotes 21:12 to show that Abraham’s true children are children of promise (Romans 9:7–8), and 21:10 to tell Gentile believers they are free heirs, like Isaac (Galatians 4:28–31). Hebrews 11:18 ties the same verse to the hope of resurrection. Zechariah blesses God for having “visited” His people in the coming of Christ (Luke 1:68), the very thing 21:1 says God did for Sarah.</p>"
+}
+],
+"carry": {
+"quote": "the LORD did for Sarah what He had promised",
+"ref": "Genesis 21:1 (BSB)",
+"question": "Which promise of God have I quietly stopped expecting Him to keep?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Seven’ in 21:28 is sheva (H7651); ‘swore’ in 21:31 is a form of shava (H7650, to swear); the lexicon glosses Beersheba (H884) as ‘well of the sevenfold oath’",
+"source": "words 1 21:28, 21:31; lexicon H7651, H7650, H884",
+"result": "ok"
+},
+{
+"claim": "‘Mocking’ in 21:9 is a Piel participle of tsachaq (H6711), the root of Isaac’s name; lexicon: to laugh, mock, play",
+"source": "words 1 21:9, 21:6; lexicon H6711",
+"result": "ok"
+},
+{
+"claim": "21:1 ‘attended to/visited’ is paqad (H6485I); 20:7 ‘prophet’ is navi (H5030); 21:33 ‘tamarisk’ is eshel (H815) – described, not cited",
+"source": "words 1 21:1, 20:7, 21:33; lexicon H6485I, H5030, H815",
+"result": "ok"
+},
+{
+"claim": "Calvin on 21:9: the laughter was ‘a malignant expression of scorn’; both are ‘sons of laughter: but in a very different sense’",
+"source": "CALVIN 1 21:9",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 21:9–13 takes the mocking as aimed at Isaac and cites Galatians 4:29 – read, not cited",
+"source": "MHC 1 21:9-13",
+"result": "ok"
+},
+{
+"claim": "Romans 9:7–8 and Hebrews 11:18 are cross-references for 21:12; Galatians 4:22–31 for 21:10; Galatians 4:29 for 21:9; Luke 1:68 for 21:1",
+"source": "xref 1 21:12, 21:10, 21:9, 21:1",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 21:1",
+"result": "ok"
+},
+{
+"claim": "Source-critical treatment of the three wife-sister accounts; date of Philistine settlement (about 1175 BC); wells and land rights – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
