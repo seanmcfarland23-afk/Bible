@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 142,
+"ref": "Genesis 31–32",
+"title": "Flight from Laban, and wrestling with God",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The last time Jacob was asked his name, by a blind father, he gave his brother’s. Twenty years later someone asks again, in the dark, with a grip he cannot break. This time he tells the truth. He walks away at sunrise with a new name and a limp, and he keeps both for the rest of his life.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Jacob has spent twenty years in Haran and has two wives, eleven sons and large flocks, won from an uncle who cheated him at every turn. God now tells him to go home. Home means Esau, who last spoke of killing him. These chapters take Jacob out from under Laban and bring him to the border of the land, with his brother approaching.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The mood in Haran has turned, and God tells Jacob to return, promising to be with him (31:1–3). Jacob explains himself to Rachel and Leah in the open field. God, not cleverness, moved the flocks to him (31:4–13). The sisters agree for once: their father has sold them and spent the price (31:14–16). The family slips away while Laban is shearing, and Rachel steals his household gods (31:17–21).</p><p>Laban catches them in Gilead, restrained only by a warning from God in a dream (31:22–29). He searches the tents for his gods. Rachel hides them under her saddle and sits on them, pleading her period (31:33–35). The scene mocks the idols: gods that can be stolen, sat on, and lost. Jacob finally lets twenty years of grievance pour out (31:36–42). The two men raise a cairn and swear not to cross it to harm each other. The famous Mizpah saying, in context, is a line drawn between men who do not trust each other (31:43–55).</p><p>Angels meet Jacob at the frontier, as they did when he left (32:1–2). Then comes the news: Esau is on his way with four hundred men. Jacob is terrified. He divides the camp, and then he prays. It is his first recorded prayer of any length, and it confesses his unworthiness and holds God to His promise (<a href=\"#/bible/1/32/10\">32:9–12</a>). He sends wave after wave of gifts ahead.</p><p>That night, alone by the Jabbok, a man wrestles him until dawn (<a href=\"#/bible/1/32/24\">32:24</a>). The stranger puts Jacob’s hip out with a touch, and Jacob still will not let go without a blessing. He is renamed Israel. He asks the stranger’s name and is refused, and he calls the place Peniel, because he has seen God face to face and lived (32:25–31).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The wrestling scene is knit together by sound. Jacob is Yaaqov, the river is Yabboq, and “wrestled” is <a href=\"#/word/H79\">avaq</a>, a rare verb whose form here, <i>ye’aveq</i>, echoes both. The new name is explained by another verb, <a href=\"#/word/H8280\">sarah</a>, to strive or persist: <a href=\"#/word/H3478\">Yisrael</a>, he who strives with God. By normal Hebrew grammar the name would mean “God strives”. Both are true in the story.</p><p>Laban’s gods are <a href=\"#/word/H8655\">teraphim</a>, household images. Why Rachel took them is not said. Tablets from Nuzi once led scholars to think they conferred a claim on the family estate; that reading is now doubted, and protection or spite are as likely.</p><p>At the cairn Laban names it in Aramaic and Jacob in Hebrew (31:47). The family is already two peoples with two languages. Jacob swears by “the Fear of Isaac”, a title for God found only in this chapter.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Who wrestled with Jacob? Genesis calls him a man, Jacob says he saw God, and Hosea 12:3–4 says he strove with God and with the angel. Many church fathers, and many Lutheran and Reformed writers after them, identify the figure as the Son of God appearing before His incarnation. Others, including Augustine and much Catholic exegesis, understand an angel who bore God’s authority and presence. <a href=\"#/comm/MHC/1/32/24\">Matthew Henry on 32:24–32</a> lays out both and leaves it there: whichever it was, God’s name was in him. <a href=\"#/comm/CALVIN/1/32/24\">Calvin on 32:24</a> draws the lesson that when believers are tested, their real business is with God.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament does not quote this scene, but it answers the question Jacob left hanging. He asked for a name and was not given one. He saw a face and could not say whose. John writes that no one has ever seen God, and that the only Son has made Him known (John 1:18). Paul says the light of God’s glory shines in the face of Jesus Christ (2 Corinthians 4:6). Jesus also renames people, as Simon found (John 1:42), and promises a new name to those who overcome (Revelation 2:17). And Jacob’s limp fits what Paul learned: God’s power is made perfect in weakness (2 Corinthians 12:9).</p>"
+}
+],
+"carry": {
+"quote": "I will not let you go unless you bless me",
+"ref": "Genesis 32:26 (BSB)",
+"question": "Jacob had to say his own name before he received a new one; what do I need to admit to God about who I have been?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Wrestled’ in 32:24 is a Niphal of avaq (H79), form ye’aveq; the river is Yabboq (H2999)",
+"source": "words 1 32:24, 32:22; lexicon H79, H2999",
+"result": "ok"
+},
+{
+"claim": "‘Struggled’ in 32:28 is sarah (H8280): contend, persist, persevere; Israel is Yisrael (H3478)",
+"source": "words 1 32:28; lexicon H8280, H3478",
+"result": "ok"
+},
+{
+"claim": "Laban’s household gods are teraphim (H8655); ‘Fear’ of Isaac is pachad (H6343), in 31:42 and 31:53; Peniel (H6439G) is glossed ‘facing God’",
+"source": "words 1 31:19, 31:34, 31:42, 32:30; lexicon H8655, H6343, H6439G",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: some think a created angel, others ‘the eternal Word’; ‘whichsoever it was, we are sure God’s name was in him’",
+"source": "MHC 1 32:24-32",
+"result": "ok"
+},
+{
+"claim": "Calvin on 32:24: ‘whenever we are tempted, our business is truly with him’",
+"source": "CALVIN 1 32:24",
+"result": "ok"
+},
+{
+"claim": "Hosea 12:3–5 is a cross-reference for 32:24 and 32:28; John 1:18 and 2 Corinthians 4:6 for 32:30; John 1:42 and Revelation 2:17 for 32:28",
+"source": "xref 1 32:24, 32:28, 32:30",
+"result": "ok"
+},
+{
+"claim": "2 Corinthians 12:9 is cited from outside the app’s cross-references for 32:25",
+"source": "xref 1 32:24",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 32:26",
+"result": "ok"
+},
+{
+"claim": "The Nuzi theory about teraphim and inheritance and its later doubting; the grammatical sense of ‘Israel’; patristic, Augustinian and Reformation views on the wrestler – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
