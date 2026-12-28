@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 134,
+"ref": "Genesis 16–17",
+"title": "Hagar, and the sign of circumcision",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The road to Shur ran south-west out of Canaan across the desert to the Egyptian frontier. A pregnant slave on that road, alone, was going home, or trying to. Hagar is a foreigner, a woman and a runaway, and she becomes the first person in the Bible to be met by the angel of the LORD. She is also the one who gives God a name.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>God has just bound Himself by oath to give Abram a son from his own body and a land for his descendants. Ten years have now passed in Canaan with no child. Chapter 16 shows Abram and Sarai trying to help the promise along. Chapter 17, thirteen years later, shows God restating it on His own terms.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Sarai proposes a legal remedy for her barrenness: Abram should father a child by her Egyptian maid (16:1–3). The narrator’s wording echoes Eden. Abram listened to the voice of his wife, and she took and gave. The plan works and the household breaks. Hagar looks down on Sarai, Sarai blames Abram, Abram hands Hagar back, and Sarai treats her so harshly that she runs (16:4–6).</p><p>The angel of the LORD finds her at a spring and calls her by name, which neither Abram nor Sarai does anywhere in the chapter (16:7–8). He sends her back, but with a promise shaped like Abram’s: offspring beyond counting, and a son to be called Ishmael, “God hears”, because the LORD has heard her affliction (16:9–12). Hagar answers by naming the One who spoke to her as the God who sees (<a href=\"#/bible/1/16/13\">16:13</a>). The well keeps the memory.</p><p>Chapter 17 opens with Abram at ninety-nine. God appears as God Almighty and calls him to walk before Him and be blameless (<a href=\"#/bible/1/17/1\">17:1–2</a>). Three speeches follow, each beginning with a different party. God’s part: Abram becomes Abraham, father of a multitude of nations, and the covenant is everlasting, with God pledged to be God to him and his offspring (17:4–8). Abraham’s part: every male is to be circumcised at eight days old, slave as well as son, as the sign of the covenant in the flesh (17:9–14). Sarah’s part: Sarai becomes Sarah, and she herself will bear the son (17:15–16).</p><p>Abraham falls on his face and laughs, and pleads for Ishmael (17:17–18). God blesses Ishmael with twelve princes and a great nation, but the covenant will run through Isaac, due within the year (17:19–21). Abraham obeys that same day (17:23–27).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Sarai’s plan was ordinary law. Marriage contracts from Nuzi in Mesopotamia require a childless wife to give her husband a slave woman, and the laws of Hammurabi (§146) deal with a slave who bears a child and then claims equality with her mistress. Genesis reports the custom without commending it. <a href=\"#/comm/MHC/1/16/1\">Matthew Henry on 16:1–3</a> calls it one of Sarai’s foolish projects.</p><p>Circumcision was not new either. Egyptians and several of Israel’s neighbours practised it (Jeremiah 9:25–26), usually on boys near manhood. What Genesis does is move it to the eighth day and give it a meaning: a mark on the organ of generation for a people whose existence depends on a promised birth.</p><p>The chapter turns on laughter. In 17:17 Abraham “laughed”, the verb <a href=\"#/word/H6711\">tsachaq</a>, and God names the child <a href=\"#/word/H3327\">Yitschaq</a>, “he laughs”. <a href=\"#/comm/CALVIN/1/17/17\">Calvin on 17:17</a> hears astonishment in it, not contempt.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The sign given to eight-day-old boys lies behind the oldest disagreement about baptism. Catholic, Orthodox, Lutheran, Reformed, Anglican and Methodist churches baptize the infants of believers, reasoning that God has always included children in His covenant people and that Paul sets circumcision and baptism side by side (Colossians 2:11–12). Baptists and other believers’ churches answer that the new covenant is made with those who know the Lord for themselves (Jeremiah 31:34), that circumcision marked physical descent, and that its true successor is the circumcision of the heart, which Colossians ties to faith.</p><p>The angel of the LORD in chapter 16 speaks as God and is addressed as God. Many church fathers and many Reformed writers took him to be the Son appearing before His incarnation. Others, with Augustine, understood a created angel speaking in God’s name.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Paul reads these chapters closely. Abraham received circumcision as a seal of the righteousness he already had by faith, which makes him father of all who believe, circumcised or not (Romans 4:11–12). The new name of 17:5 is quoted in Romans 4:17 as a promise about the Gentiles. In Galatians 4:22–23 the two sons stand for two ways of relating to God: one born of human effort, one born through promise. Jesus Himself bore this sign on the eighth day (Luke 2:21). And in Him the God who saw a slave woman in the desert came looking for the lost in person.</p>"
+}
+],
+"carry": {
+"quote": "You are the God who sees me",
+"ref": "Genesis 16:13 (BSB)",
+"question": "Where have I taken a promise of God into my own hands because He seemed slow?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Laughed’ in 17:17 is a form of tsachaq (H6711, to laugh); Isaac is Yitschaq (H3327)",
+"source": "words 1 17:17, 17:19; lexicon H6711, H3327",
+"result": "ok"
+},
+{
+"claim": "16:13: Hagar’s name for God uses roi (H7210, seeing, sight) and the verb raah (H7200G, to see) – described, not cited",
+"source": "words 1 16:13; lexicon H7210, H7200G",
+"result": "ok"
+},
+{
+"claim": "17:1 ‘God Almighty’ is El Shaddai (H7706); the lexicon gives ‘Almighty’ – described, not cited",
+"source": "words 1 17:1; lexicon H7706",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 16:1–3 speaks of Sarai’s ‘foolish projects’",
+"source": "MHC 1 16:1-3",
+"result": "ok"
+},
+{
+"claim": "Calvin on 17:17: Abraham laughed not in contempt but as one astonished, partly in joy",
+"source": "CALVIN 1 17:17",
+"result": "ok"
+},
+{
+"claim": "Romans 4:11 is a cross-reference for 17:11; Romans 4:17 for 17:5; Galatians 4:22–23 for 16:15",
+"source": "xref 1 17:11, 17:5, 16:15",
+"result": "ok"
+},
+{
+"claim": "Colossians 2:11–12, Jeremiah 31:34, Jeremiah 9:25–26 and Luke 2:21 are not among the app’s cross-references for the verses checked",
+"source": "xref 1 17:11, 17:7",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 16:13",
+"result": "ok"
+},
+{
+"claim": "Nuzi marriage contracts, Hammurabi §146, circumcision among Israel’s neighbours, the confessional positions on baptism and on the angel of the LORD – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
