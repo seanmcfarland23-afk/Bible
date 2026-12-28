@@ -1,0 +1,92 @@
+{
+"v": 1,
+"idx": 139,
+"ref": "Genesis 25–26",
+"title": "Jacob and Esau, and Isaac",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A pot of red lentils, a hungry man, and a brother who knows exactly what he wants. The most famous sale in the Old Testament takes six verses and no one in it comes out well. Yet before either boy was born, their mother had been told how it would end.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Isaac has his bride, and Abraham’s work is done. These chapters bury him, account briefly for his other sons, and then open the next main section of Genesis, the story of Isaac’s family, which is mostly the story of Jacob. Chapter 26 is the only chapter in which Isaac himself holds the stage.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Abraham’s last years are summarised quickly (25:1–11). He has other sons by Keturah, among them Midian, but they receive gifts and are sent east, and Isaac inherits. Abraham dies at 175, and Isaac and Ishmael stand together at the cave of Machpelah to bury him. Ishmael’s line is then listed: twelve princes, as God had promised Hagar and Abraham (25:12–18).</p><p>Isaac’s story begins where his father’s did, with a barren wife. He prays, and after twenty years Rebekah conceives twins who struggle inside her (25:19–22). She asks the LORD, and receives an oracle: two nations, and the older will serve the younger (<a href=\"#/bible/1/25/23\">25:23</a>). Esau arrives first, red and hairy. Jacob follows with a hand on his brother’s heel (25:24–26). The parents take sides (25:28).</p><p>Then the stew. Esau comes in exhausted and asks for “that red stuff”. Jacob names his price and insists on an oath (25:29–33). The verbs describing Esau are blunt: he ate, drank, rose, went. The narrator passes judgment on him alone: he despised his birthright (<a href=\"#/bible/1/25/34\">25:34</a>). <a href=\"#/comm/MHC/1/25/29\">Matthew Henry on 25:29–34</a> commends Jacob’s desire and condemns his method.</p><p>Chapter 26 shows Isaac walking in his father’s footprints. There is a famine, a word from God confirming the oath to Abraham (26:1–5), and the old lie about a wife in Gerar, exposed when the king sees Isaac “laughing” with Rebekah, a pun on his own name (26:6–11). He prospers, is envied, and is pushed out. He reopens Abraham’s wells and digs new ones, giving way twice in quarrels until there is room (26:12–22). At Beersheba the LORD appears, and Isaac builds an altar (26:23–25). The Philistine king comes seeking a treaty (26:26–33). Esau’s Hittite marriages close the chapter on a sour note (26:34–35).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The firstborn’s right, the <i>bekhorah</i>, meant a double share of the estate (Deuteronomy 21:17) and leadership of the family. In this family it also carried the promise. Such rights could be traded: a tablet from Nuzi records a man giving up his inheritance share to his brother for three sheep.</p><p>The names are jokes the family had to live with. Jacob, <a href=\"#/word/H3290\">Yaaqov</a>, sounds like <a href=\"#/word/H6119\">aqev</a>, heel. The heel-grabber is one who trips you from behind, and Esau will later say the name fits (27:36). Esau’s red colouring and the red stew explain Edom, which means red, the nation descended from him.</p><p>Jacob is called a “quiet” man in 25:27. The Hebrew word normally means complete or blameless, as it does of Job. Translators soften it here because the story hardly supports it.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Paul quotes the oracle of 25:23 in Romans 9:10–13 to show that God’s choice came before the twins had done anything good or bad. What kind of choice is debated.</p><p>Reformed readers take it as God’s free election of individuals to salvation. <a href=\"#/comm/CALVIN/1/25/23\">Calvin on 25:23</a> argues that Paul cannot mean outward calling only. Arminian and Wesleyan readers note that the oracle speaks of two nations, and that Malachi’s “Jacob I loved” was written of peoples centuries later; they see election to a role in God’s plan, with salvation offered to all and received by faith. Lutherans affirm election to salvation but decline to speak of any decree of rejection. Catholic teaching holds that grace comes first and is unearned, that God predestines no one to evil, and that human freedom truly cooperates. Orthodox writers generally tie God’s choice to His foreknowledge.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Hebrews 12:16 holds Esau up as a warning: he traded what was sacred for one meal. Set beside that the Son who, hungry in the wilderness, refused to prove His sonship by making bread (Matthew 4:3–4). The comparison is ours and not the Gospel’s, but it is hard to miss. More directly, 26:4 repeats to Isaac the promise that all nations will be blessed in Abraham’s offspring, which Peter and Paul apply to Christ (Acts 3:25; Galatians 3:16). The promise passes through flawed hands, by grace, on its way to Him.</p>"
+}
+],
+"carry": {
+"quote": "the older will serve the younger",
+"ref": "Genesis 25:23 (BSB)",
+"question": "What lasting good am I tempted to trade for something that will be gone by evening?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "Jacob is Yaaqov (H3290); ‘heel’ in 25:26 is aqev (H6119)",
+"source": "words 1 25:26; lexicon H3290, H6119",
+"result": "ok"
+},
+{
+"claim": "‘Birthright’ in 25:31 is bekhorah (H1062): birthright, right of the first-born",
+"source": "words 1 25:31; lexicon H1062",
+"result": "ok"
+},
+{
+"claim": "‘Quiet’ in 25:27 is tam (H8535), lexicon ‘perfect, complete … an ordinary, quiet sort of person’; the red stew of 25:30 is adom (H122B); ‘red’ in 25:25 is admoni (H132)",
+"source": "words 1 25:27, 25:30, 25:25; lexicon H8535, H122B, H132",
+"result": "ok"
+},
+{
+"claim": "26:8 ‘caressing’ is a Piel participle of tsachaq (H6711), the root of Isaac’s name",
+"source": "words 1 26:8; lexicon H6711",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: Jacob’s desire for the birthright is to be commended, but he ‘cannot be justified’ in taking advantage of his brother",
+"source": "MHC 1 25:29-34",
+"result": "ok"
+},
+{
+"claim": "Calvin on 25:23: Paul’s use in Romans 9 cannot be limited to ‘external vocation’; God chooses according to His good pleasure",
+"source": "CALVIN 1 25:23",
+"result": "ok"
+},
+{
+"claim": "Romans 9:10–13 is a cross-reference for 25:23; Hebrews 12:16 for 25:33–34; Acts 3:25 and Galatians 3:16 for 26:4; Genesis 27:36 for 25:33",
+"source": "xref 1 25:23, 25:33, 25:34, 26:4",
+"result": "ok"
+},
+{
+"claim": "Matthew 4:3–4 and Deuteronomy 21:17 are cited from outside the app’s cross-references for these verses",
+"source": "xref 1 25:34",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 25:23",
+"result": "ok"
+},
+{
+"claim": "The Nuzi tablet on the sale of an inheritance share; the confessional readings of Romans 9 – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
