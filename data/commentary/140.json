@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 140,
+"ref": "Genesis 27–28",
+"title": "The stolen blessing and Bethel",
+"date": "2026-12-28",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Isaac cannot see, so he uses every sense he has left. He listens, and the voice is wrong. He touches, tastes, and smells, and each of those tells him what he wants to believe. Then he gives away the future of his family to the wrong son. Or to the right one. That is the puzzle of the chapter.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Rebekah was told before the birth that the older would serve the younger, and Esau has already sold his birthright for a meal and married two Hittite women. Isaac, who favours Esau, now means to give him the blessing anyway. Everything in chapter 27 follows from that, and chapter 28 shows where it leaves Jacob: alone, on the road, with a stone for a pillow.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The chapter is built as a series of two-person scenes, and the family is never in one room. Isaac sends Esau to hunt (27:1–4). Rebekah, listening, sets Jacob to deceive his father (27:5–17). Jacob objects only that he might be caught. Dressed in Esau’s clothes and goatskins, he lies three times, the worst being that the LORD gave him quick success (<a href=\"#/bible/1/27/20\">27:20</a>). Isaac doubts, then blesses: the dew of heaven, the fatness of the earth, lordship over his brothers (27:27–29).</p><p>Esau arrives moments later. Isaac trembles violently, and yet he says the blessing will stand (27:33). Esau’s cry is one of the most painful in Genesis. He names his brother’s character from his name: the heel-grabber has done it twice (27:34–36). What Isaac can still give him is a hard country and eventual freedom from his brother’s yoke (27:39–40). Esau plans murder. Rebekah arranges Jacob’s escape under cover of finding a wife, expecting to send for him in a few days (27:41–46). She never sees him again.</p><p>This time Isaac blesses Jacob knowingly, with the blessing of Abraham (28:1–5). At nightfall on the road north, Jacob dreams of a stairway from earth to heaven with angels going up and down, and the LORD speaks (<a href=\"#/bible/1/28/12\">28:12–15</a>). He repeats the promise of land, offspring and blessing for all families, and adds what a fugitive needs: He will be with Jacob, keep him, and bring him back. There is no rebuke. Jacob wakes afraid, sets up his stone, names the place Bethel, house of God, and makes a cautious vow (28:16–22).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>A father’s spoken blessing near death worked like a will. Once given before God it was held to be binding, which is why Isaac cannot simply take it back.</p><p>The word for what Jacob saw, <a href=\"#/word/H5551\">sullam</a>, occurs only here in the Bible. “Ladder” is the traditional rendering, but many scholars think of a ramp or stone stairway, like the great stair of a Mesopotamian temple tower, where priests went up and down between the city and the god’s shrine. If so, the dream answers Babel. Those builders wanted a tower with its top in the heavens (11:4), and the same phrase describes the stairway here. Babylon’s own name meant “gate of the god”. Jacob finds the gate of heaven in an empty field, and he did not build it.</p><p>A standing stone anointed with oil marked a holy place. Later law forbids such pillars because of their use in Canaanite worship (Deuteronomy 16:22).</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Was Jacob’s deception a sin? Augustine argued that it was “not a lie but a mystery”: a prophetic sign, with the younger son clothed as the elder, pointing beyond itself. Most later interpreters, Catholic and Protestant, have judged otherwise. <a href=\"#/comm/CALVIN/1/27/19\">Calvin on 27:19</a> says plainly that Jacob lies confidently and audaciously, while holding that God’s purpose for him stood regardless. Readers on this side point to what follows: Jacob is deceived in turn by Laban, in the dark, over an older and a younger sibling, and later by his own sons with a goat and a garment. Genesis seems to make the same judgment by the way it tells the story.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus claims this dream for Himself. He tells Nathanael, a man “in whom there is no deceit”, that he will see heaven opened and the angels of God ascending and descending on the Son of Man (John 1:47–51). Jesus is the stairway. The place where heaven touches earth is now a person. <a href=\"#/comm/CALVIN/1/28/12\">Calvin on 28:12</a> says the same: Christ alone joins heaven and earth. And the promise made to a guilty runaway, that God would be with him wherever he went, is the last thing the risen Jesus says to His disciples in Matthew 28:20.</p>"
+}
+],
+"carry": {
+"quote": "Surely the LORD is in this place",
+"ref": "Genesis 28:16 (BSB)",
+"question": "God met Jacob at his lowest and did not begin with a rebuke; do I believe He would meet me that way?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Ladder/stairway’ in 28:12 is sullam (H5551), glossed ‘a stairway’ in the word list and ‘ladder’ in the lexicon; it occurs only here",
+"source": "words 1 28:12; lexicon H5551",
+"result": "ok"
+},
+{
+"claim": "27:36 ‘cheated/supplanted’ is the verb aqav (H6117), to supplant, take by the heel; 27:35 ‘deceitfully’ is mirmah (H4820); 28:18 ‘pillar’ is matstsevah (H4676) – described, not cited",
+"source": "words 1 27:36, 27:35, 28:18; lexicon H6117, H4820, H4676",
+"result": "ok"
+},
+{
+"claim": "Calvin on 27:19: Jacob ‘confidently and audaciously lies’",
+"source": "CALVIN 1 27:19",
+"result": "ok"
+},
+{
+"claim": "Calvin on 28:12: ‘It is Christ alone, therefore, who connects heaven and earth’",
+"source": "CALVIN 1 28:12",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry on 27:6–17 and 28:10–15 read – not cited",
+"source": "MHC 1 27:6-17, 28:10-15",
+"result": "ok"
+},
+{
+"claim": "John 1:51 is a cross-reference for 28:12; Matthew 28:20 for 28:15",
+"source": "xref 1 28:12, 28:15",
+"result": "ok"
+},
+{
+"claim": "Genesis 11:4 and Deuteronomy 16:22 are cited from outside the app’s cross-references for 28:12 and 28:18",
+"source": "xref 1 28:12",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 28:16",
+"result": "ok"
+},
+{
+"claim": "Augustine’s ‘not a lie but a mystery’ (Against Lying); binding force of deathbed blessings; temple-tower stairways; the meaning of the name Babylon – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
