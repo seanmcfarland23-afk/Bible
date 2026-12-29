@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 150,
+"ref": "Genesis 46–47",
+"title": "Israel goes down to Egypt",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Beersheba is the last well before the desert road to Egypt. An old man stops his wagons there and offers sacrifices before he crosses. His grandfather went down to Egypt and came back disgraced. His father was told by God not to go at all. Jacob wants to see his son, but he will not leave the promised land without asking.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Joseph has made himself known, forgiven his brothers and sent wagons for his father. Jacob has heard that his son is alive. These chapters move the whole family out of Canaan and settle them in Egypt, where their descendants will stay for four centuries. Genesis is setting the stage for Exodus.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>At Beersheba God speaks to Jacob in the night, the last time He speaks to a patriarch in Genesis (46:1–4). He calls his name twice, as He did with Abraham on Moriah. The message meets Jacob’s fear head on: do not be afraid to go, I will make you a great nation there, I will go down with you, and I will bring you back. He adds a tender detail. Joseph’s hand will close his eyes.</p><p>A list of the family follows, arranged by mothers and totalling seventy (46:8–27). Judah is sent ahead to lead the way (46:28). He is now the brother Jacob trusts. Joseph rides out, and father and son weep on each other for a long time (46:29–30).</p><p>Joseph coaches his brothers to tell Pharaoh they are herdsmen, because Egyptians look down on shepherds (46:31–34). It secures Goshen, apart from Egyptian society. In Canaan the family was already intermarrying and blending in, as chapter 38 showed. In Egypt the prejudice of their hosts will keep them a distinct people. Then Jacob stands before Pharaoh, and it is the shepherd who blesses the king, twice (<a href=\"#/bible/1/47/7\">47:7–10</a>). Asked his age, he calls his 130 years few and hard.</p><p>The famine section (47:13–26) is uncomfortable reading. The Egyptians pay for grain with silver, then livestock, then land and labour, until Pharaoh owns nearly everything. The people thank Joseph for their lives (47:25), and a fifth was a moderate levy by ancient standards. The narrator neither praises nor blames him. Meanwhile Israel prospers and multiplies (47:27). The chapter closes with Jacob making Joseph swear to bury him in Canaan (47:29–31). His bones are to wait in the land God promised.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Jacob describes his life to Pharaoh as <a href=\"#/word/H4033\">magur</a>, sojourning: living as a resident alien on land that is not yours. It is the word Genesis uses for the patriarchs’ whole existence in Canaan. He owned a burial cave and a field, and nothing else.</p><p>The Egyptian dislike of shepherds is called a <a href=\"#/word/H8441\">to’evah</a>, something detestable, the same word used of eating with Hebrews in 43:32. The settled farmers of the Nile had long distrusted the herding peoples on their borders.</p><p>The “district of Rameses” (47:11) carries the name of pharaohs who reigned centuries after any likely date for Joseph. Most scholars of all schools take it as a later name for the region, used so that readers would know the place. An oath with the hand under the thigh (47:29) appears only here and in 24:2. Both are solemn family oaths about the promise.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Genesis says seventy people went to Egypt (46:27). Stephen says seventy-five (Acts 7:14). The objection is that one of them is wrong. The explanation lies in the texts they used. The ancient Greek translation reads seventy-five here and in Exodus 1:5, because it adds five grandsons and great-grandsons of Joseph to the list, and a Hebrew scroll from Qumran has seventy-five in Exodus too. Stephen, a Greek-speaking Jew, cites the Bible his hearers knew. <a href=\"#/comm/MHC/1/46/5\">Matthew Henry on 46:5–27</a> notes the difference and declines to guess further. The list is also stylised. It seems to include descendants born later in Egypt, and seventy matches the seventy nations of chapter 10. Which count is original cannot be proved.</p><p>A similar case is 47:31. The Hebrew letters can be read “bed” (<a href=\"#/word/H4296\">mittah</a>) or “staff”. The Greek chose staff, and Hebrews 11:21 follows it, as <a href=\"#/comm/CALVIN/1/47/31\">Calvin on 47:31</a> observes. Either way Jacob is worshipping.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>God’s promise at Beersheba has two halves: down to Egypt with you, and back up again. Matthew sees the same shape in Jesus. As a child He is taken down to Egypt and brought back, and Matthew quotes Hosea: out of Egypt I called My Son (Matthew 2:15). Jesus goes the way Israel went. Hebrews reads Jacob’s word about sojourning as a confession that the patriarchs were looking for a better country, a heavenly one (Hebrews 11:13–16). The God who would not let Jacob go down alone is the one John describes as coming down Himself, to make His dwelling with us (John 1:14).</p>"
+}
+],
+"carry": {
+"quote": "I will go down with you to Egypt",
+"ref": "Genesis 46:4 (BSB)",
+"question": "Where is God asking me to go that I would not choose, and do I believe He goes there with me?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "Jacob’s ‘travels’ in 47:9 are magur (H4033), sojourning",
+"source": "words 1 47:9; lexicon H4033",
+"result": "ok"
+},
+{
+"claim": "Shepherds are a to’evah (H8441) to Egyptians in 46:34, the word used in 43:32",
+"source": "words 1 46:34, 43:32; lexicon H8441",
+"result": "ok"
+},
+{
+"claim": "‘Bed’ in 47:31 is mittah (H4296); Rameses named in 47:11 (H7486G)",
+"source": "words 1 47:31, 47:11; lexicon H4296",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: the Septuagint makes them seventy-five and Stephen follows it; the reason is left ‘to the conjecture of the critics’",
+"source": "MHC 1 46:5-27",
+"result": "ok"
+},
+{
+"claim": "Calvin: the Greek translators rendered ‘top of his staff’, which Hebrews 11:21 follows",
+"source": "CALVIN 1 47:31",
+"result": "ok"
+},
+{
+"claim": "Acts 7:14 and Exodus 1:5 are cross-references for 46:27; Hebrews 11:9–16 for 47:9; Hebrews 11:21 for 47:31",
+"source": "xref 1 46:27, 47:9, 47:31",
+"result": "ok"
+},
+{
+"claim": "Matthew 2:15 and John 1:14 are cited from outside the app’s cross-references for 46:3–4",
+"source": "xref 1 46:3",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 46:4",
+"result": "ok"
+},
+{
+"claim": "The Septuagint’s five added names; the Qumran Exodus scroll reading seventy-five; the dating of the name Rameses – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
