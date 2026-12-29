@@ -1,0 +1,78 @@
+{
+"v": 1,
+"idx": 148,
+"ref": "Genesis 42–43",
+"title": "The brothers come to Egypt",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Ten men from Canaan stand in a grain queue in Egypt and bow to the official in charge. He is clean-shaven, dressed in linen, and speaks through an interpreter. They have no idea who he is. He knows them at once, and he understands every word they say to each other.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Joseph has gone from the dungeon to the second place in Egypt, stored seven years of grain, and opened the storehouses as the famine took hold. The last chapter ended with all the world coming to him for bread. Now the story narrows to one family. The brothers who sold him arrive as customers.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Jacob sends ten sons to buy grain but keeps Benjamin, Rachel’s other son, at home (42:1–4). The favouritism has only moved to a new son. In Egypt the brothers bow to the governor, and Joseph remembers his dreams (42:6–9). He accuses them of spying, jails them for three days, then keeps Simeon and sends the rest home with one condition: bring the youngest (42:14–20).</p><p>Under pressure, something surfaces. The brothers tell each other this is payback for Joseph, and they recall a detail chapter 37 never gave us: he pleaded with them from the pit and they would not listen (<a href=\"#/bible/1/42/21\">42:21</a>). <a href=\"#/comm/MHC/1/42/21\">Matthew Henry on 42:21–28</a> calls it the work of conscience, which keeps its records for more than twenty years. Joseph hears, turns away and weeps (42:24). He is not enjoying this.</p><p>He has their silver put back in their sacks. When they find it they are afraid and ask what God has done to them (42:28). It is the first time in the whole story that the brothers mention God. At home Jacob refuses to release Benjamin and says everything is against him (42:36). The reader knows that everything is in fact being arranged for him.</p><p>Hunger forces the issue. Reuben has offered the lives of his two sons, which helps no one (42:37). Judah offers himself (<a href=\"#/bible/1/43/9\">43:8–9</a>), and Jacob gives way with a prayer to God Almighty (43:14). In Egypt the brothers expect arrest and get a banquet instead. Joseph sees Benjamin and has to leave the room to weep (43:30). He seats them in exact birth order, which unnerves them, and gives Benjamin five times as much as anyone else (43:33–34). It is a test: how do they take it when a son of Rachel is favoured in front of them?</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The thread of recognition from chapters 37 and 38 continues. In 42:7 Joseph “recognised” them and “treated them as strangers”. Both verbs come from one root, <a href=\"#/word/H5234A\">nakhar</a>: he knew them and made himself unknown.</p><p>Judah’s offer in 43:9 uses <a href=\"#/word/H6148\">arav</a>, to stand surety, to put oneself up as the pledge. The related noun is the “pledge” Tamar demanded of him in 38:17–18. He learned what a pledge costs, and now he becomes one.</p><p>Egypt’s harvest depended on the Nile’s flood and Canaan’s on rain, so Egypt was where Canaan went when the rains failed. Abraham did it (12:10). A tomb painting at Beni Hasan, from about 1890 BC, shows a party of Semitic travellers arriving with donkeys and goods. The separate tables in 43:32 also ring true. Egyptians considered themselves a people apart and kept foreign herdsmen at a distance.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Judah is the brother who proposed the sale (37:26–27). Here he puts himself between his father and the loss of a son, and takes the guilt on himself if it goes wrong. Hebrews calls Jesus, who came from Judah’s tribe (Hebrews 7:14), the guarantor of a better covenant (Hebrews 7:22). The Greek word there, <a href=\"#/word/G1450\">enguos</a>, means the same thing as Judah’s promise: one who stands surety with his own person. Judah could only offer to bear blame. Jesus bore it. The banquet says something too. The brothers come braced for judgment and are given a seat at the table of the one they wronged.</p>"
+}
+],
+"carry": {
+"quote": "We saw his anguish when he pleaded with us",
+"ref": "Genesis 42:21 (BSB)",
+"question": "Is there an old wrong I have never faced, which God may be bringing back to mind for my good?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "In 42:7 ‘recognised’ (H5234A) and ‘acted as a stranger’ (H5234B) are both from nakhar",
+"source": "words 1 42:7; lexicon H5234A, H5234B",
+"result": "ok"
+},
+{
+"claim": "Judah’s ‘I will guarantee’ in 43:9 is arav (H6148), to pledge; the pledge in 38:17–18 is the related noun aravon (H6162; eravon in the verse)",
+"source": "words 1 43:9, 38:17; lexicon H6148, H6162",
+"result": "ok"
+},
+{
+"claim": "Eating with Hebrews is toevah (H8441), an abomination, to Egyptians in 43:32",
+"source": "words 1 43:32; lexicon H8441",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: conscience as a remembrancer, ‘above twenty years after the sin was committed’ (Calvin on 42:21 says thirteen; the ages in 37:2, 41:46 and 45:6 give about twenty-two)",
+"source": "MHC 1 42:21-28; CALVIN 1 42:21",
+"result": "ok"
+},
+{
+"claim": "‘Guarantor’ in Hebrews 7:22 is enguos (G1450)",
+"source": "words 58 7:22; lexicon G1450",
+"result": "ok"
+},
+{
+"claim": "Hebrews 7:22 is a cross-reference for 43:9; Genesis 37:7–10 for 42:6",
+"source": "xref 1 43:9, 42:6",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 42:21",
+"result": "ok"
+},
+{
+"claim": "The Beni Hasan tomb painting and its date; Egyptian attitudes to foreigners; not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
