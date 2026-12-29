@@ -1,0 +1,87 @@
+{
+"v": 1,
+"idx": 149,
+"ref": "Genesis 44–45",
+"title": "Joseph revealed",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The longest speech in Genesis is made by a man who once sold his brother for silver. He makes it to save another brother, and he does not know he is making it to the first. When he finishes, the most powerful official in Egypt clears the room and weeps so loudly that the palace hears it through the walls.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The brothers have come to Egypt a second time, with Benjamin, and have eaten at the governor’s table without knowing him. Joseph watched them see Benjamin favoured and saw no resentment. One test remains. He will put them back in the position of chapter 37: a favoured son of Rachel in their power, and an easy way to walk off without him.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Joseph has his silver cup hidden in Benjamin’s sack and sends his steward after them (44:1–6). The brothers are so sure of themselves that they propose death for the thief. The sacks are searched from the eldest down, and the cup is found with the youngest (44:9–12). They tear their clothes, as Jacob did over Joseph’s robe, and every one of them goes back to the city. Twenty-two years ago they went home without a brother.</p><p>Joseph offers them the way out: only the guilty one stays, and the rest may go in peace (44:17). Judah then steps forward (44:18–34). He does not argue Benjamin’s innocence. He talks about his father. He even repeats, without bitterness, that Jacob counts Rachel as his wife and her boys as his two sons (44:27). The old wound of being Leah’s unloved son no longer governs him. Then he asks to stay as a slave in the boy’s place (<a href=\"#/bible/1/44/33\">44:33</a>).</p><p>That is what Joseph was waiting to learn. He sends the Egyptians out and says who he is (45:1–3). The brothers are too terrified to speak. He calls them close and names what they did plainly: you sold me. Then he sets it inside something larger. Three times he says God sent him there, to keep a remnant alive (<a href=\"#/bible/1/45/5\">45:5–8</a>). He does not say the sale was good, only that God was working through it.</p><p>He tells them to bring Jacob to Goshen, and Pharaoh adds wagons and his blessing (45:9–20). Joseph’s parting advice is not to quarrel on the road (45:24). He knows them. Jacob’s heart goes numb at the news, then revives when he sees the wagons (45:26–28).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Judah’s offer hangs on a small word, <a href=\"#/word/H8478H\">tachat</a>, “in place of”. It is the ordinary Hebrew word for substitution; Abraham offered the ram “instead of” his son with the same word (22:13).</p><p>In 45:7 Joseph speaks of a <a href=\"#/word/H7611\">she’erit</a>, a remnant. The prophets later make this a central idea: God brings a surviving few through judgment and rebuilds from them.</p><p>The steward says his master uses the cup for divination (44:5). Reading the patterns of liquids in a bowl was a known practice in the ancient world. Genesis does not say Joseph did it. The claim belongs to the Egyptian role he is playing, and he has said elsewhere where his insight comes from (41:16). Goshen lay in the eastern Nile delta, good pasture and the part of Egypt nearest Canaan.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>“It was not you who sent me here, but God” (45:8) is a key text on providence. Reformed readers take it at full stretch: God ordained the event itself and brought it about through the brothers’ free and guilty choices. <a href=\"#/comm/CALVIN/1/45/8\">Calvin on 45:8</a> argues this and warns against prying further. Wesleyan and other Arminian readers hold that God foresaw the brothers’ free act and overruled it, without decreeing their sin. Catholic and Orthodox teaching speaks of God permitting evil in order to draw a greater good from it, and the Catholic Catechism cites this very verse. All agree on what Joseph affirms: the brothers were truly guilty, and God was truly in charge.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Peter preaches the cross with Joseph’s logic. Jesus was handed over by God’s set purpose, and lawless men killed Him (Acts 2:23). Both statements stand, as they do in 45:5. Stephen notes that Joseph was known to his brothers only on their second visit (Acts 7:13), part of his case that Israel keeps rejecting its deliverers at first. And Judah’s offer points down his own family line. The Lion of the tribe of Judah (Revelation 5:5) did what Judah proposed: He gave His life in the place of many (Mark 10:45).</p>"
+}
+],
+"carry": {
+"quote": "it was to save lives that God sent me before you",
+"ref": "Genesis 45:5 (BSB)",
+"question": "Looking back at the worst thing done to me, can I say “God sent me” without pretending the wrong was not wrong?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘In place of’ in 44:33 is tachat (H8478H), instead; the same word is used of the ram in 22:13",
+"source": "words 1 44:33, 22:13; lexicon H8478H",
+"result": "ok"
+},
+{
+"claim": "‘Remnant’ in 45:7 is she’erit (H7611)",
+"source": "words 1 45:7; lexicon H7611",
+"result": "ok"
+},
+{
+"claim": "Divination in 44:5 is nachash (H5172)",
+"source": "words 1 44:5; lexicon H5172",
+"result": "ok"
+},
+{
+"claim": "Jacob’s heart ‘grew numb’ in 45:26 (pug, H6313)",
+"source": "words 1 45:26; lexicon H6313",
+"result": "ok"
+},
+{
+"claim": "Calvin on 45:8: human wickedness never so disturbs events that God cannot direct them to a good end; nothing is done but by His will; warns against irreverent questions",
+"source": "CALVIN 1 45:8",
+"result": "ok"
+},
+{
+"claim": "Acts 2:23–24 and Acts 7:9–15 are cross-references for 45:5",
+"source": "xref 1 45:5",
+"result": "ok"
+},
+{
+"claim": "Mark 10:45 and Revelation 5:5 are cited from outside the app’s cross-references for 44:33 (which give 1 John 3:16, Hebrews 7:22 and Romans 5:7–10)",
+"source": "xref 1 44:33",
+"result": "kept – outside app sources"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 45:5",
+"result": "ok"
+},
+{
+"claim": "Judah’s speech as the longest in Genesis; cup divination in the ancient world; Arminian and Catholic accounts of providence and the Catechism’s citation of Genesis 45:8 (paragraph 312) – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
