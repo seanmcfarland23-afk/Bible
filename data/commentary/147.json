@@ -1,0 +1,97 @@
+{
+"v": 1,
+"idx": 147,
+"ref": "Genesis 41",
+"title": "Pharaoh's dreams",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Before Joseph goes up from the dungeon he stops to shave. It is a small detail and an Egyptian one. Semitic men wore beards, and no one stood bearded before Pharaoh. Within the hour the prisoner is wearing the king’s own ring. He has waited thirteen years for this morning, and he opens by saying that the skill is not his.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Joseph read the dreams of two officials in prison and asked the one who lived to speak for him. The cupbearer forgot. Chapter 41 opens two full years later, with Joseph still in the cell. Now Pharaoh himself dreams, and the forgotten favour is finally remembered.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Pharaoh dreams twice in one night. Seven fat cows come up out of the Nile and are eaten by seven gaunt ones, and seven full ears of grain are swallowed by seven scorched ones (41:1–7). The river and the grain were Egypt’s life, and the king was held responsible for both. His experts have nothing to say (41:8). Only then does the cupbearer recall the Hebrew in the prison (41:9–13).</p><p>Joseph is sent for in haste. Pharaoh says he has heard that Joseph can interpret dreams, and Joseph’s first words correct him: not I, but God will answer (<a href=\"#/bible/1/41/16\">41:16</a>). He said the same in the cell. The two dreams are one message, he explains. Seven years of plenty are coming, then seven of famine severe enough to wipe out the memory of the plenty. The doubling means the matter is fixed and near (41:25–32).</p><p>Then Joseph goes beyond what he was asked. He proposes a plan: appoint a capable man, take a fifth of the harvest in the good years, and store it in the cities (41:33–36). Pharaoh sees who that man should be and credits the Spirit of God in him (41:38). The ring, the linen, the gold collar, the chariot and an Egyptian name and wife follow in a rush (41:41–45). Joseph is thirty. He was seventeen when he was sold.</p><p>The good years come and the grain piles up past counting. Two sons are born, and their names show what the years have cost and what God has given (41:50–52). Then the famine arrives as predicted, and it is not Egypt’s alone. The chapter ends with the whole world on its way to Joseph for bread (41:57). That includes a family in Canaan.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The failed experts in 41:8 are <a href=\"#/word/H2748\">chartummim</a>, “magicians”. The word is probably borrowed from an Egyptian title for the learned priests who read the ritual scrolls. They return in Exodus to face Moses.</p><p>Joseph’s sons have Hebrew names in an Egyptian house. Manasseh plays on <a href=\"#/word/H5382\">nashah</a>, to forget; Ephraim on <a href=\"#/word/H6509\">parah</a>, to be fruitful. The second holds two things together: the fruit is real, and Egypt is still “the land of my affliction”.</p><p>On is Heliopolis, the centre of sun worship, just north-east of modern Cairo. Its priesthood was among the most powerful in the country, so the marriage puts Joseph at the top of Egyptian society. The cry before his chariot, <a href=\"#/word/H86\">avrekh</a>, is of uncertain meaning; “bow the knee” is a reasonable guess. His new name is also debated. <a href=\"#/comm/KD/1/41/45\">Keil and Delitzsch on 41:45</a> report the proposals of their day.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>No Egyptian text mentions Joseph. The Pharaoh is not named, so the story cannot be pinned to a reign. Donald Redford and others have argued that the Egyptian names and colouring fit the seventh to fifth centuries BC better than the age of the patriarchs, and that the story was composed late.</p><p>Against that, scholars such as Kenneth Kitchen and James Hoffmeier argue that the names have second-millennium parallels and that the details fit: the shaving, the investiture with ring, linen and gold collar, and the price of a slave. Semites certainly lived in Egypt and rose there. A papyrus now in Brooklyn lists dozens of Semitic household slaves around the eighteenth century BC, and a vizier with a Semitic name, Aper-el, served under Amenhotep III. Records from the damp delta have largely perished. A tradition of a seven-year famine was known in Egypt, though the inscription recording it is late. The honest summary: the setting is plausible, and direct confirmation is absent. Proposed dates for Joseph range across several centuries.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Stephen tells this chapter as God’s doing: He gave Joseph favour and wisdom before Pharaoh, who made him ruler (Acts 7:10). The pattern is the one Paul traces in Christ, who humbled Himself and was exalted so that every knee should bow (Philippians 2:8–10). Luke notes that Jesus was about thirty when He began His work (Luke 3:23). And Pharaoh’s order to the hungry, to go to Joseph and do what he says, sounds again at Cana (John 2:5). <a href=\"#/comm/MHC/1/41/46\">Matthew Henry on 41:46–57</a> makes that connection: God sends those who need grace to the Lord Jesus.</p>"
+}
+],
+"carry": {
+"quote": "God has made me fruitful in the land of my affliction",
+"ref": "Genesis 41:52 (BSB)",
+"question": "Joseph refused the credit at the very moment it could have freed him; where am I tempted to take credit that belongs to God?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "The magicians in 41:8 are chartummim (H2748); lexicon: diviner, magician, with a sense of writer or engraver",
+"source": "words 1 41:8; lexicon H2748",
+"result": "ok"
+},
+{
+"claim": "Manasseh is explained by nashah (H5382), to forget; Ephraim by parah (H6509), to be fruitful; ‘land of my affliction’",
+"source": "words 1 41:51, 41:52; lexicon H5382, H6509",
+"result": "ok"
+},
+{
+"claim": "The cry avrekh (H86) is of uncertain meaning; ‘bow’ or ‘knee’",
+"source": "words 1 41:43; lexicon H86",
+"result": "ok"
+},
+{
+"claim": "On (H204) is a centre of sun worship in lower Egypt",
+"source": "words 1 41:45; lexicon H204",
+"result": "ok"
+},
+{
+"claim": "Joseph’s answer in 41:16: ‘apart from me’; God will answer Pharaoh’s welfare",
+"source": "words 1 41:16",
+"result": "ok"
+},
+{
+"claim": "Keil and Delitzsch discuss proposed Egyptian meanings of Zaphenath-paneah",
+"source": "KD 1 41:45",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: as Pharaoh said ‘Go to Joseph’, God directs those who seek mercy to the Lord Jesus, ‘What he saith to you, do’",
+"source": "MHC 1 41:46-57",
+"result": "ok"
+},
+{
+"claim": "Acts 7:10 and Philippians 2:10 are cross-references for 41:43; Luke 3:23 for 41:46",
+"source": "xref 1 41:43, 41:46",
+"result": "ok"
+},
+{
+"claim": "John 2:5 is not among the app’s cross-references for 41:55; kept on the strength of Matthew Henry’s allusion",
+"source": "xref 1 41:55; MHC 1 41:46-57",
+"result": "kept – supported by commentary, not xref"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 41:52",
+"result": "ok"
+},
+{
+"claim": "Redford, Kitchen and Hoffmeier on dating; the Brooklyn papyrus; the vizier Aper-el; the Famine Stela tradition; the Egyptian origin of chartom; shaving customs – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
