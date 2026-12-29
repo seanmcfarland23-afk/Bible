@@ -1,0 +1,83 @@
+{
+"v": 1,
+"idx": 151,
+"ref": "Genesis 48–50",
+"title": "Blessings and deaths",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Genesis begins with God speaking light into being and ends with a coffin in Egypt. That sounds like a defeat. But the man in the coffin gave orders about his bones before he died, and they were orders for a journey. The book closes on a promise that has not yet been kept and on people who expect it to be.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Jacob’s family is settled in Goshen and thriving. Seventeen years have passed since he came down, and he has made Joseph swear to bury him in Canaan. These last three chapters are deathbed scenes. Jacob blesses the next generation and dies. Then Joseph does the same. Every word looks ahead.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Jacob adopts Joseph’s two sons as his own, on a level with Reuben and Simeon (48:5). That gives Joseph a double share, the firstborn’s right. Then, nearly blind, he crosses his hands and sets the younger, Ephraim, above the elder (48:13–20). Joseph objects, and Jacob says he knows what he is doing. Decades earlier a blind father was tricked into blessing the younger son. This time the father chooses it. He has learned that God is not bound by birth order. His blessing calls God his shepherd all his life (<a href=\"#/bible/1/48/15\">48:15</a>).</p><p>Chapter 49 is a poem over the twelve sons and the tribes that will come from them. The first three are passed over for old sins. Reuben loses pre-eminence for taking his father’s concubine (49:3–4). Simeon and Levi are to be scattered for the massacre at Shechem (49:5–7). Rule falls to the fourth son. Judah is a lion, and the sceptre will stay with him until one comes whom the nations obey (<a href=\"#/bible/1/49/10\">49:8–12</a>). Joseph receives the longest and warmest blessing (49:22–26). Jacob then gives burial instructions, draws up his feet and dies (49:29–33).</p><p>Egypt embalms him and mourns him like royalty, and a great procession carries him to the cave at Machpelah (50:1–14). With their father gone, the brothers panic. They send a message, perhaps invented, asking forgiveness in Jacob’s name (50:15–17). Joseph weeps. After seventeen years they still do not believe they are forgiven. His answer is the summary of the whole story: they meant evil, and God meant it for good (50:19–21). Joseph dies at 110 and makes Israel swear to carry his bones home (50:24–26).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>In 48:16 Jacob speaks of the angel who “redeemed” him. The verb is <a href=\"#/word/H1350A\">ga’al</a>, and this is its first appearance in the Bible. It is a family word: the kinsman who buys a relative out of debt or slavery.</p><p>The hardest word in the passage is <a href=\"#/word/H7886\">Shiloh</a> in 49:10. It may be a title for the coming ruler. It may be read as “he to whom it belongs”, which is how Ezekiel 21:27 seems to take it. It may mean “tribute”. On any of these, kingship stays with Judah until a ruler comes who commands the peoples. An ancient Jewish Aramaic paraphrase renders it “until the Messiah comes”. <a href=\"#/comm/CALVIN/1/49/10\">Calvin on 49:10</a> grants that the verse is obscure and warns Christians against leaning too hard on single words, while holding that the Messiah is certainly promised here.</p><p>Joseph’s coffin is an <a href=\"#/word/H727\">aron</a>, the word later used for the ark of the covenant. Israel will carry two chests through the wilderness. Forty days of embalming and an age of 110, the Egyptian ideal for a full life, are authentic local details.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament picks up Jacob’s poem by name. Hebrews says it is evident that our Lord was descended from Judah (Hebrews 7:14), and in Revelation the one found worthy to open the scroll is the Lion of the tribe of Judah (Revelation 5:5). When John turns to look at the Lion, he sees a Lamb that was slain. That is 50:20 at its fullest. Peter says of the cross that men acted in wickedness and God in set purpose (Acts 2:23), and Paul that God works all things for good for those who love Him (Romans 8:28). Hebrews singles out Joseph’s bones as his great act of faith (Hebrews 11:22).</p>"
+}
+],
+"carry": {
+"quote": "what you intended against me for evil, God intended for good",
+"ref": "Genesis 50:20 (BSB)",
+"question": "The brothers lived seventeen years beside a forgiveness they never trusted; is there mercy I have been given and still do not believe?"
+},
+"book_end": "This reading completes Genesis. Next comes Exodus, which opens in the same land some four centuries later, with the family grown into a nation and a new king on the throne.",
+"doorways": [],
+"checks": [
+{
+"claim": "‘Redeemed’ in 48:16 is ga’al (H1350A), and this is the first verse in the Bible where the verb occurs",
+"source": "words 1 48:16 (search of words 1 for H1350); lexicon H1350A",
+"result": "ok"
+},
+{
+"claim": "Shiloh in 49:10 is H7886; the lexicon glosses it ‘tribute’",
+"source": "words 1 49:10; lexicon H7886",
+"result": "ok"
+},
+{
+"claim": "Joseph’s coffin in 50:26 is aron (H727), ark",
+"source": "words 1 50:26; lexicon H727",
+"result": "ok"
+},
+{
+"claim": "God ‘who shepherded me’ in 48:15 (raah, H7462B); ‘intended’ in 50:20 is chashav (H2803I) both times",
+"source": "words 1 48:15, 50:20",
+"result": "ok"
+},
+{
+"claim": "Calvin: the passage is obscure; ‘it is certain that the Messiah… is here promised’; Christians have laid too much stress on certain words",
+"source": "CALVIN 1 49:10",
+"result": "ok"
+},
+{
+"claim": "Forty days of embalming (50:3); Joseph dies at 110 (50:26)",
+"source": "data/bible/BSB/1 50:3, 50:26",
+"result": "ok"
+},
+{
+"claim": "Ezekiel 21:27 and Hebrews 7:14 are cross-references for 49:10; Revelation 5:5 for 49:9; Romans 8:28 and Acts 2:23 for 50:20; Hebrews 11:22 for 50:25",
+"source": "xref 1 49:10, 49:9, 50:20, 50:25",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 50:20",
+"result": "ok"
+},
+{
+"claim": "The Targum’s messianic rendering of 49:10; 110 years as the Egyptian ideal lifespan – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
