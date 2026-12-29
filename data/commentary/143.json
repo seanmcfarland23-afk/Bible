@@ -1,0 +1,83 @@
+{
+"v": 1,
+"idx": 143,
+"ref": "Genesis 33–34",
+"title": "Reunion with Esau, and Dinah",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Four hundred men are coming up the road, and Jacob limps out to meet them on a hip that was put out the night before. He bows seven times, the way a vassal approaches a king. What happens next is the last thing he expected. The chapter after it is one of the darkest in Genesis, and the two belong together.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Jacob has left Laban behind and spent a night wrestling at the Jabbok, where he was renamed Israel and left lame. He has not seen Esau in twenty years, and the last word he had of him was a threat of murder. Now the brothers meet, and then Jacob settles in Canaan, sooner and in a different place than he should have.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Jacob arranges his family in order of affection, with Rachel and Joseph safest at the back, and goes ahead of them all (33:1–3). Esau does not wait for the bowing to finish. He runs, embraces, kisses and weeps (<a href=\"#/bible/1/33/4\">33:4</a>). Nothing in the text explains the change in him. <a href=\"#/comm/CALVIN/1/33/4\">Calvin on 33:4</a> puts it down to God, who holds human hearts in His hand and had heard Jacob’s prayer.</p><p>The talk that follows is careful on Jacob’s side. He calls Esau “my lord” and himself “your servant”, and he presses the gift of livestock until it is accepted (33:5–11). To see Esau’s face, he says, is like seeing the face of God. He said the same of Peniel one night earlier. Esau offers an escort. Jacob declines, promises to follow to Seir, and then goes the other way, to Succoth and on to Shechem (33:12–18). The reconciliation is real, but Jacob still keeps his distance.</p><p>At Shechem he buys land and builds an altar named for “God, the God of Israel” (33:19–20). It is the first time he uses his new name in worship. But his vow was to return to Bethel (28:20–22), and he has stopped a day’s walk short.</p><p>Chapter 34 shows what settling there cost. Dinah goes out, and Shechem, the local prince, takes her and violates her (<a href=\"#/bible/1/34/2\">34:2</a>). Then he wants to marry her, and his father proposes a merger of the two peoples (34:8–12). Jacob says nothing. His sons answer with deceit, his own old habit, and they use circumcision, the sign of the covenant, as the trap (34:13–17). On the third day Simeon and Levi kill every man in the town, and the other brothers plunder it (34:25–29).</p><p>Jacob’s rebuke is about his own safety (34:30). The brothers get the last word, and it is a question (34:31). The narrator gives no verdict. Dinah never speaks. Jacob’s verdict waits until his deathbed, where he curses the anger of these two sons (49:5–7).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>When Jacob urges Esau to accept his gift in 33:11, the Hebrew word is <a href=\"#/word/H1293\">berakhah</a>, blessing. It is the very word for what he stole in chapter 27. He cannot hand back the birthright, but he is saying more than “please take the goats”.</p><p>Shechem sat in the pass between Mount Ebal and Mount Gerizim, at the main crossroads of the central hill country. It was Abram’s first stop in the land (12:6). The site is Tell Balata, beside modern Nablus, and was a walled city in the Middle Bronze Age. Jacob pays a hundred <a href=\"#/word/H7192\">qesitah</a>, a unit of money whose value is unknown.</p><p>The brothers call the rape an outrage “in Israel”. The word is <a href=\"#/word/H5039\">nevalah</a>, folly of the kind that tears a community apart. The same phrase returns when another Tamar pleads with Amnon (2 Samuel 13:12). <a href=\"#/comm/MHC/1/34/25\">Matthew Henry on 34:25–31</a> has no patience with the avengers: young men, he says, who broke their good father’s heart.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus told of a father who saw his son far off, ran, fell on his neck and kissed him (Luke 15:20). The wording follows Esau’s welcome closely, and His hearers knew Genesis. In His story the one who runs is the wronged father, and he stands for God. The grace Jacob met in an unlikely face, Jesus says, is what God is like.</p><p>The plot of ground comes back too. John sets Jesus at Jacob’s well, near the field Jacob gave Joseph (John 4:5–6). There, where a woman was once shamed and a town put to the sword, He speaks kindly to a Samaritan woman, and her town comes out to hear Him.</p>"
+}
+],
+"carry": {
+"quote": "Esau, however, ran to him and embraced him",
+"ref": "Genesis 33:4 (BSB)",
+"question": "Jacob was forgiven and still kept his distance; where have I been met with grace and held back anyway?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "Jacob’s ‘gift’ in 33:11 is berakhah (H1293), blessing",
+"source": "words 1 33:11; lexicon H1293",
+"result": "ok"
+},
+{
+"claim": "The price in 33:19 is a hundred qesitah (H7192), a unit of money",
+"source": "words 1 33:19; lexicon H7192",
+"result": "ok"
+},
+{
+"claim": "‘Outrage in Israel’ in 34:7 is nevalah (H5039), folly; Shechem ‘humiliated’ Dinah (anah, H6031B) in 34:2",
+"source": "words 1 34:7, 34:2; lexicon H5039",
+"result": "ok"
+},
+{
+"claim": "Calvin: Esau’s kindness is the effect of God’s special favour; God has the hearts of men in His hand and heard Jacob’s prayers",
+"source": "CALVIN 1 33:4",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: Simeon and Levi, young men, ‘breaking the heart of their good father’",
+"source": "MHC 1 34:25-31",
+"result": "ok"
+},
+{
+"claim": "Luke 15:20 is a cross-reference for 33:4; John 4:5 for 33:19; Genesis 49:5–7 for 34:30",
+"source": "xref 1 33:4, 33:19, 34:30",
+"result": "ok"
+},
+{
+"claim": "Altar name El-Elohe-Israel in 33:20 (El, Elohe, Israel)",
+"source": "words 1 33:20",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 33:4",
+"result": "ok"
+},
+{
+"claim": "Tell Balata as the site of Shechem and its Middle Bronze Age walls; 2 Samuel 13:12 parallel – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
