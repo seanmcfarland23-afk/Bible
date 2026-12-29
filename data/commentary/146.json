@@ -1,0 +1,78 @@
+{
+"v": 1,
+"idx": 146,
+"ref": "Genesis 39–40",
+"title": "Potiphar's house and prison",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Egypt’s scribes kept dream manuals: if a man sees himself doing this in a dream, good; doing that, bad. Two of Pharaoh’s officials wake up in a cell with dreams and no access to such experts. The Hebrew slave who brings their breakfast notices their faces and asks what is wrong. He has every reason by now to have stopped caring about dreams.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Joseph was sold by his brothers and carried to Egypt, and chapter 38 turned aside to Judah and Tamar. Chapter 39 picks Joseph up where 37:36 left him, on the slave market. He rises, is ruined, and rises again inside the ruin. By the end of chapter 40 he is still in prison, with one thin hope and no sign of it coming to anything.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Potiphar, captain of Pharaoh’s guard, buys Joseph. The narrator says at once what Joseph could not see: the LORD was with him (<a href=\"#/bible/1/39/2\">39:2</a>). The statement comes four times in the chapter, twice at the top and twice at the bottom. Joseph is put over the whole household, and the house prospers because of him (39:3–6). The promise to Abraham is already at work, blessing reaching a nation through his family.</p><p>Potiphar’s wife propositions him, and keeps at it day after day (39:7, 10). Joseph’s refusal gives two reasons. It would betray a master who has trusted him with everything, and it would be a sin against God (39:9). The second is the remarkable one. He is a young slave far from home, and no one who knows his God is watching. When she grabs his cloak he leaves it and runs. For the second time a garment of his is used as false evidence (39:12–18; compare 37:31–33).</p><p>Potiphar is furious and jails him. The text does not say with whom he was angry, and a slave so accused would normally expect worse than prison. Then the opening refrain returns. The LORD is with Joseph in the prison, and the warden hands him the keys, more or less (39:21–23).</p><p>In chapter 40 the royal cupbearer and baker are jailed in the same place, and Joseph is assigned to them. Each has a dream. Joseph says interpretations belong to God, and then gives them: restoration for one in three days, execution for the other (40:8–19). He asks the cupbearer to remember him. It is the only time in the story he protests his innocence (<a href=\"#/bible/1/40/14\">40:14–15</a>). Both readings come true. The cupbearer forgets (40:23).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Chapter 40 turns on one Hebrew idiom used three ways. To “lift up the head” (<a href=\"#/word/H5375G\">nasa</a> with <a href=\"#/word/H7218A\">rosh</a>) can mean to restore someone to favour. That is the cupbearer in 40:13. In 40:19 Joseph adds one word, “from upon you”, and it becomes a beheading or hanging. In 40:20 Pharaoh lifts the heads of both, calling them up for judgment.</p><p>What God shows Joseph in the cell is <a href=\"#/word/H2617A\">chesed</a>, loyal love, the word used for God’s faithfulness to His covenant (39:21). And the dungeon in 40:15 is a <a href=\"#/word/H953A\">bor</a>, a pit, the same word as the cistern his brothers threw him into.</p><p>An Egyptian story, the Tale of Two Brothers, has a similar scene: a wife propositions a younger man, is refused, and accuses him. Some see borrowing. The copy we have dates to about 1200 BC, and beyond that one motif the stories share little. The false accusation by a spurned woman is a common plot in many literatures.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Stephen sums up these chapters in a sentence: God was with Joseph and rescued him from all his troubles (Acts 7:9–10). Psalm 105:18–19 remembers the fetters and says the word of the LORD tested him. <a href=\"#/comm/CALVIN/1/39/20\">Calvin on 39:20</a> draws on that psalm to fill in what Genesis leaves unsaid about the cell. Peter describes the same shape in Jesus: He did no sin, suffered unjustly, and entrusted Himself to the One who judges justly (1 Peter 2:19–23). Christians have also long noticed Joseph between two condemned men, one raised up and one not. That is an echo readers have heard, not a link the New Testament draws.</p>"
+}
+],
+"carry": {
+"quote": "the LORD was with him and extended kindness to him",
+"ref": "Genesis 39:21 (BSB)",
+"question": "God was with Joseph and Joseph stayed in prison; can I believe both of those things about my own hard place?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "‘Lift up your head’ in 40:13 is nasa (H5375G) with rosh (H7218A); the idiom recurs in 40:19 and 40:20",
+"source": "words 1 40:13; lexicon H5375G, H7218A",
+"result": "ok"
+},
+{
+"claim": "The kindness in 39:21 is chesed (H2617A)",
+"source": "words 1 39:21; lexicon H2617A",
+"result": "ok"
+},
+{
+"claim": "‘Dungeon’ in 40:15 is bor (H953A), pit, the word used for the cistern in 37:24",
+"source": "words 1 40:15, 37:24; lexicon H953A",
+"result": "ok"
+},
+{
+"claim": "‘The LORD was with Joseph’ appears in 39:2, 39:3, 39:21 and 39:23",
+"source": "data/bible/BSB/1 39; words 1 39:2, 39:21",
+"result": "ok"
+},
+{
+"claim": "Calvin cites Psalm 105:18 on Joseph’s imprisonment",
+"source": "CALVIN 1 39:20",
+"result": "ok"
+},
+{
+"claim": "Acts 7:9–10 is a cross-reference for 39:2; Psalm 105:18–19 and 1 Peter 2:19 for 39:20",
+"source": "xref 1 39:2, 39:20",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 39:21",
+"result": "ok"
+},
+{
+"claim": "Egyptian dream manuals; the Tale of Two Brothers and the date of its papyrus – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
