@@ -1,0 +1,86 @@
+{
+"v": 1,
+"idx": 145,
+"ref": "Genesis 37–38",
+"title": "Joseph sold, and Judah and Tamar",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A robe soaked in goat’s blood is handed to an old man with one cold request: look at it and say whose it is. Jacob once fooled his own father with a goat and a brother’s clothes. Now his sons do it to him. One chapter later the same words are said to one of those sons, and it changes him.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Jacob is back in Canaan, Rachel is dead, and Isaac has been buried. Esau’s line has been recorded and set aside. From here to the end of Genesis the story belongs to Jacob’s sons, above all Joseph and Judah. These two chapters introduce both, and neither brother looks like a man God could use.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Joseph is seventeen, his father’s favourite, and he tells tales on his brothers (37:2–4). The special robe makes the favouritism visible. Then come two dreams in which the family bows to him, and he tells them to the people least likely to enjoy them (37:5–11). Jacob learned nothing from growing up in a house with a favoured son.</p><p>Sent to check on his brothers, Joseph finds them at Dothan. They see him coming and plan to kill him (37:18–20). Reuben talks them down to a pit, meaning to rescue him later. Judah proposes selling him instead, for profit, and he goes to Egypt for twenty shekels (<a href=\"#/bible/1/37/28\">37:28</a>). The brothers send the bloodied robe home. Jacob draws the conclusion they want and refuses to be comforted (37:31–35).</p><p>Chapter 38 seems to interrupt, but it is here on purpose. Judah leaves his brothers, marries a Canaanite and has three sons. The first dies, and the second, Onan, refuses to father an heir for his dead brother and dies too (38:6–10). Judah withholds the third from the widow, Tamar. So Tamar veils herself by the road, and Judah, taking her for a prostitute, sleeps with her and leaves his seal, cord and staff in pledge (38:13–18).</p><p>When her pregnancy shows, Judah orders her burned. She sends the pledge with the words his brothers used to Jacob: please examine these (<a href=\"#/bible/1/38/25\">38:25</a>). Judah recognises them and himself (38:26). <a href=\"#/comm/CALVIN/1/38/26\">Calvin on 38:26</a> credits him with honesty: no one forced the confession. This is the first time Judah takes blame. In chapter 44 he will offer himself as a slave in a brother’s place.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The famous coat is a <a href=\"#/word/H3801\">ketonet</a> <a href=\"#/word/H6446\">passim</a>. Nobody is sure what <i>passim</i> means. “Many colours” comes from the ancient Greek translation; the Hebrew more likely describes a tunic reaching the wrists and ankles. The only other one in the Bible is worn by a king’s daughter (2 Samuel 13:18). It is not what a working shepherd wears.</p><p>The verb that ties the chapters together is <a href=\"#/word/H5234A\">nakhar</a>, to recognise. “Please examine” in 37:32 and 38:25 is the same two words in Hebrew.</p><p>Tamar’s claim rests on the custom later written into law as levirate marriage (Deuteronomy 25:5–10): a dead man’s brother fathers a son to carry his name. The slave price fits its period. The Egyptologist Kenneth Kitchen pointed out that twenty shekels was the going rate in the early second millennium BC. Later it rose to thirty, then fifty and more.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Onan’s sin (38:9–10) is read two ways. Catholic teaching, with Calvin and most older Protestant writers, holds that the act itself is condemned, deliberately making intercourse sterile. Most modern Protestant interpreters locate the sin in the motive: Onan took the wife and refused the duty, robbing his brother of an heir and Tamar of her future. The text states his motive plainly, and both sides appeal to it.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Who sold Joseph? Verse 28 has Midianites and Ishmaelites in one sentence, and Reuben is surprised to find the pit empty. Critical scholars have long treated this as a seam where two versions were joined, one with Judah and Ishmaelites and one with Reuben and Midianites. The reply is that the names overlap. Judges 8:22–24 calls Midianites Ishmaelites, and <a href=\"#/comm/KD/1/37/25\">Keil and Delitzsch on 37:25–28</a> argue that outsiders used the terms loosely for desert traders. Some medieval Jewish commentators read the grammar differently again: Midianites pulled Joseph out and sold him on, before the brothers could. The Hebrew allows that. Which reading is right is open, but the story reads coherently on either.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Matthew opens his Gospel with a genealogy, and its third verse names Judah, Tamar, Perez and Zerah (Matthew 1:3). He could have passed over her. The Messiah’s line runs straight through this chapter, and Matthew wants it seen. Stephen reads chapter 37 as a pattern: the brothers were jealous and sold Joseph, but God was with him (Acts 7:9). The one his family rejected became their rescuer. Stephen’s point is that Israel did the same with Jesus, and that God did the same through Him.</p>"
+}
+],
+"carry": {
+"quote": "She is more righteous than I",
+"ref": "Genesis 38:26 (BSB)",
+"question": "When I am shown plain evidence that I was wrong, how quickly do I say so?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "Joseph’s robe is ketonet (H3801, tunic) passim (H6446); the lexicon glosses pas as ‘long-sleeved’",
+"source": "words 1 37:3; lexicon H3801, H6446",
+"result": "ok"
+},
+{
+"claim": "‘Please examine’ in 37:32 and 38:25 is haker-na in both, from nakhar (H5234A), to recognise; Judah ‘recognised’ in 38:26 is the same verb",
+"source": "words 1 37:32, 38:25, 38:26; lexicon H5234A",
+"result": "ok"
+},
+{
+"claim": "Calvin: Judah’s immediate acknowledgment is a proof of his honesty; no one present could extort a confession",
+"source": "CALVIN 1 38:26",
+"result": "ok"
+},
+{
+"claim": "Calvin treats Onan’s act itself as condemned",
+"source": "CALVIN 1 38:10",
+"result": "ok"
+},
+{
+"claim": "Keil and Delitzsch: the different names for the traders do not show different legends; the tribes were often confounded",
+"source": "KD 1 37:25-28",
+"result": "ok"
+},
+{
+"claim": "Judges 8:24 and Acts 7:9 are cross-references for 37:28; Matthew 1:3 for 38:29",
+"source": "xref 1 37:28, 38:29",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 38:26",
+"result": "ok"
+},
+{
+"claim": "Kitchen on slave prices; the Septuagint origin of ‘many colours’; the medieval reading of 37:28; Catholic and Protestant readings of Onan – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
