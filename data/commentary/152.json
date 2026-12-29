@@ -1,0 +1,100 @@
+{
+"v": 1,
+"idx": 152,
+"ref": "Exodus 1–2",
+"title": "Slavery and the birth of Moses",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The king of Egypt is never named in these chapters. Two midwives are: Shiphrah and Puah. Exodus remembers the women who would not kill and leaves the most powerful man on earth anonymous. That choice tells you whose side the book is on, and it has only just begun.</p>",
+"sections": [
+{
+"h": "Before you begin: Exodus",
+"html": "<p>Exodus continues Genesis without a break; its first word in Hebrew is “and”. Tradition holds that Moses wrote it, and the book itself shows him writing (17:14; 24:4). Jesus calls it the book of Moses (Mark 12:26). Most critical scholars see several sources combined over centuries, with the final form set around the exile. A common conservative view is a Mosaic core with later editing.</p><p>The date of the events is also disputed. An early date, about 1446 BC, rests on the 480 years of 1 Kings 6:1. A later one, in the thirteenth century under Ramesses II, rests on the store city named Rameses (1:11) and on archaeology in Canaan. Some scholars doubt a mass departure altogether, since Egyptian records are silent; others argue for a real event on a smaller scale. One fixed point is the Merneptah Stele of about 1208 BC, which names Israel as a people in Canaan.</p><p>The book has three movements: rescue from Egypt (1–18), covenant at Sinai (19–24), and the tabernacle, where God comes to live among His people (25–40). The rest of Scripture describes salvation in the terms set here: slavery, a lamb, a sea crossed, a people brought to God.</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>Genesis ended with Joseph in a coffin in Egypt and seventy members of Jacob’s family settled in Goshen under royal favour. Exodus opens generations later. The family has become a people, the favour is gone, and the promise that God would visit them and bring them out (Genesis 50:24) has had no visible answer for a very long time.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The opening lists the sons of Jacob and then describes their descendants in the language of creation: fruitful, swarming, multiplying, filling the land (<a href=\"#/bible/2/1/7\">1:7</a>; compare Genesis 1:28). God’s first blessing on humanity is coming true in a corner of Egypt. A new king, who knows nothing of Joseph, sees this as a threat (1:8–10).</p><p>His measures escalate. First forced labour, which fails, because the people grow faster (1:11–14). Then a secret order to the midwives to kill the boys at birth. They fear God more than Pharaoh and do not obey (1:15–21). Finally a public decree: every Hebrew boy into the Nile (1:22).</p><p>Into that decree a boy is born to a Levite couple (2:1–2). <a href=\"#/comm/MHC/2/2/1\">Matthew Henry on 2:1–4</a> recalls that Jacob left Levi under a mark of disgrace, and here the deliverer comes from that tribe. His mother hides him, then puts him on the river in a sealed basket. In a way she has obeyed the decree. Pharaoh’s own daughter finds him, pities him, and pays his mother to nurse him (2:5–10). The king’s plan is undone inside his own house, by women.</p><p>Grown, Moses steps in for the weak three times. He kills an Egyptian who is beating a Hebrew. He rebukes a Hebrew who is beating another, and is thrown back with a question about who made him ruler and judge (<a href=\"#/bible/2/2/14\">2:14</a>). He flees to Midian and defends seven sisters at a well (2:15–17). His instinct is right, but he cannot do it by his own hand. He marries, has a son, and becomes a shepherd in a foreign land. The chapter closes with four verbs about God: He heard, He remembered, He saw, He knew (2:23–25).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The basket is a <a href=\"#/word/H8392\">tevah</a>. The word occurs in only one other story in the Bible, where it is Noah’s ark. Both are sealed with pitch, and both carry the future through waters of death.</p><p>Pharaoh’s daughter explains the name <a href=\"#/word/H4872\">Mosheh</a> by the Hebrew <a href=\"#/word/H4871\">mashah</a>, to draw out. The name is also good Egyptian. The element <i>mose</i>, “born of”, appears in royal names like Thutmose and Ramesses. A late storyteller inventing a Hebrew national hero would hardly have given him an Egyptian name.</p><p>Brick-making by foreign labourers under overseers is pictured in Egyptian tomb paintings, and surviving records count quotas of bricks. Midian lay east of the Gulf of Aqaba, beyond Egypt’s reach. The Midianites descended from Abraham through Keturah (Genesis 25:2).</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Did the midwives lie to Pharaoh (1:19), and did God bless a lie? Augustine held that lying is always sin; God rewarded their fear of Him and their mercy, not their words. Calvin took the same line on 1:18. Others deny there was any lie. <a href=\"#/comm/CLARKE/2/1/19\">Adam Clarke on 1:19</a> argues they stated a plain fact, which Pharaoh could have checked. A third view, common among later Protestant and some Catholic moralists, is that deceiving a murderer to save his victims is not the lying Scripture forbids. The text itself praises only their fear of God (1:17, 21).</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>A legend of Sargon of Akkad tells of a baby set on a river in a pitch-sealed reed basket and raised to greatness. Sceptics conclude the Moses story is a borrowed folk tale. The Sargon text survives in copies from the seventh century BC, so which way any influence ran is unclear. Abandoning infants on water was a real practice, and stories about it are widespread. The details in Exodus are Egyptian, not Mesopotamian: the Hebrew words for the basket, the papyrus, the reeds and the river are all Egyptian loanwords. The resemblance is real. It does not settle whether the event happened.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Matthew tells the birth of Jesus with this chapter open beside him: a king afraid of a child, boys slaughtered, one child kept alive, and Egypt as the place of refuge (Matthew 2:13–16). Stephen dwells on the question thrown at Moses. The man they rejected as ruler and judge is the one God sent as ruler and redeemer (Acts 7:35), and Stephen’s hearers have just done the same to Jesus. Hebrews says Moses chose to share his people’s suffering and counted reproach for Christ worth more than Egypt’s treasure (Hebrews 11:24–26). Zechariah sings at John’s birth that God has remembered His holy covenant (Luke 1:72–73), in the words of 2:24.</p>"
+}
+],
+"carry": {
+"quote": "God heard their groaning, and He remembered His covenant",
+"ref": "Exodus 2:24 (BSB)",
+"question": "Heaven was silent for generations and God had not forgotten; what long silence in my life am I reading as His absence?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "The basket in 2:3 is tevah (H8392), ark; the same word is used of Noah’s ark (Genesis 6:14)",
+"source": "words 2 2:3; words 1 6:14; lexicon H8392",
+"result": "ok"
+},
+{
+"claim": "Moses is Mosheh (H4872), explained in 2:10 by mashah (H4871), to draw",
+"source": "words 2 2:10; lexicon H4872, H4871",
+"result": "ok"
+},
+{
+"claim": "1:7 uses fruitful (parah), swarmed (sharats), multiplied (ravah) and filled (male), echoing Genesis 1:28",
+"source": "words 2 1:7; xref 2 1:7",
+"result": "ok"
+},
+{
+"claim": "2:24–25: God heard, remembered, saw and knew (yada, H3045)",
+"source": "words 2 2:24, 2:25",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: Jacob left Levi under marks of disgrace, yet Moses descends from him",
+"source": "MHC 2 2:1-4",
+"result": "ok"
+},
+{
+"claim": "Calvin treats the midwives’ answer as a falsehood (the editor’s note there cites Lightfoot ‘in opposition to Calvin’); Clarke contends there was ‘neither lie direct nor even prevarication’",
+"source": "CALVIN 2 1:18; CLARKE 2 1:19",
+"result": "ok"
+},
+{
+"claim": "Matthew 2:13 and 2:16 are cross-references for 2:3; Acts 7:35 for 2:14; Luke 1:72–73 for 2:24",
+"source": "xref 2 2:3, 2:14, 2:24",
+"result": "ok"
+},
+{
+"claim": "Hebrews 11:24–26 is a cross-reference for 2:11; the first Hebrew word of Exodus is ve’elleh, ‘and these’",
+"source": "xref 2 2:11; words 2 1:1",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/2 2:24",
+"result": "ok"
+},
+{
+"claim": "Authorship and dating views; the Merneptah Stele; Egyptian ‘mose’ names; brick-making scenes and quotas; the Sargon legend and its copies; Egyptian loanwords in 2:3; Augustine on lying – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
