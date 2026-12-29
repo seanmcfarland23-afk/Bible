@@ -1,0 +1,92 @@
+{
+"v": 1,
+"idx": 144,
+"ref": "Genesis 35–36",
+"title": "Back to Bethel, and Esau's line",
+"date": "2026-12-29",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Under an oak near Shechem there is a hole in the ground with a family’s idols in it, earrings and all. Jacob dug it. He is finally going back to the place where he made God a promise as a frightened young man. The road there and beyond is marked by four burials, and only one of them is of idols.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Jacob settled at Shechem, and it ended with his daughter violated and a town massacred by his sons. He fears reprisal from every side. God now tells him where he should have gone in the first place. Chapter 35 closes Jacob’s years of wandering, and chapter 36 clears the stage by telling what became of Esau.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>God sends Jacob to Bethel to build an altar (35:1). Jacob knows what has to happen first. His household carries foreign gods, Rachel’s stolen images surely among them, and he has them handed over and buried (<a href=\"#/bible/1/35/2\">35:2–4</a>). <a href=\"#/comm/MHC/1/35/1\">Matthew Henry on 35:1–5</a> reads the command as God reminding Jacob of the vow he made there in his distress. The revenge Jacob feared never comes; a terror from God holds the towns back (35:5).</p><p>At Bethel God appears again. He repeats the new name, Israel, and names Himself God Almighty. Then He renews the promise: a nation, a company of nations, kings from Jacob’s own body, and the land (35:9–12). Jacob sets up a stone and pours oil on it, as he did thirty years earlier (35:14–15; compare 28:18).</p><p>Then the losses come. Deborah, his mother’s old nurse, dies (35:8). Rachel, who once said she would die without children, dies giving birth to her second (35:16–20). Reuben, the firstborn, sleeps with Bilhah, his father’s concubine (35:22). It looks like a bid for headship of the family, and it will cost him the firstborn’s place (49:3–4). The twelve sons are listed, the family now complete (35:23–26). Last, Isaac dies at 180, and Esau and Jacob bury him together (35:27–29).</p><p>Chapter 36 is the family record of Esau. Genesis regularly deals with the line it is leaving before it follows the line of promise; Ishmael got the same treatment (25:12–18). Esau moves to Seir because the land cannot hold both brothers’ herds (36:6–8), as with Abraham and Lot. His sons become chiefs, and his people have kings. The oracle to Rebekah spoke of two nations (25:23), and here is the second. Isaac’s lesser blessing was a real one.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Rachel names her son with her last breath: <a href=\"#/word/H1126\">Ben-oni</a>, most likely “son of my sorrow”. Jacob will not let the boy carry that. He calls him <a href=\"#/word/H1144G\">Binyamin</a>, “son of the right hand”, the side of honour and strength. Since Hebrews faced east to take their bearings, the right hand is also the south, and Benjamin is the only son born in the south, in Canaan.</p><p>The buried earrings were probably more than jewellery. Ornaments in the ancient Near East were often amulets bearing the signs of a god. The oak near Shechem turns up again when Joshua calls Israel to put away foreign gods at the same spot (Joshua 24:23–26).</p><p>Seir is the red sandstone highland south-east of the Dead Sea. Edom’s kings in 36:31–39 each come from a different town and none succeeds his father, which suggests the throne was not passed down by birth.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p><a href=\"#/bible/1/36/31\">Genesis 36:31</a> lists kings who ruled Edom before any king ruled Israel. Stated at full strength, the objection is simple: that sentence reads as if written when Israel had kings, centuries after Moses. It is one of the oldest observations in the debate over who wrote the Pentateuch, and critical scholars count it as evidence that Genesis reached its present form under the monarchy or later.</p><p>Those who hold to Mosaic authorship answer in two ways. Some say Moses wrote in the light of the promise of kings just given in 35:11, and of the law for a future king in Deuteronomy 17. Others accept the line as a later, inspired note brought up to date by an editor. <a href=\"#/comm/CLARKE/1/36/31\">Adam Clarke on 36:31</a>, no sceptic, thought the list was copied in from 1 Chronicles 1. Either way, a Mosaic core with some later updating is a position many conservative scholars hold. What cannot be settled is how much updating there was.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Rachel’s grave lies on the road to Ephrath, which is Bethlehem (35:19). Micah names that town as the birthplace of Israel’s ruler (Micah 5:2), and Matthew hears Rachel weeping there again when Herod kills its children (Matthew 2:16–18). Herod was an Idumean, of Edom’s stock. Esau’s line had kings first, and one sat in Jerusalem when the king promised from Jacob’s body (35:11) was born. Christians have also long noticed the boy’s two names. Jesus was a man of sorrows, and He is now seated at the Father’s right hand. That is a devotional reading, not one the New Testament makes itself.</p>"
+}
+],
+"carry": {
+"quote": "He has been with me wherever I have gone",
+"ref": "Genesis 35:3 (BSB)",
+"question": "What am I still carrying from an old life that would have to go in the ground before I could worship freely?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{
+"claim": "Rachel’s name for her son is Ben-oni (H1126); Jacob’s is Binyamin (H1144G); yamin (H3225) means right hand and also south",
+"source": "words 1 35:18; lexicon H1126, H1144G, H3225",
+"result": "ok"
+},
+{
+"claim": "‘Son of my sorrow’ as the likely sense of Ben-oni (on/aven, trouble, sorrow; an alternative is ‘son of my vigour’)",
+"source": "lexicon H205, H202",
+"result": "ok"
+},
+{
+"claim": "God names Himself El Shaddai, God Almighty, in 35:11; kings ‘from your loins’",
+"source": "words 1 35:11; lexicon H7706",
+"result": "ok"
+},
+{
+"claim": "‘Foreign gods’ in 35:2 (elohei hanekhar)",
+"source": "words 1 35:2; lexicon H5236",
+"result": "ok"
+},
+{
+"claim": "Matthew Henry: God reminds Jacob of his vow at Bethel and sends him to perform it",
+"source": "MHC 1 35:1-5",
+"result": "ok"
+},
+{
+"claim": "Adam Clarke supposed 36:31–39 was transferred from 1 Chronicles 1:43–50 and was unlikely to have been written by Moses",
+"source": "CLARKE 1 36:31",
+"result": "ok"
+},
+{
+"claim": "Edom’s kings: no son succeeds his father, each from a different place (Keil and Delitzsch infer an elective kingship; Matthew Henry says the same)",
+"source": "KD 1 36:31-39; MHC 1 36:31-43",
+"result": "ok"
+},
+{
+"claim": "Micah 5:2 and Matthew 2:16–18 are cross-references for 35:19; Joshua 24:23 for 35:2; Deuteronomy 17:14–20 for 36:31",
+"source": "xref 1 35:19, 35:2, 36:31",
+"result": "ok"
+},
+{
+"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+"source": "data/bible/BSB/1 35:3",
+"result": "ok"
+},
+{
+"claim": "Herod’s Idumean descent; amulet use of ornaments; the history of the 36:31 debate – not in app data",
+"source": "none",
+"result": "kept – outside app sources"
+}
+]
+}
