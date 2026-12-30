@@ -152,6 +152,8 @@ function render(){
   document.querySelectorAll("nav.tabs a").forEach(function(a){a.classList.toggle("on",a.dataset.tab===({read:"bible",bible:"bible",c:"today",past:"today",notes:"notes",journal:"notes",word:"bible",comm:"bible",xref:"bible"}[route]||route))});
   if(route==="today")return renderToday();
   if(route==="read")return renderReader({reading:Number(parts[1])});
+  if(route==="bible"&&!parts[1]&&S.settings.bibleMode==="pages"&&HOOKS.routes.pages){var lb=readerState.canon&&readerState.reading==null?[readerState.canon,readerState.ch]:(S.settings.lastBible||[S.progress?reading(Math.min(S.progress.idx,515)).canon:40,1]);
+    history.replaceState(null,"","#/pages/b/"+lb[0]+"/"+lb[1]);return HOOKS.routes.pages(["pages","b",String(lb[0]),String(lb[1])],q,app)}
   if(route==="bible")return renderReader({canon:Number(parts[1])||null,ch:Number(parts[2])||null,v:Number(parts[3])||null});
   if(route==="c")return renderCommentaryPage(Number(parts[1]));
   if(route==="past")return renderPast();
@@ -325,10 +327,9 @@ function renderReader(o){
   add(app,bar);
   var head=h("div",{});
   if(rIdx!=null){var r2=reading(rIdx);add(head,h("div",{class:"card reading",style:"margin-top:4px"},h("div",{class:"sub",text:"Reading "+(rIdx+1)+" of 516"+(S.progress&&S.progress.idx===rIdx?" · today":"")}),h("h2",{text:r2.ref}),h("div",{class:"title",text:r2.title}),
-    h("div",{class:"row"},h("a",{class:"btn small plain",href:"#/c/"+rIdx,text:"Commentary"}),h("a",{class:"btn small plain",href:"#/notes/"+rIdx,text:"Notes"}),HOOKS.routes.pages?h("a",{class:"btn small plain",href:"#/pages/"+rIdx,text:"Pages"}):null,h("a",{class:"btn small plain esv",href:r2.esvUrl,target:"_blank",rel:"noopener",text:"ESV ↗"}))))}
+    h("div",{class:"row"},h("a",{class:"btn small plain",href:"#/c/"+rIdx,text:"Commentary"}),h("a",{class:"btn small plain",href:"#/notes/"+rIdx,text:"Notes"}),h("a",{class:"btn small plain esv",href:r2.esvUrl,target:"_blank",rel:"noopener",text:"ESV ↗"}))))}
   else{var ri=readingFor(canon,ch1);add(head,h("div",{class:"row",style:"justify-content:space-between;margin-top:4px"},
     ri!=null?h("a",{class:"note",href:"#/read/"+ri,text:"Part of reading "+(ri+1)+": "+PLAN.sections[ri].ref}):h("span"),
-    HOOKS.routes.pages?h("a",{class:"note",href:"#/pages/b/"+canon+"/"+ch1,text:"Pages"}):null,
     h("a",{class:"note esv",href:"https://www.esv.org/"+encodeURIComponent(CANON[canon-1]).replace(/%20/g,"+")+"+"+ch1+"/",target:"_blank",rel:"noopener",text:"ESV ↗"})))}
   add(app,head);
   var cmp=(setts.cmp||[]).filter(function(x){return x!==tr});
@@ -347,7 +348,7 @@ function renderReader(o){
     body.textContent="";
     var mode=cmp.length?layoutMode(cmp.length):"single";
     all.forEach(function(texts,ci){var chn=chs[ci];
-      body.appendChild(h("div",{class:"chh"},h("span",{text:CANON[canon-1]+" "+chn}),h("span",{class:"pill",text:TRMAP[tr].short})));
+      body.appendChild(h("div",{class:"chh"},h("span",{text:CANON[canon-1]+" "+chn}),ci===0&&HOOKS.routes.pages?modeSwitch(rIdx,canon,chn):h("span",{class:"pill",text:TRMAP[tr].short})));
       var primary=texts[0];
       if(primary==="offline"||!primary){body.appendChild(h("p",{class:"note",text:"This chapter isn't saved on this phone yet and you're offline. Download translations under More › Offline library."}));return}
       var note=versNote(tr,canon,primary);if(note)body.appendChild(h("p",{class:"note",text:note}));
@@ -369,6 +370,9 @@ function renderReader(o){
     });
     if(focusV){var el=body.querySelector('[data-v="'+canon+"."+ch1+"."+focusV+'"]');if(el){el.classList.add("sel");setTimeout(function(){el.scrollIntoView({block:"center"})},50)}}
   })}
+function modeSwitch(rIdx,canon,ch){
+  return h("span",{class:"modesw",role:"group","aria-label":"Reading style"},h("button",{class:"on","aria-pressed":"true",onclick:function(){if(rIdx!=null)S.settings.readMode="scroll";else S.settings.bibleMode="scroll";save()},text:"Scroll"}),
+    h("button",{"aria-pressed":"false",onclick:function(){if(rIdx!=null)S.settings.readMode="pages";else S.settings.bibleMode="pages";save();go(rIdx!=null?"#/pages/"+rIdx:"#/pages/b/"+canon+"/"+ch)},text:"Pages"}))}
 function layoutMode(n){var l=S.settings.layout;if(l==="grid"||l==="stack")return l;return (window.innerWidth>=700||n<=1)?"grid":"stack"}
 function versNote(code,canon,verses){var l=verses.find(function(v){return v.label});if(!l)return code==="JPS"&&canon===19?"JPS numbers psalm titles as verse 1, so verse numbers can run one ahead of English Bibles.":null;
   return TRMAP[code].short+" numbers this passage differently: it is "+(code==="DRA"&&canon===19?"Psalm ":"chapter ")+l.label.split(":")[0]+(code==="DRA"?" in the Vulgate numbering.":" in the Hebrew numbering.")}
@@ -443,7 +447,7 @@ function speakNext(){
   if(SP.sleepAt&&Date.now()>=SP.sleepAt){stopSpeech();toast("Sleep timer ended playback.");return}
   var it=SP.q[SP.i];
   document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});
-  (it.ks||(it.k?[it.k]:[])).forEach(function(k,j){var el=document.querySelector('[data-v="'+k+'"]');if(el){el.classList.add("speaking");if(!j)el.scrollIntoView({block:"center",behavior:"smooth"})}});
+  (it.ks||(it.k?[it.k]:[])).forEach(function(k,j){var el=document.querySelector('[data-v="'+k+'"]');if(el){el.classList.add("speaking");if(!j){if(HOOKS.follow)HOOKS.follow(el);else el.scrollIntoView({block:"center",behavior:"smooth"})}}});
   if(SP.engine==="offline"){var me=SP.i;SP.cur=me;
     OfflineVoice.play(it.t,S.settings.rate||1,function(){if(SP.on&&!SP.paused&&SP.cur===me){SP.i++;speakNext()}},
       function(e){if(!SP.on||SP.cur!==me)return;if(SP.i===0&&!SP.warned){SP.warned=true;toast("The offline voice couldn't start. Using the phone's voice instead.");SP.engine="phone";speakNext();return}SP.i++;speakNext()});
@@ -485,13 +489,14 @@ function listenFrom(startKey){
 function primeSpeech(engine){engine=engine||defaultEngine();SP.want=engine;
   if(engine==="offline"){OfflineVoice.unlock();return}
   if(!synth)return;try{synth.cancel();var u=new SpeechSynthesisUtterance(" ");u.volume=0;synth.speak(u)}catch(e){}}
-function listenReading(idx){if(!SP.want)primeSpeech();go("#/read/"+idx);setTimeout(function(){listenFrom(null)},400)}
+function readHash(idx){return (S.settings.readMode!=="scroll"&&HOOKS.routes.pages?"#/pages/":"#/read/")+idx}
+function listenReading(idx){if(!SP.want)primeSpeech();go(readHash(idx));setTimeout(function(){listenFrom(null)},400)}
 function listenChoice(idx){
   var st=readerState,b,c1,c2,label;
   if(idx!=null){var r=reading(idx);b=r.canon;c1=r.ch1;c2=r.ch2;label=r.ref}else{b=st.canon;c1=st.ch;c2=st.ch2;label=CANON[b-1]+" "+c1+(c2>c1?"–"+c2:"")}
   var tr=trAvail(S.settings.tr,b)?S.settings.tr:"BSB";
   openSheet(h("h3",{text:"Listen to "+label}),
-    h("button",{class:"btn gold",onclick:function(){closeSheet();if(window.Recorded)Recorded.playRange(b,c1,c2,label)},text:"Recorded narration (BSB)"}),
+    h("button",{class:"btn gold",onclick:function(){closeSheet();if(idx!=null)go(readHash(idx));if(window.Recorded)Recorded.playRange(b,c1,c2,label)},text:"Recorded narration (BSB)"}),
     h("div",{class:"note",text:"Barry Hays reads the Berean Standard Bible. Streams online, or plays offline once the book is saved under More."}),
     offlineReady()?h("button",{class:"btn ghost",onclick:function(){primeSpeech("offline");closeSheet();if(idx!=null)listenReading(idx);else listenFrom(null)},text:"Offline voice: "+OfflineVoice.VOICES.filter(function(v){return v.id===OfflineVoice.installed()})[0].name+" ("+TRMAP[tr].short+")"}):null,
     offlineReady()?h("div",{class:"note",text:"Any translation, fully offline, and plays with the silent switch on."}):null,

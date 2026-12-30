@@ -72,5 +72,5 @@ function moreSection(){
     h("button",{class:"btn small plain",onclick:function(){playRange(Number(sel.value),1,CHAPTERS[Number(sel.value)-1])},text:"Play"})));
   return sec}
 
-window.Recorded={playRange:playRange,moreSection:moreSection,stop:stop};
+window.Recorded={playRange:playRange,moreSection:moreSection,stop:stop,audio:el,current:function(){return P.bar?P.q[P.i]:null}};
 })();
