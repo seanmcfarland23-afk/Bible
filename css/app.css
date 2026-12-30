@@ -93,7 +93,7 @@ nav.tabs a.on{color:var(--pale)}
 .list .m{font-size:13px;color:var(--mute);margin-top:2px}
 
 /* Reader */
-.rbar{position:sticky;top:0;z-index:10;margin:0 -16px;padding:8px 12px;padding-top:calc(8px + var(--safe-t));margin-top:calc(-1 * var(--safe-t));background:rgba(7,15,33,.97);border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rbar{position:sticky;top:calc(-1 * var(--safe-t));z-index:10;margin:0 -16px;padding:8px 12px;padding-top:calc(8px + var(--safe-t));margin-top:calc(-1 * var(--safe-t));background:rgba(7,15,33,.97);border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .rbar select,.rbar button{background:var(--panel);color:var(--ivory);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:15px}
 .rbar .grow{display:none}
 .rbar{flex-wrap:nowrap}
