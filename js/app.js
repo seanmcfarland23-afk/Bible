@@ -147,7 +147,7 @@ function render(){
   var hsh=location.hash||"#/today";
   if(/^#setup=/.test(hsh)){renderSetup(hsh.slice(7));return}
   var parts=hsh.replace(/^#\/?/,"").split("?")[0].split("/"),q=new URLSearchParams(hsh.split("?")[1]||"");
-  route=parts[0]||"today";
+  route=parts[0]||"today";renderedDay=laDate();
   closeSheet();app.textContent="";app.scrollTop=0;window.scrollTo(0,0);
   document.querySelectorAll("nav.tabs a").forEach(function(a){a.classList.toggle("on",a.dataset.tab===({read:"bible",bible:"bible",c:"today",past:"today",notes:"notes",journal:"notes",word:"bible",comm:"bible",xref:"bible"}[route]||route))});
   if(route==="today")return renderToday();
@@ -162,6 +162,12 @@ function render(){
   if(route==="word"||route==="comm"||route==="xref")return window.Study?window.Study.render(route,parts,app):renderStudyMissing();
   if(HOOKS.routes[route])return HOOKS.routes[route](parts,q,app);
   renderToday()}
+// The Home Screen app is often resumed the next morning without reloading. Today and the
+// Journey depend on the date (done today, get ahead, streak), so redraw them on a new day.
+var renderedDay=null;
+function dayCheck(){if(document.hidden||!PLAN||!renderedDay||laDate()===renderedDay)return;
+  if((route==="today"||route==="journey")&&!sheetEls){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA)$/.test(a.tagName))return;render()}}
+document.addEventListener("visibilitychange",dayCheck);window.addEventListener("pageshow",dayCheck);window.addEventListener("focus",dayCheck);
 function renderStudyMissing(){add(app,h("div",{class:"card"},h("h2",{text:"Study tools are on the way"}),h("p",{class:"note",text:"Greek and Hebrew words, cross-references and the classic commentaries arrive in the next version of the app. The link you followed will work then."}),h("a",{class:"btn ghost",href:"#/today",text:"Back to Today"})))}
 
 // ---------- Today ----------
