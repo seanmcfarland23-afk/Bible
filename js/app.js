@@ -121,10 +121,10 @@ function chapterVerses(code,canon,ch){
     return out})}
 
 // ---------- Commentary data ----------
-var COMM_INDEX=null;
+var COMM_INDEX=null,COMM_AT=0;
 function loadCommIndex(force){
   var url="data/commentary/index.json";
-  var net=fetch(url,{cache:"no-store"}).then(ok).then(function(r){var c=r.clone();if(window.caches)caches.open(COMM_CACHE).then(function(x){x.put(url,c)});return r.json()});
+  var net=fetch(url,{cache:"no-store"}).then(ok).then(function(r){var c=r.clone();COMM_AT=Date.now();if(window.caches)caches.open(COMM_CACHE).then(function(x){x.put(url,c)});return r.json()});
   var cached=window.caches?caches.open(COMM_CACHE).then(function(c){return c.match(url)}).then(function(r){return r?r.json():null}):Promise.resolve(null);
   return net.catch(function(){return cached}).then(function(ix){COMM_INDEX=ix||COMM_INDEX||{readings:{}};prefetchComm();return COMM_INDEX})}
 function getComm(idx){var url="data/commentary/"+idx+".json";
@@ -133,6 +133,8 @@ function getComm(idx){var url="data/commentary/"+idx+".json";
   return caches.open(COMM_CACHE).then(function(c){return c.match(url).then(function(hit){
     var stale=hit&&entry&&entry.updated&&hit.headers.get("x-updated")!==entry.updated;
     if(hit&&!stale)return hit.json();
+    // An index fetched in the last 10 minutes lists every published reading; skip a request that can only 404.
+    if(!hit&&!entry&&COMM_INDEX&&Date.now()-COMM_AT<6e5)return Promise.reject(new Error("No commentary for this reading"));
     return fetch(url,{cache:"no-store"}).then(ok).then(function(r){return r.text()}).then(function(txt){
       c.put(url,new Response(txt,{headers:{"content-type":"application/json","x-updated":entry&&entry.updated||""}}));return JSON.parse(txt)})
       .catch(function(e){if(hit)return hit.json();throw e})})})}
