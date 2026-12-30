@@ -21,13 +21,16 @@ function rng(seed){var s=Math.abs(Math.floor(seed))%2147483647;if(s<=0)s+=214748
 function hash(str){var n=7;str=String(str);for(var i=0;i<str.length;i++)n=(n*31+str.charCodeAt(i))%2147483647;return n}
 function noise(r){var v=[];for(var i=0;i<256;i++)v.push(r());return function(x){var i=Math.floor(x),f=x-i,a=v[i&255],b=v[(i+1)&255];f=f*f*(3-2*f);return a+(b-a)*f}}
 function fbm(n,x,oct,ridged){var s=0,a=1,f=1,t=0;for(var i=0;i<oct;i++){var v=n(x*f+i*17.3);if(ridged)v=1-Math.abs(v*2-1);s+=a*v;t+=a;a*=.5;f*=2.03}return s/t}
-function canvas(w,h){var c=document.createElement("canvas");c.width=Math.max(1,Math.ceil(w));c.height=Math.max(1,Math.ceil(h));return c}
+var made=null;
+function canvas(w,h,keep){var c=document.createElement("canvas");c.width=Math.max(1,Math.ceil(w));c.height=Math.max(1,Math.ceil(h));if(made&&!keep)made.push(c);return c}
+// iOS keeps canvas memory until garbage collection; give it back as soon as a scene is done
+function release(I){(I.cans||[]).forEach(function(c){c.width=c.height=0});I.cans=[]}
 var glowCache={};
-function glowSprite(col){var k=String(col);if(glowCache[k])return glowCache[k];var c=canvas(64,64),x=c.getContext("2d"),g=x.createRadialGradient(32,32,0,32,32,32);
+function glowSprite(col){var k=String(col);if(glowCache[k])return glowCache[k];var c=canvas(64,64,1),x=c.getContext("2d"),g=x.createRadialGradient(32,32,0,32,32,32);
   g.addColorStop(0,rgba(col,1));g.addColorStop(.25,rgba(col,.55));g.addColorStop(.6,rgba(col,.14));g.addColorStop(1,rgba(col,0));x.fillStyle=g;x.fillRect(0,0,64,64);return glowCache[k]=c}
 function glow(x,cx,cy,rad,col,a){if(a<=0)return;var o=x.globalAlpha;x.globalAlpha=o*a;x.drawImage(glowSprite(col),cx-rad,cy-rad,rad*2,rad*2);x.globalAlpha=o}
 var tile=null;
-function noiseTile(){if(tile)return tile;tile=canvas(128,128);var x=tile.getContext("2d"),d=x.createImageData(128,128),r=rng(99);
+function noiseTile(){if(tile)return tile;tile=canvas(128,128,1);var x=tile.getContext("2d"),d=x.createImageData(128,128),r=rng(99);
   for(var i=0;i<d.data.length;i+=4){var v=r()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}x.putImageData(d,0,0);return tile}
 
 /* Times of day. sky: top → horizon. land: darkest silhouette. haze: far hills. rim: lit edges. */
@@ -443,13 +446,13 @@ var DEFAULT_T={mountain:"dawn",sea:"night",road:"dusk",light:"dawn",flame:"night
 
 /* ---------- engine ---------- */
 var cur=null,running=false,lastMs=0,lastAct=0,stats={frames:0,ms:0,builds:0,buildMs:0};
-function build(I){var t0=performance.now(),rc=I.cv.getBoundingClientRect(),dpr=Math.min(DPR_CAP,window.devicePixelRatio||1);
+function build(I){release(I);made=I.cans=[];var t0=performance.now(),rc=I.cv.getBoundingClientRect(),dpr=Math.min(DPR_CAP,window.devicePixelRatio||1);
   I.W=Math.max(1,rc.width);I.H=Math.max(1,rc.height);I.dpr=dpr;I.u=I.H/230;I.m=10;I.items=[];I.stars=[];I.r=rng(I.seed);
   I.cv.width=Math.round(I.W*dpr);I.cv.height=Math.round(I.H*dpr);I.cx=I.cv.getContext("2d");
   var f=FLAVOR[I.book]||{},m=B[I.motif]?I.motif:"scroll",times=["dawn","dusk","night","gold"],tm=f.t||(I.book?times[I.seed%4]:DEFAULT_T[m]);
   if(!I.book&&m==="throne"&&!f.palace)tm="night";
   var P=palette(tm,m);try{B[m](I,P,f)}catch(e){console.error(e);I.items=[]}
-  stats.builds++;stats.buildMs+=performance.now()-t0}
+  made=null;stats.builds++;stats.buildMs+=performance.now()-t0}
 function frame(I,t){var x=I.cx;x.setTransform(I.dpr,0,0,I.dpr,0,0);x.globalAlpha=1;x.globalCompositeOperation="source-over";
   if(!I.items.length){x.fillStyle="#0f1f3d";x.fillRect(0,0,I.W,I.H);return}
   var sc=still()?0:Math.max(0,Math.min(I.H,I.top0-I.cv.getBoundingClientRect().top)),drift=still()?0:Math.sin(t*.09);
@@ -462,7 +465,7 @@ function tick(ms){var I=cur;if(!I||!I.cv.isConnected){running=false;if(I&&!I.cv.
   if(ms-lastMs>=1000/fps-3){lastMs=ms;var t0=performance.now();frame(I,ms/1000);stats.frames++;stats.ms+=performance.now()-t0}
   requestAnimationFrame(tick)}
 function kick(){if(!running&&cur&&cur.vis&&!document.hidden&&!still()){running=true;requestAnimationFrame(tick)}}
-function detach(I){if(I.io)I.io.disconnect();if(cur===I)cur=null}
+function detach(I){if(I.io)I.io.disconnect();release(I);I.items=[];if(cur===I)cur=null}
 function poke(){lastAct=performance.now();if(cur&&still())return;kick()}
 function stillFrame(){if(cur&&cur.cv.isConnected)frame(cur,12)}
 var rz=null;
