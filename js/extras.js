@@ -207,5 +207,146 @@ function shareVerse(canon,ch,v1,code,v2){
 A.hooks.verse.push(function(canon,ch,v,code){
   return h("button",{class:"btn plain small",onclick:function(){shareVerse(canon,ch,v.n,code)},html:svgI(ICON.image,"xs-ic sm")+" Share image"})});
 
+// ---------- Journey: reading history derived from the progress log ----------
+var ABBR={"Genesis":"Gen","Exodus":"Exod","Leviticus":"Lev","Numbers":"Num","Deuteronomy":"Deut","Joshua":"Josh","Judges":"Judg","Ruth":"Ruth","1 Samuel":"1 Sam","2 Samuel":"2 Sam","1 Kings":"1 Kgs","2 Kings":"2 Kgs","1 Chronicles":"1 Chr","2 Chronicles":"2 Chr","Ezra":"Ezra","Nehemiah":"Neh","Esther":"Esth","Job":"Job","Psalms":"Ps","Proverbs":"Prov","Ecclesiastes":"Eccl","Song of Solomon":"Song","Isaiah":"Isa","Jeremiah":"Jer","Lamentations":"Lam","Ezekiel":"Ezek","Daniel":"Dan","Hosea":"Hos","Joel":"Joel","Amos":"Amos","Obadiah":"Obad","Jonah":"Jonah","Micah":"Mic","Nahum":"Nah","Habakkuk":"Hab","Zephaniah":"Zeph","Haggai":"Hag","Zechariah":"Zech","Malachi":"Mal","Matthew":"Matt","Mark":"Mark","Luke":"Luke","John":"John","Acts":"Acts","Romans":"Rom","1 Corinthians":"1 Cor","2 Corinthians":"2 Cor","Galatians":"Gal","Ephesians":"Eph","Philippians":"Phil","Colossians":"Col","1 Thessalonians":"1 Thes","2 Thessalonians":"2 Thes","1 Timothy":"1 Tim","2 Timothy":"2 Tim","Titus":"Titus","Philemon":"Phlm","Hebrews":"Heb","James":"Jas","1 Peter":"1 Pet","2 Peter":"2 Pet","1 John":"1 John","2 John":"2 John","3 John":"3 John","Jude":"Jude","Revelation":"Rev"};
+var WPM=200;
+function journeyData(){
+  var Sx=S(),p=Sx.progress||{idx:0,log:[]},log=p.log||[],today=A.laDate(),byDate={},byIdx={};
+  log.forEach(function(l){if(!l||!l.date)return;(byDate[l.date]=byDate[l.date]||[]).push(l.idx);byIdx[l.idx]=l.date});
+  var dates=Object.keys(byDate).sort(),best=0,run=0,prev=null;
+  dates.forEach(function(d){run=prev&&dayDiff(prev,d)===1?run+1:1;if(run>best)best=run;prev=d});
+  var cur=prev&&(prev===today||prev===addDays(today,-1))?run:0;
+  if(!dates.length&&p.lastDate&&(p.lastDate===today||p.lastDate===addDays(today,-1)))cur=p.streak||0;
+  best=Math.max(best,p.best||0,cur);
+  var wk=addDays(today,-dow(today)),mo=today.slice(0,7),inWeek=0,inMonth=0,win=30,first=dates[0]||today;
+  win=Math.max(1,Math.min(30,dayDiff(first,today)+1));
+  var from=addDays(today,-(win-1)),inWin=0,wordsLogged=0;
+  log.forEach(function(l){if(l.date>=wk)inWeek++;if(l.date&&l.date.slice(0,7)===mo)inMonth++;if(l.date>=from)inWin++;var s=P().sections[l.idx];if(s)wordsLogged+=s.w});
+  var total=P().sections.length,left=Math.max(0,total-(p.idx||0)),readToday=!!byDate[today];
+  var pace=dates.length>=3&&dayDiff(first,today)>=6?inWin/win:0;
+  var st=A.derive(p.idx||0).stats;
+  return {p:p,log:log,today:today,byDate:byDate,byIdx:byIdx,dates:dates,cur:cur,best:best,days:dates.length,inWeek:inWeek,inMonth:inMonth,win:win,inWin:inWin,pace:pace,
+    left:left,total:total,readToday:readToday,st:st,wordsLogged:wordsLogged,
+    finishPace:pace>0&&left?addDays(today,Math.max(0,Math.ceil(left/pace)-(readToday?0:1))):null,
+    finishOne:left?addDays(today,left-(readToday?0:1)):null}}
+
+function statTile(big,label,sub){return h("div",{class:"xj-stat"},h("div",{class:"v num",text:big}),h("div",{class:"k",text:label}),sub?h("div",{class:"s",text:sub}):null)}
+
+// Calendar heatmap: 26 weeks, Sunday to Saturday columns. One element, tap position picks the day.
+function heatmap(J){
+  var weeks=26,end=addDays(J.today,6-dow(J.today)),start=addDays(end,-(weeks*7-1));
+  var grid=h("div",{class:"xj-heat","aria-hidden":"true"}),months=h("div",{class:"xj-months","aria-hidden":"true"}),cells={};
+  for(var w=0;w<weeks;w++){var wkStart=addDays(start,w*7),label="";
+    for(var dd=0;dd<7;dd++){var day=addDays(wkStart,dd);if(day.slice(8)==="01"&&dd<7)label=monthName(day);}
+    if(w===0&&!label)label=monthName(addDays(wkStart,6));
+    months.appendChild(h("span",{text:label}));
+    for(dd=0;dd<7;dd++){day=addDays(wkStart,dd);var n=(J.byDate[day]||[]).length,fut=day>J.today;
+      var c=h("i",{class:(fut?"f":n>=3?"l3":n===2?"l2":n===1?"l1":"")+(day===J.today?" t":"")});c.dataset.d=day;cells[day]=c;
+      c.style.gridColumn=String(w+1);c.style.gridRow=String(dd+1);grid.appendChild(c)}}
+  var det=h("div",{class:"xj-day",role:"status","aria-live":"polite"});
+  var sel=J.byDate[J.today]?J.today:(J.dates[J.dates.length-1]||J.today);
+  if(sel<start)sel=J.today;
+  var prevB=h("button",{class:"xs-step","aria-label":"Previous day",text:"\u2039"}),nextB=h("button",{class:"xs-step","aria-label":"Next day",text:"\u203a"});
+  function pick(day){if(!day||day<start||day>J.today)return;if(cells[sel])cells[sel].classList.remove("sel");sel=day;cells[sel].classList.add("sel");
+    var ids=J.byDate[day]||[];det.textContent="";
+    add(det,h("div",{class:"xj-dayhd"},prevB,h("div",{class:"d"},h("b",{text:day===J.today?"Today":longDate(day).replace(/, \d{4}$/,"")}),h("span",{class:"note",text:ids.length?plural(ids.length,"reading"):"No reading this day"})),nextB));
+    if(ids.length)add(det,h("div",{class:"list"},ids.map(function(i){var r=A.reading(i);return h("a",{href:"#/c/"+i},h("span",{},r.ref,h("div",{class:"m",text:r.title})),h("span",{class:"r",text:"#"+(i+1)}))})));
+    prevB.disabled=day<=start;nextB.disabled=day>=J.today}
+  prevB.onclick=function(){pick(addDays(sel,-1))};nextB.onclick=function(){pick(addDays(sel,1))};
+  grid.addEventListener("click",function(e){var r=grid.getBoundingClientRect(),col=Math.floor((e.clientX-r.left)/(r.width/weeks)),row=Math.floor((e.clientY-r.top)/(r.height/7));
+    col=Math.max(0,Math.min(weeks-1,col));row=Math.max(0,Math.min(6,row));pick(addDays(start,col*7+row))});
+  var legend=h("div",{class:"xj-legend","aria-hidden":"true"},h("span",{text:"Less"}),h("i",{}),h("i",{class:"l1"}),h("i",{class:"l2"}),h("i",{class:"l3"}),h("span",{text:"More"}));
+  var box=h("div",{class:"xj-cal"},months,grid,legend,det);
+  box.setAttribute("aria-label","Reading calendar for the last six months: "+plural(J.dates.filter(function(d){return d>=start}).length,"reading day"));
+  pick(sel);return box}
+
+// Book progress: readings completed in each plan book
+function bookState(J){var cur=J.p.idx||0;return P().books.map(function(b,bi){var done=Math.max(0,Math.min(b.n,cur-b.first));
+  return {b:b,bi:bi,done:done,pct:done/b.n,finished:done>=b.n,current:cur>=b.first&&cur<b.first+b.n}})}
+function bibleMap(J){
+  var bs=bookState(J),wrap=h("div",{class:"xj-mapwrap"});
+  [["NT","New Testament"],["OT","Old Testament"]].forEach(function(t){
+    var list=bs.filter(function(x){return x.b.tst===t[0]}),fin=list.filter(function(x){return x.finished}).length;
+    var grid=h("div",{class:"xj-map"});
+    list.forEach(function(x){var nm=x.b.name;
+      grid.appendChild(h("button",{class:"xj-tile"+(x.finished?" done":"")+(x.current?" cur":""),style:"--p:"+(x.pct*100).toFixed(1)+"%",
+        "aria-label":nm+": "+(x.finished?"finished":x.done+" of "+x.b.n+" readings")+(x.current?", current book":""),onclick:function(){bookSheet(x,J)}},
+        h("span",{class:"n",text:ABBR[nm]||nm}),h("span",{class:"c num",text:x.finished?"":x.done+"/"+x.b.n}),x.finished?h("span",{class:"ok",html:svgI(ICON.check)}):null))});
+    add(wrap,h("div",{class:"xj-maphd"},h("span",{class:"lbl",text:t[1]}),h("span",{class:"note num",text:fin+" of "+list.length+" finished"})),grid)});
+  return wrap}
+function bookSheet(x,J){
+  var b=x.b,rows=h("div",{class:"list xj-blist"}),cur=J.p.idx||0;
+  for(var i=b.first;i<b.first+b.n;i++)(function(i){var s=P().sections[i],r=A.reading(i),stat,cls="";
+    if(i<cur){stat=J.byIdx[i]?"Read "+A.short(J.byIdx[i]):"Read";cls="d"}else if(i===cur){stat="Current";cls="c"}else stat="Upcoming";
+    var comm=h("span",{class:"xj-cl"});
+    rows.appendChild(h("div",{class:"it xj-brow "+cls},
+      h("div",{class:"xj-bmain"},h("span",{class:"xj-dot","aria-hidden":"true"}),h("span",{},h("span",{text:r.ref}),h("div",{class:"m",text:s.t+" \u00b7 "+hm(Math.max(2,s.w/WPM))}))),
+      h("div",{class:"xj-bside"},h("span",{class:"r",text:stat}),h("span",{class:"xj-links"},h("a",{href:"#/read/"+i,class:"btn small plain",text:"Text"}),comm))));
+    commIndex().then(function(ix){if(ix[i])comm.appendChild(h("a",{href:"#/c/"+i,class:"btn small plain",text:"Commentary"}))})})(i);
+  A.openSheet(h("div",{class:"xj-bhead"},h("h3",{text:b.name}),h("div",{class:"note",text:b.tag||""})),
+    h("div",{class:"bar"},h("i",{style:"width:"+(x.pct*100).toFixed(1)+"%"})),
+    h("div",{class:"note num",text:(x.finished?"Finished":x.done+" of "+b.n+" readings")+" \u00b7 "+b.ch+" chapter"+(b.ch>1?"s":"")+" \u00b7 "+A.fmt(b.w)+" words \u00b7 about "+hm(b.w/WPM)}),rows);
+  var c=rows.querySelector(".xj-brow.c");if(c)setTimeout(function(){c.scrollIntoView({block:"center"})},30)}
+
+function finishedBooks(J){var bs=bookState(J).filter(function(x){return x.finished});
+  if(!bs.length)return h("p",{class:"note",style:"margin:0",text:"Books you finish will be listed here with the day you finished them."});
+  return h("div",{class:"list"},bs.slice().reverse().map(function(x){var b=x.b,s=J.byIdx[b.first],e=J.byIdx[b.first+b.n-1],span=s&&e?dayDiff(s,e)+1:0;
+    return h("button",{class:"it xj-fin",onclick:function(){bookSheet(x,J)}},h("span",{},h("span",{class:"xj-chk",html:svgI(ICON.check)}),b.name,
+      h("div",{class:"m",text:plural(b.n,"reading")+(span?" over "+plural(span,"day"):"")})),h("span",{class:"r",text:e?niceDate(e):"Before tracking"}))}))}
+
+function renderJourney(parts,q,app){setTab("more");
+  if(!S().progress){add(app,h("h2",{class:"xj-h",style:"margin-top:16px",text:"Your journey"}),h("div",{class:"card"},h("p",{class:"note",style:"margin:0",text:"Choose your starting point on Today and your reading days will appear here."}),h("a",{class:"btn gold",style:"align-self:flex-start",href:"#/today",text:"Go to Today"})));return}
+  var J=journeyData(),st=J.st;
+  add(app,h("div",{class:"xj-top"},h("h2",{class:"xj-h",text:"Your journey"}),h("a",{class:"btn small plain",href:"#/highlights",html:svgI(ICON.hl,"xs-ic sm")+" Highlights"})));
+  if(!J.log.length)add(app,h("div",{class:"card xj-empty"},h("div",{class:"xj-emptyart","aria-hidden":"true"},h("i"),h("i"),h("i"),h("i",{class:"l1"}),h("i",{class:"l2"}),h("i",{class:"l3"}),h("i",{class:"t"})),
+    h("p",{style:"margin:0",text:"Your journey starts with one reading. Each day you mark a reading complete fills in a square on the calendar below, and the map of the Bible fills with gold as you go."})));
+  // Streaks and counts
+  add(app,h("section",{class:"xj-stats","aria-label":"Streaks and totals"},
+    statTile(String(J.cur),"Current streak",J.cur?(J.readToday?"Including today":"Read today to keep it"):"Start one today"),
+    statTile(String(J.best),"Best streak","days in a row"),
+    statTile(A.fmt(J.days),"Reading days",J.dates.length?"since "+niceDate(J.dates[0]):"none yet"),
+    statTile(String(J.inWeek),"This week",plural(J.inWeek,"reading").replace(/^[\d,]+ /,"")),
+    statTile(String(J.inMonth),"This month",plural(J.inMonth,"reading").replace(/^[\d,]+ /,"")),
+    statTile(A.fmt(st.sectionsDone),"Readings done","of "+st.totalSections)));
+  // Calendar
+  add(app,h("section",{class:"card"},h("h3",{text:"Reading days"}),heatmap(J)));
+  // Pace
+  var pace=h("section",{class:"card"},h("h3",{text:"Pace"}));
+  if(!J.left)add(pace,h("p",{style:"margin:0",text:"Every reading is complete. Well done, good and faithful reader."}));
+  else if(!J.pace)add(pace,h("p",{class:"note",style:"margin:0",text:(J.dates.length?"Keep reading for a few more days to see your pace. ":"Read for a few days to see your pace. ")+"At one reading a day you would finish on "+niceDate(J.finishOne)+"."}));
+  else{var maxP=Math.max(J.pace,1),ahead=J.finishPace<J.finishOne;
+    add(pace,h("div",{class:"xj-pace"},h("div",{class:"v num",text:J.pace.toFixed(J.pace<10?1:0)}),h("div",{class:"k",text:"readings a day, on average over the last "+plural(J.win,"day")+" ("+J.inWin+" read)"})),
+      h("div",{class:"xj-cmp"},
+        h("div",{class:"xj-crow"},h("span",{class:"lab",text:"At your pace"}),h("span",{class:"bar"},h("i",{style:"width:"+(J.pace/maxP*100).toFixed(0)+"%"})),h("b",{class:"num",text:niceDate(J.finishPace)})),
+        h("div",{class:"xj-crow"},h("span",{class:"lab",text:"One a day"}),h("span",{class:"bar"},h("i",{class:"alt",style:"width:"+(1/maxP*100).toFixed(0)+"%"})),h("b",{class:"num",text:niceDate(J.finishOne)}))),
+      h("p",{class:"note",style:"margin:0",text:plural(J.left,"reading")+" to go. "+(J.finishPace===J.finishOne?"Your pace matches one a day.":ahead?"Your pace finishes "+plural(dayDiff(J.finishPace,J.finishOne),"day")+" sooner than one a day.":"One a day would finish "+plural(dayDiff(J.finishOne,J.finishPace),"day")+" sooner.")}))}
+  add(app,pace);
+  // Words and time
+  add(app,h("section",{class:"card"},h("h3",{text:"Words and time"}),
+    h("div",{class:"xj-two"},h("div",{},h("div",{class:"v num",text:A.fmt(st.wordsRead)}),h("div",{class:"k",text:"words read · "+st.pctWords.toFixed(1)+"% of the Bible"})),
+      h("div",{},h("div",{class:"v num",text:hm(st.wordsRead/WPM)}),h("div",{class:"k",text:"of reading, at about "+WPM+" words a minute"}))),
+    h("div",{class:"bar"},h("i",{style:"width:"+Math.max(st.wordsRead?1:0,st.pctWords)+"%"})),
+    h("p",{class:"note",style:"margin:0",text:"About "+hm((st.totalWords-st.wordsRead)/WPM)+" of reading left in the whole Bible."+(J.wordsLogged&&J.wordsLogged!==st.wordsRead?" Since you started tracking: "+A.fmt(J.wordsLogged)+" words.":"")})));
+  // Bible map
+  add(app,h("section",{class:"card"},h("h3",{text:"The whole Bible"}),h("p",{class:"note",style:"margin:0",text:"In your reading order, New Testament first. Gold fills each book as you read it; tap a book to see its readings."}),bibleMap(J)));
+  // Books finished
+  add(app,h("section",{class:"card"},h("h3",{text:"Books finished"}),finishedBooks(J)))}
+A.hooks.routes.journey=renderJourney;
+
+// Today: a small card linking to the Journey and Highlights pages
+A.hooks.today.push(function(p){if(!p)return null;var J=journeyData(),strip=h("span",{class:"xj-strip","aria-hidden":"true"});
+  for(var i=13;i>=0;i--){var d=addDays(J.today,-i),n=(J.byDate[d]||[]).length;strip.appendChild(h("i",{class:(n>=3?"l3":n===2?"l2":n===1?"l1":"")+(i===0?" t":"")}))}
+  var nh=Object.keys(S().hl).length;
+  return h("section",{class:"card xj-todaycard","aria-label":"Your journey"},
+    h("a",{class:"xj-jlink",href:"#/journey"},h("span",{class:"xj-jic",html:svgI(ICON.path)}),
+      h("span",{class:"xj-jtx"},h("b",{text:"Your journey"}),h("span",{class:"note",text:J.days?plural(J.days,"reading day")+" \u00b7 "+J.st.booksDone+" of 66 books":"Calendar, pace and a map of the Bible"})),strip),
+    nh?h("a",{class:"xj-hlink",href:"#/highlights"},h("span",{html:svgI(ICON.hl,"xs-ic sm")}),h("span",{text:plural(nh,"highlighted verse")}),h("span",{class:"chev",text:"\u203a"})):null)});
+
+// More: links
+A.hooks.more.push(function(){var nh=Object.keys(S().hl).length;
+  return h("section",{class:"card"},h("h3",{text:"Your journey"}),h("div",{class:"list"},
+    h("a",{href:"#/journey"},h("span",{},"Journey",h("div",{class:"m",text:"Reading calendar, streaks, pace and the whole-Bible map"})),h("span",{class:"r",text:"\u203a"})),
+    h("a",{href:"#/highlights"},h("span",{},"Highlights",h("div",{class:"m",text:nh?plural(nh,"highlighted verse")+", by book":"Verses you highlight, collected by book"})),h("span",{class:"r",text:"\u203a"}))))});
+
 window.Extras={shareVerse:shareVerse,drawCard:drawCard,cleanText:cleanText,DESIGNS:DESIGNS};
 })();
