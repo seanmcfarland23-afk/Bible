@@ -286,3 +286,6 @@ nav.tabs a:active svg{transform:scale(.88)}
 .pull::after{content:"";display:block;width:100px;height:12px;margin:12px auto 0;background:var(--gold);opacity:.75;-webkit-mask:var(--orn-divider) center/contain no-repeat;mask:var(--orn-divider) center/contain no-repeat}
 .pull small{letter-spacing:.06em}
 .page .doorway{border-top:0}
+/* "Keep reading" toggle in the players */
+.player .keep{font-size:18px;min-width:40px}
+.player .keep.on{background:var(--gold);color:var(--deep,#070f21);border-color:var(--gold)}

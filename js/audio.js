@@ -23,7 +23,10 @@ el.addEventListener("error",function(){var it=P.q[P.i];if(!it||P.objURL)return;v
   else{A.toast(navigator.onLine?"Couldn't load the recording for "+CANON[it.b-1]+" "+it.c+".":"This chapter's recording isn't saved offline.",4000);stop()}});
 el.addEventListener("playing",function(){var it=P.q[P.i];if(it&&!P.objURL){var m=el.currentSrc.match(/BSB_\d+_([^_]+)_/);if(m&&known[it.b]!==m[1]){known[it.b]=m[1];localStorage.setItem(KEY,JSON.stringify(known))}}update()});
 el.addEventListener("pause",update);
-el.addEventListener("ended",function(){if(P.sleepAt===-1){stop();A.toast("Sleep timer: stopped at the end of the chapter.");return}P.i++;if(P.i<P.q.length)load();else stop()});
+el.addEventListener("ended",function(){if(P.sleepAt===-1){stop();A.toast("Sleep timer: stopped at the end of the chapter.");return}P.i++;
+  // Keep reading: add the next chapter (and book) when the passage runs out.
+  if(P.i>=P.q.length&&A.state().settings.keepReading){var last=P.q[P.q.length-1],n=last&&A.nextCh(last.b,last.c);if(n){P.q.push({b:n[0],c:n[1]});if(A.followChapter)A.followChapter(n[0],n[1])}}
+  if(P.i<P.q.length)load();else stop()});
 el.addEventListener("timeupdate",function(){if(P.bar){var t=P.bar.querySelector(".pos");if(t)t.textContent=fmtT(el.currentTime)+" / "+fmtT(el.duration)+(P.sleepAt>0?" · sleep "+new Date(P.sleepAt).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):P.sleepAt===-1?" · stops after this chapter":"")}});
 function fmtT(s){if(!isFinite(s))return "–";s=Math.floor(s);return Math.floor(s/60)+":"+pad(s%60,2)}
 function rate(){return (A.state().settings.arate)||1}
@@ -39,7 +42,7 @@ function bar(){if(P.bar)P.bar.remove();
     h("button",{"aria-label":"Back 15 seconds",onclick:function(){el.currentTime=Math.max(0,el.currentTime-15)},text:"−15"}),
     h("button",{class:"pp","aria-label":"Play or pause",onclick:function(){if(el.paused)el.play();else el.pause()},text:"❚❚"}),
     h("button",{"aria-label":"Next chapter",onclick:function(){if(P.i<P.q.length-1){P.i++;load()}},text:"››"}),
-    h("div",{class:"t"},h("span",{class:"lab"}),h("small",{class:"pos"})),r,sl,h("button",{"aria-label":"Stop",onclick:stop,text:"✕"}));
+    h("div",{class:"t"},h("span",{class:"lab"}),h("small",{class:"pos"})),r,sl,A.keepReadingButton?A.keepReadingButton():null,h("button",{"aria-label":"Stop",onclick:stop,text:"✕"}));
   document.body.appendChild(P.bar);document.body.classList.add("playing")}
 function update(){if(!P.bar)return;var it=P.q[P.i];P.bar.querySelector(".pp").textContent=el.paused?"▶":"❚❚";P.bar.querySelector(".lab").textContent=it?CANON[it.b-1]+" "+it.c+" · BSB recording":P.label}
 function media(){if(!("mediaSession" in navigator))return;var it=P.q[P.i];if(!it)return;

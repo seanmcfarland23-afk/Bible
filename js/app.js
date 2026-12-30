@@ -443,8 +443,8 @@ function speakQueue(items,label,engine){
   SP.engine=engine;SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
 function speakNext(){
   if(!SP.on)return;
-  if(SP.i>=SP.q.length){stopSpeech();return}
   if(SP.sleepAt&&Date.now()>=SP.sleepAt){stopSpeech();toast("Sleep timer ended playback.");return}
+  if(SP.i>=SP.q.length){if(S.settings.keepReading&&SP.src)continueNextChapter();else stopSpeech();return}
   var it=SP.q[SP.i];
   document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});
   (it.ks||(it.k?[it.k]:[])).forEach(function(k,j){var el=document.querySelector('[data-v="'+k+'"]');if(el){el.classList.add("speaking");if(!j){if(HOOKS.follow)HOOKS.follow(el);else el.scrollIntoView({block:"center",behavior:"smooth"})}}});
@@ -461,6 +461,23 @@ function speakNext(){
 function pauseSpeech(){if(!SP.on)return;
   if(SP.engine==="offline"){SP.paused=!SP.paused;if(SP.paused)OfflineVoice.pause();else OfflineVoice.resume();updatePlayer();return}
   if(SP.paused){SP.paused=false;speakNext()}else{SP.paused=true;SP.cur=null;synth.cancel()}updatePlayer()}
+// "Keep reading": when the passage ends, go on into the next chapter (and the next
+// book), for listening at night. Works with the sleep timer, which still stops it.
+function keepReadingButton(){var on=!!S.settings.keepReading;
+  var b=h("button",{class:"keep"+(on?" on":""),"aria-label":"Keep reading into the next chapter","aria-pressed":String(on),title:"Keep reading into the next chapter",text:"∞"});
+  b.onclick=function(){S.settings.keepReading=!S.settings.keepReading;save();document.querySelectorAll(".player .keep").forEach(function(x){x.classList.toggle("on",S.settings.keepReading);x.setAttribute("aria-pressed",String(S.settings.keepReading))});
+    toast(S.settings.keepReading?"Keep reading is on: it will carry on into the next chapter.":"Keep reading is off: it stops at the end of this passage.")};return b}
+// When the text being followed is on screen in the scroll reader, move it along too.
+function followChapter(b,c){if(/^#\/(read|bible)\//.test(location.hash)){readerState={canon:b,ch:c,reading:null,ch2:c};go("#/bible/"+b+"/"+c)}}
+function continueNextChapter(){var n=nextCh(SP.src.canon,SP.src.ch);if(!n){stopSpeech();toast("You've reached the end of Revelation.");return}
+  var tr=trAvail(SP.src.tr,n[0])?SP.src.tr:"BSB";
+  chapterVerses(tr,n[0],n[1]).then(function(vs){if(!SP.on)return;if(!vs)throw new Error("missing");
+    var q=[{t:CANON[n[0]-1]+", chapter "+n[1]+".",pos:CANON[n[0]-1]+" "+n[1]}];vs.forEach(function(v){if(v.t)q.push({t:spoken(v.t),k:vkey(n[0],n[1],v.n),pos:CANON[n[0]-1]+" "+n[1]+":"+v.n})});
+    if(SP.engine==="offline")q=offlineQueue(q);
+    SP.q=SP.q.concat(q);SP.src={canon:n[0],ch:n[1],tr:tr};SP.label=CANON[n[0]-1]+" "+n[1]+" · "+TRMAP[tr].short;
+    var lab=SP.bar&&SP.bar.querySelector(".lab");if(lab)lab.textContent=SP.label;
+    followChapter(n[0],n[1]);setTimeout(speakNext,followChapter&&/^#\/bible\//.test(location.hash)?700:60)})
+    .catch(function(){stopSpeech();toast("The next chapter isn't saved on this phone yet.",4000)})}
 function stopSpeech(){SP.on=false;SP.paused=false;SP.cur=null;SP.warned=false;if(window.OfflineVoice)OfflineVoice.stop();if(synth)synth.cancel();clearTimeout(SP.sleepT);SP.sleepAt=0;document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});hidePlayer()}
 function skip(n){if(!SP.on)return;SP.i=Math.max(0,Math.min(SP.q.length-1,SP.i+n));SP.paused=false;SP.cur=null;if(SP.engine==="offline")OfflineVoice.stop();else synth.cancel();setTimeout(speakNext,60)}
 function showPlayer(){if(SP.bar)SP.bar.remove();
@@ -473,6 +490,7 @@ function showPlayer(){if(SP.bar)SP.bar.remove();
     h("button",{class:"pp","aria-label":"Play or pause",onclick:pauseSpeech,text:"❚❚"}),
     h("button",{"aria-label":"Forward",onclick:function(){skip(1)},text:"››"}),
     h("div",{class:"t"},h("span",{class:"lab",text:SP.label}),h("small",{class:"pos"})),rate,sleep,
+    keepReadingButton(),
     h("button",{"aria-label":"Stop",onclick:stopSpeech,text:"✕"}));
   document.body.appendChild(SP.bar);document.body.classList.add("playing")}
 function updatePlayer(){if(!SP.bar)return;$(".pp",SP.bar).textContent=SP.paused?"▶":"❚❚";var it=SP.q[SP.i];$(".pos",SP.bar).textContent=(it&&it.pos?it.pos+" · ":"")+(SP.i+1)+" of "+SP.q.length+(SP.sleepAt?" · sleep "+new Date(SP.sleepAt).toLocaleTimeString([], {hour:"numeric",minute:"2-digit"}):"")}
@@ -482,7 +500,7 @@ function listenFrom(startKey){
   Promise.all(chs.map(function(c){return chapterVerses(tr,st.canon,c)})).then(function(all){
     var q=[];all.forEach(function(vs,i){if(!vs)return;q.push({t:CANON[st.canon-1]+", chapter "+chs[i]+".",pos:CANON[st.canon-1]+" "+chs[i]});vs.forEach(function(v){if(v.t)q.push({t:spoken(v.t),k:vkey(st.canon,chs[i],v.n),pos:CANON[st.canon-1]+" "+chs[i]+":"+v.n})})});
     var start=0;if(startKey){start=q.findIndex(function(x){return x.k===startKey});if(start<0)start=0}
-    speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);if(startKey){start=SP.q.findIndex(function(x){return x.k===startKey||(x.ks&&x.ks.indexOf(startKey)>=0)});if(start<0)start=0}SP.i=start;if(start){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
+    speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);SP.src={canon:st.canon,ch:st.ch2,tr:tr};if(startKey){start=SP.q.findIndex(function(x){return x.k===startKey||(x.ks&&x.ks.indexOf(startKey)>=0)});if(start<0)start=0}SP.i=start;if(start){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
   }).catch(function(){toast("That text isn't saved offline yet.")})}
 // iPhone only lets speech start during a tap. Speak a silent word right away so the
 // real reading, which starts after the passage loads, is allowed to follow.
@@ -738,7 +756,7 @@ window.BibleApp={CANON:CANON,CHAPTERS:CHAPTERS,h:h,add:add,go:go,toast:toast,ope
   // added for feature modules
   hooks:HOOKS,render:function(){render()},plan:function(){return PLAN},translations:function(){return TRS},derive:derive,laDate:laDate,icon:icon,fmt:fmt,short:short,
   verseSheet:verseSheet,verseEl:verseEl,vkey:vkey,prevCh:prevCh,nextCh:nextCh,markComplete:markComplete,undo:undo,getComm:getComm,commentaryView:commentaryView,
-  listenChoice:listenChoice,listenFrom:listenFrom,setReader:function(o){readerState=Object.assign({},o)},stopSpeech:stopSpeech,primeSpeech:primeSpeech,copyText:copyText,ACCENT:ACCENT,HLC:HLC,applyFont:applyFont,
+  listenChoice:listenChoice,keepReadingButton:keepReadingButton,followChapter:followChapter,listenFrom:listenFrom,setReader:function(o){readerState=Object.assign({},o)},stopSpeech:stopSpeech,primeSpeech:primeSpeech,copyText:copyText,ACCENT:ACCENT,HLC:HLC,applyFont:applyFont,
   hero:hero,gauges:gauges,showCommentary:showCommentary,backupNudge:backupNudge,liveStreak:liveStreak,nice:nice,addDays:addDays,commIndex:function(){return COMM_INDEX},loadCommIndex:loadCommIndex,exportBackup:exportBackup};
 document.addEventListener("DOMContentLoaded",boot);
 })();
