@@ -1,7 +1,7 @@
 /* Offline support. Shell: cache-first with background refresh. Bible text: cache-first.
    Commentary: handled by the page (network first, kept for offline). */
-var SHELL="shell-v14";
-var FILES=["./","index.html","css/app.css?v=14","js/app.js?v=14","js/art.js?v=14","js/scene.js?v=14","js/study.js?v=14","js/audio.js?v=14","js/voice-lexicon.js?v=14","js/voice-text.js?v=14","js/voice.js?v=14","js/extras.js?v=14","js/pager.js?v=14","js/appearance.js?v=14","css/extras.css?v=14","css/pager.css?v=14","css/appearance.css?v=14","data/plan.json","data/translations.json","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png"];
+var SHELL="shell-v15";
+var FILES=["./","index.html","css/app.css?v=15","js/app.js?v=15","js/art.js?v=15","js/scene.js?v=15","js/study.js?v=15","js/audio.js?v=15","js/voice-lexicon.js?v=15","js/voice-text.js?v=15","js/voice.js?v=15","js/extras.js?v=15","js/pager.js?v=15","js/appearance.js?v=15","css/extras.css?v=15","css/pager.css?v=15","css/appearance.css?v=15","data/plan.json","data/translations.json","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(SHELL).then(function(c){return c.addAll(FILES)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return /^shell-/.test(k)&&k!==SHELL}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener("fetch",function(e){

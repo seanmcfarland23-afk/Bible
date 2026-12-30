@@ -157,7 +157,7 @@ function render(){
   if(route==="past")return renderPast();
   if(route==="notes")return parts[1]!=null&&parts[1]!==""?renderReadingNotes(Number(parts[1])):renderNotes();
   if(route==="journal")return renderJournal();
-  if(route==="search")return renderSearch(q.get("q")||"");
+  if(route==="search")return renderSearch(q.get("q")||"",q.get("tr")||"");
   if(route==="more")return renderMore();
   if(route==="word"||route==="comm"||route==="xref")return window.Study?window.Study.render(route,parts,app):renderStudyMissing();
   if(HOOKS.routes[route])return HOOKS.routes[route](parts,q,app);
@@ -562,17 +562,21 @@ function renderJournal(){
   ids.forEach(function(i){var j=S.journal[i],r=reading(i);add(app,h("div",{class:"card"},h("div",{class:"row",style:"justify-content:space-between"},h("a",{href:"#/notes/"+i,text:r.ref}),h("span",{class:"sub",text:j.date?nice(j.date):""})),j.q?h("div",{style:"color:var(--pale)",text:j.q}):null,h("div",{style:"white-space:pre-wrap",text:j.a})))})}
 
 // ---------- Search ----------
-function renderSearch(q0){
+function renderSearch(q0,tr0){
   var inp=h("input",{type:"search",placeholder:"Search Scripture, commentary and your notes",value:q0,enterkeyhint:"search"});
   var scope=h("select",{class:"f",style:"width:auto"},h("option",{value:"all",text:"Everything"}),h("option",{value:"bible",text:"Scripture"}),h("option",{value:"comm",text:"Commentary"}),h("option",{value:"mine",text:"My notes"}));
   var out=h("div",{style:"display:flex;flex-direction:column;gap:14px"});
-  add(app,h("div",{style:"margin-top:16px;display:flex;flex-direction:column;gap:10px"},h("h2",{text:"Search"}),inp,h("div",{class:"row"},scope,h("span",{class:"note",text:"Scripture search uses "+TRMAP[S.settings.tr].short+"."}))),out);
-  function run(){var q=inp.value.trim();history.replaceState(null,"","#/search?q="+encodeURIComponent(q));out.textContent="";if(q.length<2)return;doSearch(q,scope.value,out)}
+  // Which Bible to search: any single translation, or all of them.
+  var trSel=h("select",{class:"f",style:"width:auto","aria-label":"Translation to search"},TRS.map(function(t){return h("option",{value:t.code,text:t.short})}),h("option",{value:"ALL",text:"All translations"}));
+  trSel.value=tr0&&(tr0==="ALL"||TRMAP[tr0])?tr0:(S.settings.searchTr&&(S.settings.searchTr==="ALL"||TRMAP[S.settings.searchTr])?S.settings.searchTr:S.settings.tr);
+  add(app,h("div",{style:"margin-top:16px;display:flex;flex-direction:column;gap:10px"},h("h2",{text:"Search"}),inp,h("div",{class:"row"},scope,h("label",{class:"note",style:"display:flex;align-items:center;gap:6px"},"Bible:",trSel))),out);
+  function run(){var q=inp.value.trim();history.replaceState(null,"","#/search?q="+encodeURIComponent(q)+(trSel.value!==S.settings.tr?"&tr="+trSel.value:""));out.textContent="";if(q.length<2)return;doSearch(q,scope.value,out,trSel.value)}
   inp.addEventListener("keydown",function(e){if(e.key==="Enter"){inp.blur();run()}});scope.onchange=run;
+  trSel.onchange=function(){S.settings.searchTr=trSel.value;save();run()};
   if(window.Study&&window.Study.searchScopes)window.Study.searchScopes(scope);
   if(q0)run();else setTimeout(function(){inp.focus()},50)}
 function hiText(t,re){var frag=document.createDocumentFragment(),last=0;t.replace(re,function(m,off){frag.appendChild(document.createTextNode(t.slice(last,off)));frag.appendChild(h("mark",{text:m}));last=off+m.length;return m});frag.appendChild(document.createTextNode(t.slice(last)));return frag}
-function doSearch(q,scope,out){
+function doSearch(q,scope,out,trPick){
   var re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");
   function sec(title){var list=h("div",{class:"list"}),c=h("span",{class:"pill gold",text:"…"});out.appendChild(h("div",{},h("div",{class:"row",style:"margin-bottom:6px"},h("h3",{class:"lbl",text:title}),c),list));return {list:list,count:c}}
   if(scope==="all"||scope==="mine"){var m=sec("My notes and journal"),n=0;
@@ -586,12 +590,18 @@ function doSearch(q,scope,out){
         var t=tmp.textContent;var mm=t.search(re);re.lastIndex=0;if(mm>=0){cn++;var snip=t.slice(Math.max(0,mm-80),mm+120);cm.list.appendChild(h("a",{href:"#/c/"+i,style:"flex-direction:column"},h("strong",{text:reading(Number(i)).ref}),h("div",{class:"m"},hiText("…"+snip+"…",re))))}}).catch(function(){})}))})
       .then(function(){cm.count.textContent=cn;if(!cn)cm.list.appendChild(h("div",{class:"it note",text:"No matches"}))})}
   if(window.Study&&window.Study.search)window.Study.search(q,scope,re,sec);
-  if(scope==="all"||scope==="bible"){var bm=sec("Scripture · "+TRMAP[S.settings.tr].short),bn=0,cap=300,tr=S.settings.tr;
-    var books=[];for(var b=1;b<=66;b++)if(trAvail(tr,b))books.push(b);
-    var order=books.filter(function(b){return b>=40}).concat(books.filter(function(b){return b<40}));
-    (function next(i){if(i>=order.length){bm.count.textContent=bn>=cap?cap+"+":bn;if(!bn)bm.list.appendChild(h("div",{class:"it note",text:"No matches"}));return}
-      var bk=order[i];getBook(tr,bk).then(function(B){B.forEach(function(ch,ci){ch.forEach(function(t,vi){if(bn<cap&&t&&re.test(t)){re.lastIndex=0;bn++;bm.list.appendChild(h("a",{href:"#/bible/"+bk+"/"+(ci+1)+"/"+(vi+1),style:"flex-direction:column"},h("strong",{text:CANON[bk-1]+" "+(ci+1)+":"+(vi+1)}),h("div",{class:"m"},hiText(t,re))))}re.lastIndex=0})});bm.count.textContent=bn+"…"})
-        .catch(function(){}).then(function(){if(bn<cap)next(i+1);else next(order.length)})})(0)}}
+  if(scope==="all"||scope==="bible"){
+    var trs=trPick==="ALL"?TRS.map(function(t){return t.code}):[trPick&&TRMAP[trPick]?trPick:S.settings.tr];
+    var cap=trs.length>1?100:300,missing=0;
+    // Search one translation after another so results appear as they are found.
+    (function nextTr(ti){if(ti>=trs.length){if(missing)out.appendChild(h("p",{class:"note",text:"Some books weren't searched because they aren't saved on this phone. Download translations under More › Offline library to search them offline."}));return}
+      var tr=trs[ti],bm=sec("Scripture · "+TRMAP[tr].short),bn=0;
+      var books=[];for(var b=1;b<=66;b++)if(trAvail(tr,b))books.push(b);
+      var order=books.filter(function(b){return b>=40}).concat(books.filter(function(b){return b<40}));
+      (function next(i){if(i>=order.length){bm.count.textContent=bn>=cap?cap+"+":bn;if(!bn)bm.list.appendChild(h("div",{class:"it note",text:"No matches"}));nextTr(ti+1);return}
+        var bk=order[i];getBook(tr,bk).then(function(B){B.forEach(function(ch,ci){ch.forEach(function(t,vi){if(bn<cap&&t&&re.test(t)){re.lastIndex=0;bn++;
+          bm.list.appendChild(h("a",{href:"#/bible/"+bk+"/"+(ci+1)+"/"+(vi+1),style:"flex-direction:column",onclick:function(){if(S.settings.tr!==tr){S.settings.tr=tr;save()}}},h("strong",{text:CANON[bk-1]+" "+(ci+1)+":"+(vi+1)+(trs.length>1?" · "+TRMAP[tr].short:"")}),h("div",{class:"m"},hiText(t,re))))}re.lastIndex=0})});bm.count.textContent=bn+"…"})
+          .catch(function(){missing++}).then(function(){if(bn<cap)next(i+1);else next(order.length)})})(0)})(0)}}
 
 // ---------- More: settings, offline, backup ----------
 function offlineVoiceSection(){
