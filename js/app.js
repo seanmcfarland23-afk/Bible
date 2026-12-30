@@ -168,7 +168,7 @@ function renderStudyMissing(){add(app,h("div",{class:"card"},h("h2",{text:"Study
 function hero(cur,eyebrow){
   var cv=h("canvas",{"aria-hidden":"true"});
   var el=h("header",{class:"hero"},cv,h("div",{class:"scrim"}),h("div",{class:"txt"},h("div",{class:"eyebrow",text:eyebrow}),h("h1",{text:cur?cur.book:"The whole Bible, read"}),h("div",{class:"tag",text:cur?cur.tagline:"Genesis to Revelation, one book at a time"})));
-  setTimeout(function(){window.Scene&&Scene.attach(cv,cur?cur.motif:"throne")},0);return el}
+  setTimeout(function(){window.Scene&&Scene.attach(cv,cur?cur.motif:"throne",cur?{book:cur.book,bookNo:cur.bookNo}:{book:"Revelation"})},0);return el}
 
 function renderToday(){
   if(!S.progress){renderSetup("");return}
@@ -212,7 +212,7 @@ function showCommentary(box,idx,isToday){
   box.textContent="";
   var r=reading(idx);
   var load=COMM_INDEX?Promise.resolve(COMM_INDEX):loadCommIndex();
-  box.appendChild(h("div",{class:"note",text:"Loading commentary…"}));
+  box.appendChild(h("div",{class:"skel page-skel",role:"status","aria-label":"Loading commentary",html:"<i></i><i></i><i></i><i class=s></i><b></b><i></i><i></i><i class=s></i>"}));
   load.then(function(){return getComm(idx)}).then(function(C){box.textContent="";box.appendChild(commentaryView(C,r))}).catch(function(){
     box.textContent="";
     box.appendChild(h("div",{class:"card"},h("h3",{text:"Commentary"}),h("p",{class:"note",text:navigator.onLine?
@@ -248,8 +248,9 @@ function saveJournal(idx,q,a){a=(a||"").trim();if(!a){delete S.journal[idx]}else
 
 function gauges(st,c,p){
   var g=h("section",{class:"gauges","aria-label":"Progress"});
-  g.appendChild(h("div",{class:"g"},h("div",{class:"lbl",text:"Whole Bible by word count"}),h("div",{class:"big num",text:st.pctWords.toFixed(1)+"%"}),
-    h("div",{class:"bar"},h("i",{style:"width:"+Math.max(st.wordsRead?1.5:0,st.pctWords)+"%"})),h("div",{class:"det num",text:fmt(st.wordsRead)+" of about "+fmt(st.totalWords)+" words · "+st.sectionsDone+" of "+st.totalSections+" readings"})));
+  var wtx=[h("div",{class:"lbl",text:"Whole Bible by word count"}),h("div",{class:"big num",text:st.pctWords.toFixed(1)+"%"}),
+    window.Art?null:h("div",{class:"bar"},h("i",{style:"width:"+Math.max(st.wordsRead?1.5:0,st.pctWords)+"%"})),h("div",{class:"det num",text:fmt(st.wordsRead)+" of about "+fmt(st.totalWords)+" words · "+st.sectionsDone+" of "+st.totalSections+" readings"})];
+  g.appendChild(window.Art?h("div",{class:"g whole"},h("div",{class:"ring",html:Art.ring(st.pctWords,st.pctWords.toFixed(1)+" percent of the Bible read")}),h("div",{class:"wtxt"},wtx)):h("div",{class:"g"},wtx));
   var sqNT=h("div",{class:"sq"}),sqOT=h("div",{class:"sq"});
   PLAN.books.forEach(function(b,i){var done=st.sectionsDone>=b.first+b.n,isC=c&&c.bookNo===i+1;(b.tst==="NT"?sqNT:sqOT).appendChild(h("i",{class:done?"d":isC?"c":"",title:b.name}))});
   g.appendChild(h("div",{class:"g"},h("div",{class:"lbl",text:"Books completed"}),h("div",{class:"big num"},String(st.booksDone),h("small",{text:"of 66"})),
@@ -286,7 +287,7 @@ function renderSetup(arg){
   PLAN.books.forEach(function(b){var og=h("optgroup",{label:b.name});for(var i=b.first;i<b.first+b.n;i++)og.appendChild(h("option",{value:i,text:(i+1)+". "+PLAN.sections[i].ref+" – "+PLAN.sections[i].t}));sel.appendChild(og)});
   sel.value=String(idx);
   var stI=h("input",{type:"number",min:"0",value:String(streak)}),dI=h("input",{type:"date",value:last});
-  add(app,h("section",{class:"card"},h("h2",{text:"Where are you in the plan?"}),
+  add(app,h("section",{class:"card welcome"},window.Art?h("div",{class:"ornament",html:Art.ornament("lamp")}):null,h("h2",{text:"Where are you in the plan?"}),
     h("p",{class:"note",text:"Your progress, notes and journal are kept only on this phone. Choose the reading you are on now (the next one to read)."}),
     h("label",{class:"f"},"Current reading",sel),h("label",{class:"f"},"Current streak (days)",stI),h("label",{class:"f"},"Date you last completed a reading (optional)",dI),
     h("div",{class:"row"},h("button",{class:"btn gold",onclick:function(){
@@ -335,7 +336,7 @@ function renderReader(o){
   if(rIdx!=null){if(rIdx>0)nav.appendChild(h("a",{class:"btn small plain",href:"#/read/"+(rIdx-1),text:"‹ "+PLAN.sections[rIdx-1].ref}));nav.appendChild(h("span"));if(rIdx<515)nav.appendChild(h("a",{class:"btn small plain",href:"#/read/"+(rIdx+1),text:PLAN.sections[rIdx+1].ref+" ›"}))}
   else{nav.appendChild(prev?h("a",{class:"btn small plain",href:"#/bible/"+prev[0]+"/"+prev[1],text:"‹ "+CANON[prev[0]-1]+" "+prev[1]}):h("span"));nav.appendChild(next?h("a",{class:"btn small plain",href:"#/bible/"+next[0]+"/"+next[1],text:CANON[next[0]-1]+" "+next[1]+" ›"}):h("span"))}
   if(rIdx!=null&&S.progress&&S.progress.idx===rIdx)add(app,h("div",{class:"row",style:"justify-content:center;margin-top:8px"},h("button",{class:"btn gold",onclick:function(){markComplete();go("#/today")},text:"Mark complete"})));
-  body.appendChild(h("div",{class:"note",text:"Loading "+TRMAP[tr].name+"…"}));
+  body.appendChild(h("div",{class:"skel",role:"status","aria-label":"Loading "+TRMAP[tr].name,html:"<b></b><i></i><i></i><i></i><i class=s></i><i></i><i></i><i class=s></i>"}));
   var chs=[];for(var k=ch1;k<=ch2;k++)chs.push(k);
   var codes=[tr].concat(cmp);
   Promise.all(chs.map(function(chn){return Promise.all(codes.map(function(code){return chapterVerses(code,canon,chn).catch(function(){return "offline"})}))})).then(function(all){
@@ -500,7 +501,7 @@ function renderPast(){
   add(app,h("h2",{style:"margin-top:16px",text:"Past readings"}));
   var log=(S.progress&&S.progress.log||[]).slice().reverse();
   var ix=COMM_INDEX&&COMM_INDEX.readings||{};
-  if(!log.length)add(app,h("p",{class:"note",text:"Readings you complete will be listed here."}));
+  if(!log.length)add(app,window.Art?Art.empty("book","No readings yet","Readings you complete will be listed here."):h("p",{class:"note",text:"Readings you complete will be listed here."}));
   else add(app,h("div",{class:"list"},log.map(function(l){var r=reading(l.idx);return h("a",{href:"#/c/"+l.idx},h("span",{},r.ref,h("div",{class:"m",text:r.title+(ix[l.idx]?"":" · no commentary")})),h("span",{class:"r",text:l.date?short(l.date):""}))})));
   var ahead=Object.keys(ix).map(Number).filter(function(i){return !S.progress||i>=S.progress.idx}).sort(function(a,b){return a-b});
   if(ahead.length){add(app,h("h3",{class:"lbl",style:"margin-top:8px",text:"Ready ahead"}));add(app,h("div",{class:"list"},ahead.map(function(i){var r=reading(i);return h("a",{href:"#/c/"+i},h("span",{},r.ref,h("div",{class:"m",text:r.title})),h("span",{class:"r",text:"Reading "+(i+1)}))})))}}
@@ -548,7 +549,7 @@ function renderReadingNotes(idx){
 function renderJournal(){
   add(app,h("div",{class:"row",style:"justify-content:space-between;margin-top:16px"},h("h2",{text:"Journal"}),h("a",{class:"btn small plain",href:"#/notes",text:"Notes"})));
   var ids=Object.keys(S.journal).map(Number).sort(function(a,b){return b-a});
-  if(!ids.length){add(app,h("p",{class:"note",text:"Each day's commentary ends with a “Carry this today” question. Your answers collect here."}));return}
+  if(!ids.length){add(app,window.Art?Art.empty("lamp","Your journal is empty","Each day's commentary ends with a “Carry this today” question. Your answers collect here."):h("p",{class:"note",text:"Each day's commentary ends with a “Carry this today” question. Your answers collect here."}));return}
   ids.forEach(function(i){var j=S.journal[i],r=reading(i);add(app,h("div",{class:"card"},h("div",{class:"row",style:"justify-content:space-between"},h("a",{href:"#/notes/"+i,text:r.ref}),h("span",{class:"sub",text:j.date?nice(j.date):""})),j.q?h("div",{style:"color:var(--pale)",text:j.q}):null,h("div",{style:"white-space:pre-wrap",text:j.a})))})}
 
 // ---------- Search ----------
