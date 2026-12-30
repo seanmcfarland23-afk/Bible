@@ -1,0 +1,24 @@
+/* Extras: share-as-image sheet, Journey page, Bible map, Highlights. Uses the palette variables only. */
+.xs-ic{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.xs-ic.sm{width:16px;height:16px}
+
+/* Share sheet */
+.xs-prev{align-self:center;width:min(100%,calc(44vh * 1080 / 1350));aspect-ratio:1080/1350;border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.45);border:1px solid var(--line);flex:0 0 auto}
+.xs-prev.sq{width:min(100%,44vh);aspect-ratio:1}
+.xs-cv{display:block;width:100%;height:100%}
+.xs-ctl{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.xs-ctl.two{flex-wrap:wrap}
+.xs-stepper{display:flex;align-items:center;gap:8px}
+.xs-step{width:40px;height:40px;border-radius:20px;border:1px solid var(--line);background:var(--deep);color:var(--pale);font-size:22px;line-height:1;cursor:pointer}
+.xs-step[disabled]{opacity:.35}
+.xs-range{min-width:112px;text-align:center;font-size:15px;color:var(--ivory)}
+.xs-designs,.xs-ctl,.xs-note{flex:0 0 auto}
+.xs-designs{display:flex;gap:10px;overflow-x:auto;padding:6px 6px 4px;margin:0 -6px;scrollbar-width:none}
+.xs-designs::-webkit-scrollbar{display:none}
+.xs-d{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:5px;background:none;border:0;color:var(--mute);font-size:12px;cursor:pointer;padding:0;min-width:58px}
+.xs-d i{display:block;width:50px;height:62px;border-radius:8px;border:2px solid var(--line)}
+.xs-d.on{color:var(--pale)}.xs-d.on i{border-color:var(--gold);box-shadow:0 0 0 2px var(--deep),0 0 0 4px var(--gold)}
+.xs-seg{display:inline-flex;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--deep)}
+.xs-seg button{border:0;background:none;color:var(--mute);padding:10px 14px;font-size:14px;min-height:40px;cursor:pointer}
+.xs-seg button.on{background:var(--gold);color:#1a1405;font-weight:bold}
+.xs-note{margin:0}
