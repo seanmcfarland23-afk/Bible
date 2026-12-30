@@ -162,3 +162,14 @@ body.pager-open .player{bottom:0;padding-bottom:calc(8px + var(--safe-b,0px));z-
   .pg-hint,.pg-hint2{display:none}
   .pg-actions{margin:4px 0}
 }
+
+/* Light page colours (Sepia, Paper, Sage): the iPhone status bar text is always white,
+   so give it the theme's strip; show the cover scene as an arched window, not a fade. */
+html.look-light .pager::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--safe-t,0px);background:var(--r-bar,transparent);z-index:4;pointer-events:none}
+html.look-light .pg-cover{background:radial-gradient(110% 60% at 50% 30%,var(--acc-soft,rgba(201,162,74,.14)) 0%,transparent 70%),linear-gradient(180deg,var(--r-card,#ede1c4) 0%,var(--r-bg,#f6eedb) 55%)}
+html.look-light .pg-cover .pg-art{left:50%;right:auto;width:min(78%,420px);transform:translateX(-50%);top:calc(var(--safe-t,0px) + 54px);height:46%;
+  -webkit-mask-image:none;mask-image:none;border-radius:999px 999px 18px 18px;border:3px solid var(--r-card,#ede1c4);
+  box-shadow:0 0 0 1px var(--r-line,#d9c7a0),0 18px 40px rgba(60,40,10,.22)}
+html.look-light .pg-cover .pg-fade{background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(0,0,0,.18) 100%)}
+html.look-light .pg-cover .pg-chn{background:linear-gradient(180deg,var(--r-fg,#45341f) 40%,var(--acc) 140%);-webkit-background-clip:text;background-clip:text}
+@media (max-height:520px){html.look-light .pg-cover .pg-art{display:none}}
