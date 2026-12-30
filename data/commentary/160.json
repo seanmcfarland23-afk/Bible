@@ -1,0 +1,48 @@
+{
+"v": 1,
+"idx": 160,
+"ref": "Exodus 17–18",
+"title": "Water, Amalek, Jethro",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Twice in these chapters Moses comes to the end of his strength. Once his arms give out on a hilltop and two men have to hold them up. Once his father-in-law watches him work a full day and tells him flatly that he will wear himself out. The man who faced down Pharaoh needs a rock to sit on and a better system. Exodus tells us so without embarrassment.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Israel has been fed with manna and has begun to learn the rhythm of daily bread and Sabbath rest. Sinai is close now. Three scenes fill the last stretch of road: a crisis over water, a first battle, and a family visit that changes how Israel is governed.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p><b>Water</b> (17:1–7). At Rephidim there is nothing to drink, and the complaint sharpens into something like a lawsuit. The people “contend” with Moses and are close to stoning him. Behind the demand is a question the narrator saves for the last line: is the LORD among us or not (<a href=\"#/bible/2/17/7\">17:7</a>)? After the plagues, the sea and a month of manna, they ask it still. God’s answer is remarkable. He tells Moses to take the staff that struck the Nile, and says that He Himself will stand on the rock in front of him. Moses strikes, and water comes out. The staff of judgment falls where God is standing, and the people drink.</p><p><b>Amalek</b> (17:8–16). A desert tribe attacks. Joshua appears here for the first time, without introduction, leading the fighters. Moses goes up the hill with the staff. While his hands are raised Israel gains, and when they drop Israel loses. Aaron and Hur seat him on a stone and hold his arms until sunset. <a href=\"#/comm/MHC/2/17/12\">Matthew Henry on 17:12</a> observes that we are not told Joshua’s hands grew heavy with fighting, but Moses’ did with praying. The victory is recorded in writing, the first time the Bible mentions anyone writing anything (17:14), and Moses builds an altar named “The LORD is my banner”.</p><p><b>Jethro</b> (18:1–27). The priest of Midian arrives with Zipporah and the two boys. Moses tells him everything. Jethro rejoices, blesses the LORD, and declares Him greater than all gods (18:10–11). He offers sacrifice, and the elders of Israel eat with him before God. Pharaoh met the same evidence with a hard heart. This foreigner meets it with worship.</p><p>Next day Jethro watches Moses judge cases from morning to night and tells him it is not good (18:17). His plan is simple. Moses should teach the law and take the hard cases, and trustworthy men who fear God and hate bribes should handle the rest, in ranks of thousands, hundreds, fifties and tens. Moses listens and does it.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The place names are a verdict. <a href=\"#/word/H4532\">Massah</a> means testing and <a href=\"#/word/H4809\">Meribah</a> means quarrel. Psalm 95 and Hebrews 3 will use them as a warning to later generations. Amalek was a nomadic people of the southern desert, descended from Esau (Genesis 36:12). Deuteronomy 25:17–18 adds that they picked off the weak and weary at the rear of the column, which explains the severity of 17:14.</p><p>When Aaron and Hur support Moses’ hands, the text says his hands were <a href=\"#/word/H530\">emunah</a>: steadiness, firmness. It is the usual Old Testament word for faithfulness, and this is its first appearance. Faithfulness in Hebrew starts as a physical idea: something that holds and does not give way.</p><p>Chapter 18 may be placed by theme. Israel is already camped at the mountain of God (18:5), which the itinerary reaches only in 19:1–2, and Deuteronomy 1:9–18 sets the appointing of judges at the time Israel left Horeb. Many readers since the medieval rabbis have thought the visit happened a little later and is told here to set a friendly foreigner beside a hostile one.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Paul says the rock that gave Israel drink was Christ (1 Corinthians 10:4). In the scene itself God stands on the rock and the rod falls there, and life flows out for people who had just put Him on trial. At the feast in Jerusalem Jesus cries out that anyone who thirsts should come to Him and drink (John 7:37–38). The commander’s name is <a href=\"#/word/H3091\">Yehoshua</a>, “the LORD saves”, which in Greek becomes <i>Iesous</i>, Jesus. Early Christian writers such as Justin Martyr saw the cross in Moses’ outstretched arms. The New Testament does not say so, but it does show us an intercessor whose hands never tire (Hebrews 7:25).</p>"
+}
+],
+"carry": {
+"quote": "Is the LORD among us or not?",
+"ref": "Exodus 17:7 (BSB)",
+"question": "Moses accepted help with his arms and correction about his work; whose help or advice am I too proud to take?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "Massah (H4532) means testing or temptation; Meribah (H4809) means strife or contention", "source": "words 2 17:7; lexicon H4532, H4809", "result": "ok"},
+{"claim": "17:12: Moses’ hands were emunah (H530): firmness, steadiness, fidelity", "source": "words 2 17:12; lexicon H530", "result": "ok"},
+{"claim": "Joshua is Yehoshua (H3091), ‘the LORD is salvation’, first mentioned at Exodus 17:9", "source": "words 2 17:9; lexicon H3091", "result": "ok"},
+{"claim": "17:6: God says He will be standing (omed) on the rock (tsur); 17:14: ‘write this in the book’", "source": "words 2 17:6, 17:14", "result": "ok"},
+{"claim": "17:15: the altar’s name uses nes (H5251), a standard or banner", "source": "words 2 17:15; lexicon H5251", "result": "ok"},
+{"claim": "Matthew Henry: ‘We do not find that Joshua’s hands were heavy in fighting, but Moses’s hands were heavy in praying’; he also cites 1 Corinthians 10:4 and John 7:38 on the rock", "source": "MHC 2 17:8-16, 17:1-7", "result": "ok"},
+{"claim": "1 Corinthians 10:4 and John 7:37–38 are cross-references for 17:6; Hebrews 3:8–9 for 17:7", "source": "xref 2 17:6, 17:7", "result": "ok"},
+{"claim": "Emunah (H530) in 17:12 and the verb ‘write’ (katav, H3789) in 17:14 are each the first occurrence in Genesis–Exodus", "source": "scan of words 1 and words 2", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 17:7", "result": "ok"},
+{"claim": "Amalek’s descent (Genesis 36:12) and Deuteronomy 25:17–18; the placing of chapter 18 and Deuteronomy 1:9–18; Justin Martyr on Moses’ arms; Iesous as the Greek form of Yehoshua – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
