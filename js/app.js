@@ -708,6 +708,8 @@ function exportBackup(){
   if(file&&navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:name}).then(done,function(e){if(e&&e.name!=="AbortError")fallback()})}
   else fallback();
   function fallback(){var a=h("a",{href:URL.createObjectURL(new Blob([json],{type:"application/json"})),download:name});document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},2000);done()}}
+// Translation codes from storage or a backup must exist in this version (the reader and search look them up).
+function sanitizeSettings(){var st=S.settings;if(!TRMAP[st.tr])st.tr="BSB";st.cmp=Array.isArray(st.cmp)?st.cmp.filter(function(c){return TRMAP[c]}):[]}
 function importBackup(){
   var inp=h("input",{type:"file",accept:"application/json,.json",style:"display:none"});document.body.appendChild(inp);
   inp.onchange=function(){var f=inp.files[0];inp.remove();if(!f)return;f.text().then(function(t){var x=JSON.parse(t);if(!x||x.app!=="bible-reading"||!x.data)throw new Error("not a backup");
@@ -715,7 +717,7 @@ function importBackup(){
     var how=confirm("Restore this backup from "+new Date(x.exported).toLocaleString()+"?\n\n"+cnt+(d.progress?", on reading "+(d.progress.idx+1):"")+".\n\nOK replaces what's on this phone. Cancel to merge instead (keeps both; your current progress stays).");
     if(how){S.progress=d.progress||S.progress;S.hl=d.hl||{};S.notes=d.notes||{};S.rnotes=d.rnotes||{};S.journal=d.journal||{};if(d.settings)S.settings=Object.assign(S.settings,d.settings)}
     else{["hl","notes","rnotes","journal"].forEach(function(k){S[k]=Object.assign({},d[k]||{},S[k])});if(!S.progress)S.progress=d.progress}
-    save();applyFont();if(window.Appearance)Appearance.apply();toast("Backup restored.");history.replaceState(null,"","#/today");render()}).catch(function(){toast("That file isn't a backup from this app.",4000)})};
+    sanitizeSettings();save();applyFont();if(window.Appearance)Appearance.apply();toast("Backup restored.");history.replaceState(null,"","#/today");render()}).catch(function(){toast("That file isn't a backup from this app.",4000)})};
   inp.click()}
 
 // ---------- Boot ----------
@@ -723,7 +725,7 @@ function boot(){
   app=$("#app");applyFont();
   Promise.all([fetch("data/plan.json").then(ok).then(function(r){return r.json()}),fetch("data/translations.json").then(ok).then(function(r){return r.json()})]).then(function(x){
     PLAN=x[0];TRS=x[1];TRS.forEach(function(t){TRMAP[t.code]=t});
-    if(!TRMAP[S.settings.tr])S.settings.tr="BSB";
+    sanitizeSettings();
     render();loadCommIndex().then(function(){if(route==="today"||route==="past")render()});
     if(S.progress)startOfflineBasics();
   }).catch(function(err){console.error(err);app.textContent="";add(app,h("div",{class:"card",style:"margin-top:20px"},h("h2",{text:"Can't load the app's data"}),h("p",{class:"note",text:"Open the app once while online so it can save itself for offline use."})))});
