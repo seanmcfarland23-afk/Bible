@@ -453,7 +453,7 @@ function speakNext(){
   if(SP.sleepAt&&Date.now()>=SP.sleepAt){stopSpeech();toast("Sleep timer ended playback.");return}
   var it=SP.q[SP.i];
   document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});
-  (it.ks||(it.k?[it.k]:[])).forEach(function(k,j){var el=document.querySelector('[data-v="'+k+'"]');if(el){el.classList.add("speaking");if(!j)el.scrollIntoView({block:"center",behavior:"smooth"})}});
+  (it.ks||(it.k?[it.k]:[])).forEach(function(k,j){var el=document.querySelector('[data-v="'+k+'"]');if(el){el.classList.add("speaking");if(!j)el.scrollIntoView({block:"center",behavior:window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}});
   if(SP.engine==="offline"){var me=SP.i;SP.cur=me;
     OfflineVoice.play(it.t,S.settings.rate||1,function(){if(SP.on&&!SP.paused&&SP.cur===me){SP.i++;speakNext()}},
       function(e){if(!SP.on||SP.cur!==me)return;if(SP.i===0&&!SP.warned){SP.warned=true;toast("The offline voice couldn't start. Using the phone's voice instead.");SP.engine="phone";speakNext();return}SP.i++;speakNext()});
