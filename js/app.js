@@ -617,6 +617,9 @@ function offlineVoiceSection(){
         .then(function(){S.settings.engine="offline";save();toast(v.name+" is ready.");draw()},function(e){msg.textContent="Download stopped: "+(e&&e.message||e)+". Check your connection and try again.";box.querySelectorAll("button").forEach(function(b){b.disabled=false})})}
     add(box,h("div",{class:"list"},rows),pg,msg)}
   draw();return box}
+// One voiceschanged listener for the app; each More page replaces the callback (a listener
+// per visit kept every old More page alive).
+var onVoices=null,voicesHooked=false;
 function renderMore(){
   add(app,h("h2",{style:"margin-top:16px",text:"More"}));
   // Display
@@ -626,7 +629,7 @@ function renderMore(){
   fs.oninput=function(){S.settings.fs=Number(fs.value);applyFont();save()};
   var lines=h("input",{type:"checkbox",checked:S.settings.lines,style:"width:22px;height:22px"});lines.onchange=function(){S.settings.lines=lines.checked;save()};
   var vsel=h("select",{class:"f"});function fillVoices(){vsel.textContent="";var cur=pickVoice();voices().forEach(function(v){vsel.appendChild(h("option",{value:v.voiceURI,text:v.name+" ("+v.lang+")"}))});if(cur)vsel.value=cur.voiceURI}
-  fillVoices();if(synth)synth.addEventListener&&synth.addEventListener("voiceschanged",fillVoices);
+  fillVoices();onVoices=fillVoices;if(synth&&synth.addEventListener&&!voicesHooked){voicesHooked=true;synth.addEventListener("voiceschanged",function(){if(onVoices)onVoices()})}
   vsel.onchange=function(){S.settings.voice=vsel.value;save()};
   add(app,h("section",{class:"card"},h("h3",{text:look?"Listening":"Reading"}),look?null:h("label",{class:"f"},"Text size",fs),
     look?null:h("label",{class:"f",style:"flex-direction:row;align-items:center;gap:10px"},lines,"One verse per line"),
