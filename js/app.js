@@ -415,14 +415,23 @@ function pickVoice(){var vs=voices(),want=S.settings.voice;return vs.find(functi
 function offlineReady(){return !!(window.OfflineVoice&&OfflineVoice.installed())}
 function defaultEngine(){return offlineReady()&&S.settings.engine!=="phone"?"offline":"phone"}
 // The offline voice works sentence by sentence, so long paragraphs start quickly.
-function sentences(t){var parts=(t.match(/[^.!?;]+[.!?;]+["”’')\]]*\s*|[^.!?;]+$/g)||[t]).map(function(x){return x.trim()}).filter(Boolean),out=[];
+function sentences(t){if(window.VoiceText)return VoiceText.split(t);var parts=(t.match(/[^.!?;]+[.!?;]+["”’')\]]*\s*|[^.!?;]+$/g)||[t]).map(function(x){return x.trim()}).filter(Boolean),out=[];
   parts.forEach(function(x){if(out.length&&(out[out.length-1].length<40||x.length<12)&&out[out.length-1].length+x.length<300)out[out.length-1]+=" "+x;else out.push(x)});
   var res=[];out.forEach(function(x){while(x.length>320){var cut=x.lastIndexOf(",",300);if(cut<80)cut=x.lastIndexOf(" ",300);res.push(x.slice(0,cut+1).trim());x=x.slice(cut+1).trim()}if(x)res.push(x)});return res}
+// The offline voice reads a sentence that runs across verses in one go (a verse ending in a
+// comma read on its own sounds like a full stop), then splits it into sentences; "\n" marks
+// the end of a verse or paragraph for a slightly longer pause.
+function offlineQueue(items){var q=[],buf=null,end=/[.!?]["”’'\)\]]*$/;
+  function flush(){if(!buf)return;var ss=sentences(buf.t);ss.forEach(function(t,j){q.push({t:j===ss.length-1?t+"\n":t,k:buf.k,ks:buf.ks,pos:buf.pos})});buf=null}
+  items.forEach(function(it){var t=String(it.t||"").trim();if(!t)return;
+    if(buf&&buf.k&&it.k&&!end.test(buf.t)&&buf.t.length+t.length<260){buf.t+=" "+t;buf.ks.push(it.k)}else{flush();buf={t:t,k:it.k,ks:it.k?[it.k]:null,pos:it.pos}}
+    if(end.test(t))flush()});
+  flush();return q}
 function speakQueue(items,label,engine){
   engine=engine||SP.want||defaultEngine();SP.want=null;
   if(engine==="phone"&&!synth){toast("This browser has no built-in voice.");return}
   if(window.Recorded)Recorded.stop();stopSpeech();
-  if(engine==="offline"){OfflineVoice.unlock();var q=[];items.forEach(function(it){sentences(it.t).forEach(function(t){q.push({t:t,k:it.k,pos:it.pos})})});items=q}
+  if(engine==="offline"){OfflineVoice.unlock();items=offlineQueue(items)}
   SP.engine=engine;SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
 function speakNext(){
   if(!SP.on)return;
@@ -430,7 +439,7 @@ function speakNext(){
   if(SP.sleepAt&&Date.now()>=SP.sleepAt){stopSpeech();toast("Sleep timer ended playback.");return}
   var it=SP.q[SP.i];
   document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});
-  if(it.k){var el=document.querySelector('[data-v="'+it.k+'"]');if(el){el.classList.add("speaking");el.scrollIntoView({block:"center",behavior:"smooth"})}}
+  (it.ks||(it.k?[it.k]:[])).forEach(function(k,j){var el=document.querySelector('[data-v="'+k+'"]');if(el){el.classList.add("speaking");if(!j)el.scrollIntoView({block:"center",behavior:"smooth"})}});
   if(SP.engine==="offline"){var me=SP.i;SP.cur=me;
     OfflineVoice.play(it.t,S.settings.rate||1,function(){if(SP.on&&!SP.paused&&SP.cur===me){SP.i++;speakNext()}},
       function(e){if(!SP.on||SP.cur!==me)return;if(SP.i===0&&!SP.warned){SP.warned=true;toast("The offline voice couldn't start. Using the phone's voice instead.");SP.engine="phone";speakNext();return}SP.i++;speakNext()});
@@ -465,7 +474,7 @@ function listenFrom(startKey){
   Promise.all(chs.map(function(c){return chapterVerses(tr,st.canon,c)})).then(function(all){
     var q=[];all.forEach(function(vs,i){if(!vs)return;q.push({t:CANON[st.canon-1]+", chapter "+chs[i]+".",pos:CANON[st.canon-1]+" "+chs[i]});vs.forEach(function(v){if(v.t)q.push({t:spoken(v.t),k:vkey(st.canon,chs[i],v.n),pos:CANON[st.canon-1]+" "+chs[i]+":"+v.n})})});
     var start=0;if(startKey){start=q.findIndex(function(x){return x.k===startKey});if(start<0)start=0}
-    speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);SP.i=start;if(start){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
+    speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);if(startKey){start=SP.q.findIndex(function(x){return x.k===startKey||(x.ks&&x.ks.indexOf(startKey)>=0)});if(start<0)start=0}SP.i=start;if(start){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
   }).catch(function(){toast("That text isn't saved offline yet.")})}
 // iPhone only lets speech start during a tap. Speak a silent word right away so the
 // real reading, which starts after the passage loads, is allowed to follow.
