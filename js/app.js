@@ -303,7 +303,7 @@ function renderSetup(arg){
 var readerState={};
 function renderReader(o){
   var setts=S.settings,canon,ch1,ch2,rIdx=null,focusV=o.v||null;
-  if(o.reading!=null&&!isNaN(o.reading)){var r=reading(o.reading);rIdx=r.idx;canon=r.canon;ch1=r.ch1;ch2=r.ch2}
+  if(o.reading!=null&&o.reading>=0&&o.reading<=515){var r=reading(o.reading|0);rIdx=r.idx;canon=r.canon;ch1=r.ch1;ch2=r.ch2}
   else{canon=o.canon||readerState.canon||(S.progress?reading(Math.min(S.progress.idx,515)).canon:40);ch1=ch2=o.ch||readerState.ch||1}
   canon=Math.min(66,Math.max(1,canon));ch1=Math.min(CHAPTERS[canon-1],Math.max(1,ch1));ch2=Math.min(CHAPTERS[canon-1],Math.max(ch1,ch2));
   readerState={canon:canon,ch:ch1,reading:rIdx,ch2:ch2};
@@ -521,11 +521,11 @@ function renderNotes(){
   add(app,h("div",{class:"row",style:"justify-content:space-between;margin-top:16px"},h("h2",{text:"Notes"}),h("div",{class:"row"},h("a",{class:"btn small plain",href:"#/highlights",text:"Highlights"}),h("a",{class:"btn small plain",href:"#/journal",text:"Journal"}))));
   var ids={};function mark(k){var p=k.split(".").map(Number),ri=readingFor(p[0],p[1]);if(ri!=null)ids[ri]=1}
   Object.keys(S.notes).forEach(mark);Object.keys(S.hl).forEach(mark);Object.keys(S.rnotes).forEach(function(i){ids[i]=1});Object.keys(S.journal).forEach(function(i){ids[i]=1});
-  if(S.progress)ids[S.progress.idx]=1;
+  if(S.progress&&S.progress.idx<=515)ids[S.progress.idx]=1;
   var list=Object.keys(ids).map(Number).sort(function(a,b){return a-b});
   add(app,h("p",{class:"note",text:"A notes page for each reading: your verse notes, highlights, a note on the whole reading and your journal answer."}));
   var pick=h("select",{class:"f","aria-label":"Open any reading's notes"});PLAN.sections.forEach(function(s,i){pick.appendChild(h("option",{value:i,text:(i+1)+". "+s.ref}))});
-  if(S.progress)pick.value=String(S.progress.idx);
+  if(S.progress)pick.value=String(Math.min(S.progress.idx,515));
   pick.onchange=function(){go("#/notes/"+pick.value)};
   add(app,h("div",{class:"card"},h("h3",{text:"Open any reading's notes"}),pick));
   add(app,h("div",{class:"list"},list.map(function(i){var r=reading(i),inR=rangeKeys(i);

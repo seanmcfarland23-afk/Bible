@@ -374,7 +374,7 @@ function renderHighlights(parts,q,app){setTab("notes");
     keys.length?h("span",{class:"pill gold num",text:plural(keys.length,"verse")}):null));
   if(!keys.length){add(app,h("div",{class:"card xh-empty"},h("div",{class:"xh-sw","aria-hidden":"true"},Object.keys(HLN).map(function(c){return h("i",{style:"background:"+HLC[c]})})),
     h("p",{style:"margin:0",text:"No highlights yet. Tap any verse while reading to highlight it in one of five colors; every highlighted verse is gathered here by book."}),
-    h("div",{class:"row"},h("a",{class:"btn gold",href:S().progress?"#/read/"+S().progress.idx:"#/bible",text:"Open today's reading"}),h("a",{class:"btn plain",href:"#/bible",text:"Bible"}))));return}
+    h("div",{class:"row"},h("a",{class:"btn gold",href:S().progress?"#/read/"+Math.min(S().progress.idx,515):"#/bible",text:"Open today's reading"}),h("a",{class:"btn plain",href:"#/bible",text:"Bible"}))));return}
   var counts={};keys.forEach(function(x){counts[x.col]=(counts[x.col]||0)+1});
   if(hlFilter&&!counts[hlFilter])hlFilter="";
   var bar=h("div",{class:"xh-filter",role:"group","aria-label":"Filter by color"}),list=h("div",{class:"xh-books"});
