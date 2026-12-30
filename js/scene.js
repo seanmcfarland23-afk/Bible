@@ -466,7 +466,9 @@ function tick(ms){var I=cur;if(!I||!I.cv.isConnected){running=false;if(I&&!I.cv.
   if(!I.vis||document.hidden||still()){running=false;return}
   var fps=(ms-lastAct>IDLE_MS)?IDLE_FPS:FPS;
   if(ms-lastMs>=1000/fps-3){lastMs=ms;var t0=performance.now();frame(I,ms/1000);stats.frames++;stats.ms+=performance.now()-t0}
-  requestAnimationFrame(tick)}
+  // Sleep between frames instead of waking 60 times a second, to save battery.
+  var wait=lastMs+1000/fps-performance.now()-6;
+  if(wait>8)setTimeout(function(){requestAnimationFrame(tick)},wait);else requestAnimationFrame(tick)}
 function kick(){if(!running&&cur&&cur.vis&&!document.hidden&&!still()){running=true;requestAnimationFrame(tick)}}
 function detach(I){if(I.io)I.io.disconnect();release(I);I.items=[];if(cur===I)cur=null}
 function poke(){lastAct=performance.now();if(cur&&still())return;kick()}
