@@ -506,7 +506,7 @@ function renderPast(){
 // ---------- Notes ----------
 function rangeKeys(idx){var r=reading(idx);return function(k){var p=k.split(".").map(Number);return p[0]===r.canon&&p[1]>=r.ch1&&p[1]<=r.ch2}}
 function renderNotes(){
-  add(app,h("div",{class:"row",style:"justify-content:space-between;margin-top:16px"},h("h2",{text:"Notes"}),h("a",{class:"btn small plain",href:"#/journal",text:"Journal"})));
+  add(app,h("div",{class:"row",style:"justify-content:space-between;margin-top:16px"},h("h2",{text:"Notes"}),h("div",{class:"row"},h("a",{class:"btn small plain",href:"#/highlights",text:"Highlights"}),h("a",{class:"btn small plain",href:"#/journal",text:"Journal"}))));
   var ids={};function mark(k){var p=k.split(".").map(Number),ri=readingFor(p[0],p[1]);if(ri!=null)ids[ri]=1}
   Object.keys(S.notes).forEach(mark);Object.keys(S.hl).forEach(mark);Object.keys(S.rnotes).forEach(function(i){ids[i]=1});Object.keys(S.journal).forEach(function(i){ids[i]=1});
   if(S.progress)ids[S.progress.idx]=1;

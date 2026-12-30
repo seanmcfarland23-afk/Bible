@@ -114,3 +114,29 @@
 .xj-strip i{display:block;border:1px solid var(--line)}
 .xj-strip i.l1,.xj-strip i.l2,.xj-strip i.l3{border-color:transparent}
 .xj-strip i.t{box-shadow:0 0 0 1.2px var(--ivory)}
+
+/* Highlights */
+.xh-filter{display:flex;gap:8px;overflow-x:auto;padding:2px 0 4px;margin:0 -16px;padding-left:16px;padding-right:16px;scrollbar-width:none}
+.xh-filter::-webkit-scrollbar{display:none}
+.xh-filter button{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 14px;border-radius:20px;border:1px solid var(--line);background:var(--panel);color:var(--ivory);font-size:14px;cursor:pointer}
+.xh-filter button i{width:14px;height:14px;border-radius:7px;display:block}
+.xh-filter button .n{color:var(--mute);font-size:12px}
+.xh-filter button.on{border-color:var(--gold);background:var(--deep);color:var(--pale);box-shadow:inset 0 0 0 1px var(--gold)}
+.xh-books{display:flex;flex-direction:column;gap:16px}
+.xh-book{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.xh-bh{display:flex;justify-content:space-between;align-items:baseline;padding:12px 14px 8px;border-bottom:1px solid var(--line)}
+.xh-bh h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pale)}
+.xh-row{display:flex;align-items:stretch;border-bottom:1px solid var(--line);position:relative}
+.xh-row:last-child{border-bottom:0}
+.xh-row::before{content:"";flex:0 0 5px;background:var(--hc)}
+.xh-main{flex:1;min-width:0;padding:12px 8px 12px 13px;color:var(--ivory);text-decoration:none;display:flex;flex-direction:column;gap:5px}
+.xh-ref{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.xh-ref b{font-size:15px;color:var(--ivory)}
+.xh-ref .note{font-size:12px}
+.xh-ref .pill{font-size:10px;padding:2px 7px}
+.xh-t{font-size:15px;line-height:1.5;color:var(--ivory);opacity:.92}
+.xh-t.ld{color:var(--mute)}
+.xh-share{flex:0 0 48px;background:none;border:0;border-left:1px solid var(--line);color:var(--pale);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.xh-share svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.xh-empty{border-left:5px solid var(--gold)}
+.xh-sw{display:flex;gap:8px}.xh-sw i{width:22px;height:22px;border-radius:11px;display:block}

@@ -82,7 +82,7 @@ var DESIGNS=[
     bg:function(ctx,W,H){
       ctx.fillStyle=lin(ctx,0,0,0,H,[[0,"#ffffff"],[1,"#f5f2ea"]]);ctx.fillRect(0,0,W,H);
       ctx.fillStyle="#c9a24a";ctx.fillRect(0,0,W,10)}},
-  {id:"motif",name:"Book colour",fg:"#ffffff",accent:"#ffffff",ref:"rgba(255,255,255,.86)",swatch:null,
+  {id:"motif",name:"Book color",fg:"#ffffff",accent:"#ffffff",ref:"rgba(255,255,255,.86)",swatch:null,
     bg:function(ctx,W,H,info){var c=info.accent||"#6f8fd0";
       ctx.fillStyle=lin(ctx,0,0,W*.6,H,[[0,mix(c,"#ffffff",.12)],[.55,mix(c,"#0f1f3d",.45)],[1,"#0b1631"]]);ctx.fillRect(0,0,W,H);
       var r=rng(13);
@@ -347,6 +347,48 @@ A.hooks.more.push(function(){var nh=Object.keys(S().hl).length;
   return h("section",{class:"card"},h("h3",{text:"Your journey"}),h("div",{class:"list"},
     h("a",{href:"#/journey"},h("span",{},"Journey",h("div",{class:"m",text:"Reading calendar, streaks, pace and the whole-Bible map"})),h("span",{class:"r",text:"\u203a"})),
     h("a",{href:"#/highlights"},h("span",{},"Highlights",h("div",{class:"m",text:nh?plural(nh,"highlighted verse")+", by book":"Verses you highlight, collected by book"})),h("span",{class:"r",text:"\u203a"}))))});
+
+// ---------- Highlights collection ----------
+var HLN={gold:"Gold",blue:"Blue",green:"Green",rose:"Rose",violet:"Violet"},hlFilter="";
+function renderHighlights(parts,q,app){setTab("notes");
+  var Sx=S(),HLC=A.HLC,keys=Object.keys(Sx.hl).filter(function(k){return /^\d+\.\d+\.\d+$/.test(k)}).map(function(k){var p=k.split(".").map(Number);return {k:k,c:p[0],ch:p[1],v:p[2],col:Sx.hl[k]}})
+    .sort(function(a,b){return a.c-b.c||a.ch-b.ch||a.v-b.v});
+  add(app,h("div",{class:"xj-top"},h("div",{},h("a",{href:"#/notes",class:"note",text:"\u2039 Notes"}),h("h2",{class:"xj-h",text:"Highlights"})),
+    keys.length?h("span",{class:"pill gold num",text:plural(keys.length,"verse")}):null));
+  if(!keys.length){add(app,h("div",{class:"card xh-empty"},h("div",{class:"xh-sw","aria-hidden":"true"},Object.keys(HLN).map(function(c){return h("i",{style:"background:"+HLC[c]})})),
+    h("p",{style:"margin:0",text:"No highlights yet. Tap any verse while reading to highlight it in one of five colors; every highlighted verse is gathered here by book."}),
+    h("div",{class:"row"},h("a",{class:"btn gold",href:S().progress?"#/read/"+S().progress.idx:"#/bible",text:"Open today's reading"}),h("a",{class:"btn plain",href:"#/bible",text:"Bible"}))));return}
+  var counts={};keys.forEach(function(x){counts[x.col]=(counts[x.col]||0)+1});
+  if(hlFilter&&!counts[hlFilter])hlFilter="";
+  var bar=h("div",{class:"xh-filter",role:"group","aria-label":"Filter by color"}),list=h("div",{class:"xh-books"});
+  function chip(c,label,n){return h("button",{class:hlFilter===c?"on":"","data-c":c||"all","aria-pressed":String(hlFilter===c),onclick:function(){hlFilter=c;
+    bar.querySelectorAll("button").forEach(function(b){var on=b.dataset.c===(c||"all");b.classList.toggle("on",on);b.setAttribute("aria-pressed",String(on))});draw()}},
+    c?h("i",{style:"background:"+HLC[c]}):null,h("span",{text:label}),h("span",{class:"num n",text:String(n)}))}
+  bar.appendChild(chip("","All",keys.length));
+  Object.keys(HLN).forEach(function(c){if(counts[c])bar.appendChild(chip(c,HLN[c],counts[c]))});
+  add(app,bar,list);
+  var pref=Sx.settings.tr||"BSB",texts={};
+  function codeFor(c){return A.trAvail(pref,c)?pref:"BSB"}
+  function draw(){list.textContent="";var shown=keys.filter(function(x){return !hlFilter||x.col===hlFilter}),groups=[],g=null;
+    shown.forEach(function(x){if(!g||g.c!==x.c){g={c:x.c,items:[]};groups.push(g)}g.items.push(x)});
+    groups.forEach(function(g){var sec=h("section",{class:"xh-book"},h("div",{class:"xh-bh"},h("h3",{text:CANON[g.c-1]}),h("span",{class:"note num",text:String(g.items.length)})));
+      g.items.forEach(function(x){var code=codeFor(x.c),tEl=h("div",{class:"xh-t"});
+        var t=texts[code+"/"+x.k];if(t!=null)tEl.textContent=t||"Not saved on this phone yet.";else{tEl.textContent="\u2026";tEl.classList.add("ld")}
+        tEl.dataset.k=code+"/"+x.k;
+        sec.appendChild(h("div",{class:"xh-row",style:"--hc:"+(HLC[x.col]||"#c9a24a")},
+          h("a",{class:"xh-main",href:"#/bible/"+x.c+"/"+x.ch+"/"+x.v},h("div",{class:"xh-ref"},h("b",{text:bookTitle(x.c)+" "+x.ch+":"+x.v}),h("span",{class:"note",text:A.TRMAP()[code]?A.TRMAP()[code].short:code}),
+            Sx.notes[x.k]?h("span",{class:"pill",text:"Note"}):null),tEl),
+          h("button",{class:"xh-share","aria-label":"Share "+bookTitle(x.c)+" "+x.ch+":"+x.v+" as an image",html:svgI(ICON.image),onclick:function(){shareVerse(x.c,x.ch,x.v,code)}})))});
+      list.appendChild(sec)});
+    loadTexts(shown)}
+  // Loads each needed chapter once (books are cached by the app) and fills the rows in place.
+  function loadTexts(shown){var need={};shown.forEach(function(x){var code=codeFor(x.c);if(texts[code+"/"+x.k]==null)need[code+"/"+x.c+"/"+x.ch]=[code,x.c,x.ch]});
+    Object.keys(need).reduce(function(pr,id){var n=need[id];return pr.then(function(){return A.chapterVerses(n[0],n[1],n[2]).then(function(vs){
+      keys.forEach(function(x){if(x.c===n[1]&&x.ch===n[2]){var v=(vs||[]).find(function(q){return q.n===x.v});texts[n[0]+"/"+x.k]=v?cleanText(v.t).replace(/\u00a0/g," "):""}})}).catch(function(){
+      keys.forEach(function(x){if(x.c===n[1]&&x.ch===n[2])texts[n[0]+"/"+x.k]=""})}).then(function(){
+      list.querySelectorAll(".xh-t.ld").forEach(function(el){var t=texts[el.dataset.k];if(t!=null){el.textContent=t||"Not saved on this phone yet. Open it once while online.";el.classList.remove("ld")}})})})},Promise.resolve())}
+  draw()}
+A.hooks.routes.highlights=renderHighlights;
 
 window.Extras={shareVerse:shareVerse,drawCard:drawCard,cleanText:cleanText,DESIGNS:DESIGNS};
 })();
