@@ -112,31 +112,35 @@ function ilNode(u,ch,v,W,e0,e1,w0,w1,api){var t=v._t,ew=v._w,full=e1>=ew.length&
     el.appendChild(en)}
   if(w1>w0)el.appendChild(wordRow(W.slice(w0,w1),u.canon,ch,v.n,openWord(u.canon,ch,v.n),e0>=ew.length&&ew.length?(api.label(u,v)+" cont."):null));
   return el}
+// Interlinear verses are blocks stacked one under another, so a page's height is the sum of
+// its verses' heights: each piece is measured on its own (fast) and pages are filled by adding.
 function paginateIL(u,chObj,api){
-  var M=api.prep(),flow=M.flow,out=[],items=[],vs=chObj.verses,ch=chObj.ch,lh=parseFloat(getComputedStyle(flow).lineHeight)||30;
-  function finish(){var nodes=Array.prototype.slice.call(flow.childNodes);flow.textContent="";out.push({items:items,nodes:nodes});items=[]}
-  function tryNode(n){flow.appendChild(n);var f=api.fits();flow.removeChild(n);return f}
-  function push(n){flow.appendChild(n);items.push(n._it)}
-  var i=0,e0=0,w0=0;
-  while(i<vs.length){var v=vs[i];if(!v.t){i++;continue}
+  var M=api.prep(),flow=M.flow,H=M.H-0.5,out=[],items=[],nodes=[],acc=0,vs=chObj.verses,ch=chObj.ch,lh=parseFloat(getComputedStyle(flow).lineHeight)||30;
+  function hOf(n){flow.appendChild(n);var x=api.flowH();flow.removeChild(n);return x}
+  function finish(){out.push({items:items,nodes:nodes});items=[];nodes=[];acc=0}
+  function push(n,hh){nodes.push(n);items.push(n._it);acc+=hh}
+  var i=0,e0=0,w0=0,guard=0;
+  while(i<vs.length&&guard++<20000){var v=vs[i];if(!v.t){i++;continue}
     v._t=v._t||api.fixR(v.t);v._w=v._w||api.words(v._t);
     var W=wordsOf(u.canon,ch,v.n),eL=v._w.length,wL=W.length;
-    var all=ilNode(u,ch,v,W,e0,eL,w0,wL,api);
-    if(tryNode(all)){push(all);i++;e0=0;w0=0;continue}
-    // Most original words that still fit after the rest of the English.
-    var most=function(minK){var lo=Math.max(1,minK),hi=wL-w0-1,best=0,bn=null;
-      while(lo<=hi){var mid=(lo+hi)>>1,n=ilNode(u,ch,v,W,e0,eL,w0,w0+mid,api);if(tryNode(n)){best=mid;bn=n;lo=mid+1}else hi=mid-1}
-      return {k:best,n:bn}};
+    var all=ilNode(u,ch,v,W,e0,eL,w0,wL,api),ha=hOf(all);
+    if(acc+ha<=H){push(all,ha);i++;e0=0;w0=0;continue}
+    var room=H-acc;
+    // Most original words that still fit (after the rest of the English) in the room left.
+    var most=function(minK){var lo=Math.max(1,minK),hi=wL-w0-1,best=0,bn=null,bh=0;
+      while(lo<=hi){var mid=(lo+hi)>>1,n=ilNode(u,ch,v,W,e0,eL,w0,w0+mid,api),x=hOf(n);if(x<=room){best=mid;bn=n;bh=x;lo=mid+1}else hi=mid-1}
+      return {k:best,n:bn,h:bh}};
     if(items.length){
-      if(M.H-api.flowH()>=3*lh&&wL-w0>3){var r=most(3);if(r.n){push(r.n);finish();e0=eL;w0+=r.k;continue}}
+      if(room>=3*lh&&wL-w0>3){var r=most(3);if(r.n){push(r.n,r.h);finish();e0=eL;w0+=r.k;continue}}
       finish();continue}
     // An empty page and the verse still doesn't fit.
-    var eng=ilNode(u,ch,v,W,e0,eL,w0,w0,api);
-    if(tryNode(eng)){var r2=most(1);if(r2.n){push(r2.n);w0+=r2.k}else push(eng);finish();e0=eL;if(w0>=wL){i++;e0=0;w0=0}continue}
+    var eng=ilNode(u,ch,v,W,e0,eL,w0,w0,api),he=hOf(eng);
+    if(he<=room){var r2=most(1);if(r2.n){push(r2.n,r2.h);w0+=r2.k}else push(eng,he);finish();e0=eL;if(w0>=wL){i++;e0=0;w0=0}continue}
     // Even the English alone is longer than a page: split it by words.
-    var lo=1,hi=eL-e0-1,best=1,bn=null;
-    while(lo<=hi){var mid=(lo+hi)>>1,n=ilNode(u,ch,v,W,e0,e0+mid,w0,w0,api);if(tryNode(n)){best=mid;bn=n;lo=mid+1}else hi=mid-1}
-    push(bn||ilNode(u,ch,v,W,e0,e0+best,w0,w0,api));finish();e0+=best}
+    var lo=1,hi=eL-e0-1,best=1,bn=null,bh=0;
+    while(lo<=hi){var mid=(lo+hi)>>1,n=ilNode(u,ch,v,W,e0,e0+mid,w0,w0,api),x=hOf(n);if(x<=room){best=mid;bn=n;bh=x;lo=mid+1}else hi=mid-1}
+    if(!bn){bn=ilNode(u,ch,v,W,e0,e0+best,w0,w0,api);bh=hOf(bn)}
+    push(bn,bh);finish();e0+=best}
   if(items.length)finish();
   return out}
 
