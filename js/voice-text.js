@@ -66,19 +66,19 @@
       .replace(/\bI\s+(Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter)\b/g, "First $1");
     t = t.replace(/\b(Book|Part|Volume|Psalm) (I|II|III|IV|V|VI)\b/g, function (m, w, r) { return w + " " + (["I", "II", "III", "IV", "V", "VI"].indexOf(r) + 1); });
     // References.
-    t = t.replace(/\b(Psalms?)\s+(\d+):(\d+)\s*[–—-]\s*(\d+)\b/g, "$1 $2, verses $3 to $4").replace(/\b(Psalms?)\s+(\d+):(\d+)/g, "$1 $2, verse $3");
-    t = t.replace(/\b(\d+):(\d+)\s*[–—-]\s*(\d+):(\d+)\b/g, "chapter $1, verse $2, to chapter $3, verse $4")
-      .replace(/\b(\d+):(\d+)\s*[–—-]\s*(\d+)\b/g, "chapter $1, verses $2 to $3")
+    t = t.replace(/\b(Psalms?)\s+(\d+):(\d+)\s*[–\u2014-]\s*(\d+)\b/g, "$1 $2, verses $3 to $4").replace(/\b(Psalms?)\s+(\d+):(\d+)/g, "$1 $2, verse $3");
+    t = t.replace(/\b(\d+):(\d+)\s*[–\u2014-]\s*(\d+):(\d+)\b/g, "chapter $1, verse $2, to chapter $3, verse $4")
+      .replace(/\b(\d+):(\d+)\s*[–\u2014-]\s*(\d+)\b/g, "chapter $1, verses $2 to $3")
       .replace(/\b(\d+):(\d+)(?!\s?(?:am|pm|a\.m|p\.m))\b/gi, "chapter $1, verse $2")
       .replace(/\b(\d+)[a-c]\b(?=[,;.)\s]|$)/g, "$1");
-    t = t.replace(/\b(\d+)\s*[–—-]\s*(\d+)\b/g, "$1 to $2");
+    t = t.replace(/\b(\d+)\s*[–\u2014-]\s*(\d+)\b/g, "$1 to $2");
     t = t.replace(/(verses?|chapters?) (\d+(?: to \d+)?)((?:, \d+(?: to \d+)?)*),? and (\d+)/g, "$1 $2$3 and $4");
     // Years read as years: 1611 -> "16 11".
     t = t.replace(/(^|[^\d,.:])(1[1-9])(\d\d)(?![\d,]\d)/g, function (m, p, a, b) { return p + spellYear(a, b); });
     // Capitals used for emphasis (LORD, GOD, I AM, inscriptions) read as ordinary words.
     t = t.replace(/\b[A-Z][A-Z']*[A-Z]\b/g, function (w) { return ACRONYMS[w] ? w : w.charAt(0) + w.slice(1).toLowerCase(); });
     // Dashes, parentheses and other pause marks.
-    t = t.replace(/\s*(—|–|--)\s*/g, ", ").replace(/\s+-\s+/g, ", ");
+    t = t.replace(/\s*(\u2014|–|--)\s*/g, ", ").replace(/\s+-\s+/g, ", ");
     t = t.replace(/\s*\)\s*$/, "").replace(/\s*\(\s*/g, ", ").replace(/\s*\)\s*/g, ", ");
     t = t.replace(/\s*\/\s*/g, " or ");
     // Tidy the punctuation the steps above may have doubled.
@@ -113,9 +113,9 @@
     var best = -1, bestScore = -1, i, c, mid = s.length / 2;
     for (i = 30; i < s.length - 30; i++) {
       c = s.charAt(i);
-      if (c !== ";" && c !== ":" && c !== "," && c !== "—" && c !== "–") continue;
-      if (s.charAt(i + 1) !== " " && c !== "—") continue;
-      var w = c === ";" ? 3 : c === ":" ? 2.5 : c === "—" || c === "–" ? 2 : 1;
+      if (c !== ";" && c !== ":" && c !== "," && c !== "\u2014" && c !== "–") continue;
+      if (s.charAt(i + 1) !== " " && c !== "\u2014") continue;
+      var w = c === ";" ? 3 : c === ":" ? 2.5 : c === "\u2014" || c === "–" ? 2 : 1;
       if (c === "," && /^\s*(and|but|for|so|yet|because|when|while|which|who|that|then|though|although|until|since|where)\b/i.test(s.slice(i + 1, i + 12))) w = 1.6;
       var score = w * (1 - Math.abs(i - mid) / s.length);
       if (score > bestScore) { bestScore = score; best = i; }
