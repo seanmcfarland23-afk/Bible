@@ -168,7 +168,7 @@ function renderStudyMissing(){add(app,h("div",{class:"card"},h("h2",{text:"Study
 function hero(cur,eyebrow){
   var cv=h("canvas",{"aria-hidden":"true"});
   var el=h("header",{class:"hero"},cv,h("div",{class:"scrim"}),h("div",{class:"txt"},h("div",{class:"eyebrow",text:eyebrow}),h("h1",{text:cur?cur.book:"The whole Bible, read"}),h("div",{class:"tag",text:cur?cur.tagline:"Genesis to Revelation, one book at a time"})));
-  setTimeout(function(){window.Scene&&Scene.attach(cv,cur?cur.motif:"throne")},0);return el}
+  setTimeout(function(){window.Scene&&Scene.attach(cv,cur?cur.motif:"throne",cur?{book:cur.book,bookNo:cur.bookNo}:{book:"Revelation"})},0);return el}
 
 function renderToday(){
   if(!S.progress){renderSetup("");return}
