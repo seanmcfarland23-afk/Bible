@@ -144,7 +144,7 @@
 .wn-track::-webkit-scrollbar{display:none}
 .wn-card{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:4px 26px 4px;overflow-y:auto}
 .wn-card h2{font-size:24px;line-height:1.15;letter-spacing:-.01em;color:var(--ivory);margin-top:6px}
-.wn-card p{margin:0;font-size:16px;line-height:1.5;color:var(--mute);max-width:24em}
+.wn-card p{text-wrap:pretty;margin:0;font-size:16px;line-height:1.5;color:var(--mute);max-width:24em}
 .wn-try{margin-top:4px;min-width:120px}
 .wn-dots{display:flex;justify-content:center;gap:7px}
 .wn-dots i{width:7px;height:7px;border-radius:4px;background:color-mix(in srgb,var(--line) 60%,var(--mute));transition:width .25s var(--ease),background-color .25s}
