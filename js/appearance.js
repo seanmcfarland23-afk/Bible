@@ -83,6 +83,8 @@ try{var raw=JSON.parse(localStorage.getItem(KEY));look=fromSettings(raw&&raw.set
 var PAL=["deep","navy","panel","line","gold","pale","ivory","mute","ink","ok","goldfg"];
 function setVar(n,v){root.style.setProperty(n,v)}
 function apply(){
+  // A restored backup replaces S.settings.look: pick the new object up.
+  if(S&&S.settings.look!==look){S.settings.look=look=fromSettings(S.settings).look}
   var L=look,name=resolved(L.theme),T=THEMES[name],k;
   var themed=!!(L.app||isReadingRoute()),pal=themed&&name!=="night";
   ORDER.forEach(function(n){root.classList.remove("theme-"+n)});
