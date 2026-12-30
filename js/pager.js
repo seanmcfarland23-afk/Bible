@@ -118,21 +118,36 @@ function verseNode(u,ch,it){
 function vsClass(k,it,keep){var s=St();return "vs"+(s.hl[k]?" hl-"+s.hl[k]:"")+(it.from?" cont":"")+(it.to!=null?" part":"")+keep}
 
 function paginateText(u,chObj){
-  var M=prep("text"),flow=M.flow,out=[],items=[],vs=chObj.verses,i=0,from=0;
+  var M=prep("text"),flow=M.flow,out=[],items=[],vs=chObj.verses,i=0,from=0,lh=parseFloat(getComputedStyle(flow).lineHeight)||30;
   function push(el){flow.appendChild(el);flow.appendChild(document.createTextNode(" "))}
   function pop(){flow.removeChild(flow.lastChild);flow.removeChild(flow.lastChild)}
   function finish(){var nodes=Array.prototype.slice.call(flow.childNodes);flow.textContent="";out.push({items:items,nodes:nodes});items=[]}
+  // Most words of verse v (from word 'from') that still fit on this page; 0 if none.
+  function most(v,from){var w=v._w,lo=1,hi=w.length-from-1,best=0;
+    while(lo<=hi){var mid=(lo+hi)>>1,e=verseNode(u,chObj.ch,{v:v,from:from,to:from+mid});push(e);var f=fits();pop();if(f){best=mid;lo=mid+1}else hi=mid-1}
+    return best}
+  // Prefer ending the piece at a sentence or clause break near the bottom of the page.
+  function nicer(v,from,best){var t=v._t,w=v._w,lo=Math.max(1,Math.ceil(best*.75)),k;
+    for(k=best;k>=lo;k--)if(/[.!?;:][”’"')\]]*$/.test(t.slice(w[from+k-1][0],w[from+k-1][1])))return k;
+    for(k=best;k>=lo;k--)if(/[,\u2013\u2014][”’"')\]]*$/.test(t.slice(w[from+k-1][0],w[from+k-1][1])))return k;
+    return best}
   while(i<vs.length){var v=vs[i];if(!v.t){i++;continue}
+    v._t=v._t||fixR(v.t);v._w=v._w||words(v._t);
     var it={v:v,from:from,to:null},el=verseNode(u,chObj.ch,it);push(el);
     if(fits()){items.push(it);i++;from=0;continue}
     pop();
-    if(items.length){finish();continue}
-    // A verse that is longer than a whole page by itself: split it by words.
-    var w=v._w||(v._w=words(v._t)),lo=1,hi=w.length-from-1,best=0;
-    while(lo<=hi){var mid=(lo+hi)>>1,t2={v:v,from:from,to:from+mid},e2=verseNode(u,chObj.ch,t2);push(e2);var f=fits();pop();if(f){best=mid;lo=mid+1}else hi=mid-1}
-    if(best<1)best=1;
-    var part={v:v,from:from,to:from+best};push(verseNode(u,chObj.ch,part));items.push(part);finish();from+=best;
-    if(from>=w.length){i++;from=0}}
+    var left=v._w.length-from;
+    if(items.length){
+      // Keep the verse whole only if moving it leaves less than about two lines empty.
+      if(M.H-flowH()<2*lh||left<4){finish();continue}
+      var b=most(v,from);if(b>left-3)b=left-3;
+      if(b<2){finish();continue}
+      b=nicer(v,from,b);
+      var pc={v:v,from:from,to:from+b};push(verseNode(u,chObj.ch,pc));items.push(pc);finish();from+=b;continue}
+    // A verse longer than a whole page by itself.
+    var b2=Math.max(1,most(v,from));if(b2<left)b2=nicer(v,from,b2);
+    var part={v:v,from:from,to:from+b2};push(verseNode(u,chObj.ch,part));items.push(part);finish();from+=b2;
+    if(from>=v._w.length){i++;from=0}}
   if(items.length)finish();
   return out}
 
