@@ -1,4 +1,4 @@
-/* Pronunciations of Bible names for the offline voice: American pronunciations as given
+/* Pronunciations of Bible names (and Greek and Hebrew words the commentary quotes) for the offline voice: American pronunciations as given
    in common Bible pronunciation guides, written in eSpeak NG's English phoneme notation
    (the symbols the Piper voices were trained on; ˈ and ˌ come just before the stressed
    vowel). js/voice-text.js uses these for names eSpeak's own rules get wrong. */
@@ -65,8 +65,8 @@ window.VOICE_LEXICON={
 "Herodians":"hɪɹˈəʊdiənz","Herodias":"hɪɹˈəʊdiəs","Heshbon":"hˈɛʃbɒn","Hezekiah":"hˌɛzɪkˈaɪə","Hierapolis":"hˌaɪəɹˈapəlɪs","Hilkiah":"hɪlkˈaɪə",
 "Hiram":"hˈaɪɹəm","Hittite":"hˈɪtaɪt","Hittites":"hˈɪtaɪts","Hivites":"hˈaɪvaɪts","Hophni":"hˈɒfni","Horeb":"hˈɔːɹɛb","Hormah":"hˈɔːmə",
 "Hosanna":"həʊzˈanə","Hosea":"həʊzˈeɪə","Hoshea":"həʊʃˈiːə","Huldah":"hˈʌldə","Hur":"hˈɜː","Huram":"hjˈʊəɹəm","Hushai":"hjˈuːʃaɪ",
-"Ichabod":"ˈɪkəbˌɒd","Iconium":"aɪkˈəʊniəm","Iddo":"ˈɪdəʊ","Idumea":"ˌɪdjuːmˈiːə","Illyricum":"ɪlˈɪɹɪkəm","Immanuel":"ɪmˈanjuːəl","Ira":"ˈaɪɹə",
-"Irenaeus":"ˌaɪɹənˈiːəs","Isaac":"ˈaɪzək","Isaiah":"aɪzˈeɪə","Iscariot":"ɪskˈaɹiət","Ishbosheth":"ˌɪʃbˈəʊʃɛθ","Ishmael":"ˈɪʃmeɪəl",
+"Ichabod":"ˈɪkəbˌɒd","Iconium":"aɪkˈəʊniəm","Iddo":"ˈɪdəʊ","Idumea":"ˌɪdjuːmˈiːə","Iesous":"jeɪsˈuːs","Illyricum":"ɪlˈɪɹɪkəm","Immanuel":"ɪmˈanjuːəl",
+"Ira":"ˈaɪɹə","Irenaeus":"ˌaɪɹənˈiːəs","Isaac":"ˈaɪzək","Isaiah":"aɪzˈeɪə","Iscariot":"ɪskˈaɹiət","Ishbosheth":"ˌɪʃbˈəʊʃɛθ","Ishmael":"ˈɪʃmeɪəl",
 "Ishmaelites":"ˈɪʃmeɪəlˌaɪts","Israel":"ˈɪzɹiəl","Israelite":"ˈɪzɹiəlˌaɪt","Israelites":"ˈɪzɹiəlˌaɪts","Issachar":"ˈɪsəkˌɑː","Ithamar":"ˈɪθəmˌɑː",
 "Ittai":"ˈɪtaɪ","Ituraea":"ˌɪtjʊɹˈiːə","Izhar":"ˈɪzhɑː","Jabesh":"dʒˈeɪbɛʃ","Jabin":"dʒˈeɪbɪn","Jachin":"dʒˈeɪkɪn","Jael":"dʒˈeɪəl",
 "Jahath":"dʒˈeɪhaθ","Jahaz":"dʒˈeɪhaz","Jahaziel":"dʒəhˈeɪziəl","Jairus":"dʒˈaɪɹəs","Jakeh":"dʒˈeɪkə","Jamin":"dʒˈeɪmɪn","Japheth":"dʒˈeɪfəθ",
@@ -128,16 +128,24 @@ window.VOICE_LEXICON={
 "Siloam":"saɪlˈəʊəm","Silvanus":"sɪlvˈeɪnəs","Simeon":"sˈɪmiən","Simeonites":"sˈɪmiənˌaɪts","Simon":"sˈaɪmən","Sinai":"sˈaɪnaɪ","Sisera":"sˈɪsəɹə",
 "Smyrna":"smˈɜːnə","Solomon":"sˈɒləmən","Sosthenes":"sˈɒsθəniːz","Stephen":"stˈiːvən","Stoic":"stˈəʊɪk","Stoics":"stˈəʊɪks","Succoth":"sˈʌkəθ",
 "Susa":"sˈuːzə","Sychar":"sˈaɪkɑː","Syntyche":"sˈɪntɪki","Syracuse":"sˈɪɹəkjˌuːz","Syrtis":"sˈɜːtɪs","Taanach":"tˈeɪənak","Tabitha":"tˈabɪθə",
-"Tabor":"tˈeɪbə","Tahpanhes":"tˈɒpənhˌiːz","Talitha":"tˈalɪθə","Talmud":"tˈɒlmʊd","Tamar":"tˈeɪmə","Tammuz":"tˈamʊz","Targum":"tˈɑːɡʊm",
-"Tarshish":"tˈɑːʃɪʃ","Tarsus":"tˈɑːsəs","Tekel":"tˈɛkəl","Tekoa":"tɪkˈəʊə","Teman":"tˈiːmən","Temanite":"tˈiːmənˌaɪt","Terah":"tˈɪəɹə",
-"Tertius":"tˈɜːʃiəs","Tertullian":"tɜːtˈʌliən","Thaddaeus":"θˈadiəs","Theophilus":"θiˈɒfɪləs","Thessalonica":"θˌɛsələnˈaɪkə","Thummim":"θˈʌmɪm",
-"Thyatira":"θˌaɪətˈaɪɹə","Tiberias":"taɪbˈɪəɹiəs","Tiberius":"taɪbˈɪəɹiəs","Tiglath":"tˈɪɡlaθ","Timnah":"tˈɪmnə","Tishbite":"tˈɪʃbaɪt",
-"Titus":"tˈaɪtəs","Tobiah":"təʊbˈaɪə","Tola":"tˈəʊlə","Topheth":"tˈəʊfɛθ","Torah":"tˈɔːɹə","Trachonitis":"tɹˌakənˈaɪtɪs","Troas":"tɹˈəʊas",
-"Trogyllium":"tɹəʊdʒˈɪliəm","Tychicus":"tˈɪkɪkəs","Tyrannus":"taɪɹˈanəs","Tyre":"tˈaɪə","Uri":"jˈʊəɹaɪ","Uriah":"jʊɹˈaɪə","Urijah":"jʊɹˈaɪdʒə",
-"Urim":"jˈʊəɹɪm","Uzzi":"ˈʌzaɪ","Uzziah":"ʌzˈaɪə","Uzziel":"ˈʌziəl","Vashti":"vˈaʃti","Xerxes":"zˈɜːksiːz","Yahweh":"jˈɒweɪ","Zabad":"zˈeɪbad",
-"Zabdi":"zˈabdaɪ","Zacchaeus":"zakˈiːəs","Zaccur":"zˈakə","Zadok":"zˈeɪdɒk","Zalmunna":"zalmˈʌnə","Zaphenath":"zˈafənˌaθ","Zarephath":"zˈaɹɪfˌaθ",
-"Zealot":"zˈɛlət","Zebadiah":"zˌɛbədˈaɪə","Zebah":"zˈiːbə","Zebedee":"zˈɛbədˌiː","Zebul":"zˈiːbʌl","Zebulun":"zˈɛbjʊlən","Zechariah":"zˌɛkəɹˈaɪə",
-"Zedek":"zˈɛdɛk","Zedekiah":"zˌɛdɪkˈaɪə","Zeeb":"zˈiːɛb","Zelophehad":"zɪlˈəʊfɪhad","Zephaniah":"zˌɛfənˈaɪə","Zerubbabel":"zəɹˈʌbəbəl","Zeus":"zˈuːs",
-"Ziba":"zˈaɪbə","Zibeon":"zˈɪbiən","Zichri":"zˈɪkɹaɪ","Ziklag":"zˈɪklaɡ","Zilpah":"zˈɪlpə","Ziph":"zˈɪf","Zippor":"zˈɪpɔː","Zipporah":"zɪpˈɔːɹə",
-"Zoar":"zˈəʊɑː","Zobah":"zˈəʊbə","Zophar":"zˈəʊfə"
+"Tabor":"tˈeɪbə","Tahpanhes":"tˈɒpənhˌiːz","Talitha":"tˈalɪθə","Talitha koum":"tˈalɪθə kˈuːm","Talmud":"tˈɒlmʊd","Tamar":"tˈeɪmə","Tammuz":"tˈamʊz",
+"Targum":"tˈɑːɡʊm","Tarshish":"tˈɑːʃɪʃ","Tarsus":"tˈɑːsəs","Tekel":"tˈɛkəl","Tekoa":"tɪkˈəʊə","Teman":"tˈiːmən","Temanite":"tˈiːmənˌaɪt",
+"Terah":"tˈɪəɹə","Tertius":"tˈɜːʃiəs","Tertullian":"tɜːtˈʌliən","Thaddaeus":"θˈadiəs","Theophilus":"θiˈɒfɪləs","Thessalonica":"θˌɛsələnˈaɪkə",
+"Thummim":"θˈʌmɪm","Thyatira":"θˌaɪətˈaɪɹə","Tiberias":"taɪbˈɪəɹiəs","Tiberius":"taɪbˈɪəɹiəs","Tiglath":"tˈɪɡlaθ","Timnah":"tˈɪmnə",
+"Tishbite":"tˈɪʃbaɪt","Titus":"tˈaɪtəs","Tobiah":"təʊbˈaɪə","Tola":"tˈəʊlə","Topheth":"tˈəʊfɛθ","Torah":"tˈɔːɹə","Trachonitis":"tɹˌakənˈaɪtɪs",
+"Troas":"tɹˈəʊas","Trogyllium":"tɹəʊdʒˈɪliəm","Tychicus":"tˈɪkɪkəs","Tyrannus":"taɪɹˈanəs","Tyre":"tˈaɪə","Uri":"jˈʊəɹaɪ","Uriah":"jʊɹˈaɪə",
+"Urijah":"jʊɹˈaɪdʒə","Urim":"jˈʊəɹɪm","Uzzi":"ˈʌzaɪ","Uzziah":"ʌzˈaɪə","Uzziel":"ˈʌziəl","Vashti":"vˈaʃti","Xerxes":"zˈɜːksiːz","Yahweh":"jˈɒweɪ",
+"Yehoshua":"jˌɛhəʊʃˈuːə","Yeshua":"jɛʃˈuːə","Zabad":"zˈeɪbad","Zabdi":"zˈabdaɪ","Zacchaeus":"zakˈiːəs","Zaccur":"zˈakə","Zadok":"zˈeɪdɒk",
+"Zalmunna":"zalmˈʌnə","Zaphenath":"zˈafənˌaθ","Zarephath":"zˈaɹɪfˌaθ","Zealot":"zˈɛlət","Zebadiah":"zˌɛbədˈaɪə","Zebah":"zˈiːbə",
+"Zebedee":"zˈɛbədˌiː","Zebul":"zˈiːbʌl","Zebulun":"zˈɛbjʊlən","Zechariah":"zˌɛkəɹˈaɪə","Zedek":"zˈɛdɛk","Zedekiah":"zˌɛdɪkˈaɪə","Zeeb":"zˈiːɛb",
+"Zelophehad":"zɪlˈəʊfɪhad","Zephaniah":"zˌɛfənˈaɪə","Zerubbabel":"zəɹˈʌbəbəl","Zeus":"zˈuːs","Ziba":"zˈaɪbə","Zibeon":"zˈɪbiən","Zichri":"zˈɪkɹaɪ",
+"Ziklag":"zˈɪklaɡ","Zilpah":"zˈɪlpə","Ziph":"zˈɪf","Zippor":"zˈɪpɔː","Zipporah":"zɪpˈɔːɹə","Zoar":"zˈəʊɑː","Zobah":"zˈəʊbə","Zophar":"zˈəʊfə",
+"agape":"əɡˈɒpeɪ","anamnesis":"ˌanamnˈiːsɪs","apokalupsis":"əpˌɒkəlˈʊpsɪs","apologia":"ˌapəlˈəʊdʒiə","archegos":"ˌɑːkeɪɡˈɒs","charis":"kˈɑːɹɪs",
+"charisma":"kəɹˈɪzmə","chesed":"hˈɛsɛd","dikaiosune":"dˌɪkaɪəsˈuːneɪ","ego eimi":"ˈɛɡəʊ ˈeɪmi","eikon":"ˈaɪkɒn","elohim":"ˌɛləʊhˈiːm",
+"episkopos":"ɛpˈɪskəpɒs","exousia":"ˌɛksuːsˈiːə","hesed":"hˈɛsɛd","hilasterion":"hˌɪlastˈɛɹiɒn","hodos":"hˈɒdɒs","huiothesia":"hjˌuːiəʊθəsˈiːə",
+"hupostasis":"hjuːpˈɒstəsɪs","kenoo":"kɛnˈɒəʊ","koinonia":"kˌɔɪnəʊnˈiːə","logos":"lˈɒɡɒs","lutron":"lˈuːtɹɒn","makarios":"makˈɑːɹiɒs",
+"martus":"mˈɑːtʊs","mashal":"mɒʃˈɒl","meno":"mˈɛnəʊ","metanoeo":"mˌɛtanəʊˈɛəʊ","metanoia":"mˌɛtənˈɔɪə","musterion":"mˌuːstˈɛɹiɒn",
+"paideia":"paɪdˈeɪə","parakletos":"pˌaɹəklˈeɪtɒs","parousia":"pˌaɹuːsˈiːə","pneuma":"nˈuːmə","porneia":"pɔːnˈeɪə","presbuteros":"pɹɛzbˈuːtəɹɒs",
+"skandalon":"skˈandəlɒn","skenoo":"skeɪnˈɒəʊ","soma":"sˈəʊmə","sozo":"sˈɒdzəʊ","splagchna":"splˈaŋknə","sunagoge":"sˌʊnəɡˈəʊɡeɪ","teleo":"tɛlˈɛəʊ",
+"tetelestai":"tˌɛtɛlˈɛstaɪ","theopneustos":"θˌiːɒpnjˈuːstɒs","theosis":"θiˈəʊsɪs","tsedaqah":"tsˌɛdɒkˈɒ"
 };
