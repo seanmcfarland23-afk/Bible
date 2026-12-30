@@ -1,0 +1,52 @@
+{
+"v": 1,
+"idx": 153,
+"ref": "Exodus 3–4",
+"title": "The burning bush",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A desert shrub catches fire. That happens. What stops an old shepherd is that the fire goes on and the shrub is still there. He walks over to look, and by the end of the conversation he has been told the name of God and has tried five times to get out of the job.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Moses fled Egypt as a failed rescuer and has kept another man’s sheep in Midian ever since. Chapter 2 closed in heaven’s view: God heard, remembered, saw and knew. Now what He knew becomes speech. The four verbs of 2:24–25 return in 3:7, spoken by God Himself.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Moses leads the flock to Horeb and sees the bush (3:1–3). God calls his name twice, stops him at a distance, and has him take off his sandals (3:4–5). He then identifies Himself by the fathers: the God of Abraham, Isaac and Jacob (<a href=\"#/bible/2/3/6\">3:6</a>). The promise made to dead men is still in force.</p><p>The commission follows. God has seen, heard and come down, and He will bring the people up to a good land (3:7–9). Then comes the turn: He will do it by sending Moses (3:10).</p><p>Moses objects five times. Who is he to go (3:11)? God does not answer the question about Moses. He answers with Himself: He will be with him. What name shall he give (3:13)? God gives it (3:14–15), and adds a forecast: the elders will listen, Pharaoh will refuse, God will strike, and Israel will leave with Egyptian silver and gold (3:16–22). What if they do not believe (4:1)? Three signs: the staff that becomes a snake, the hand turned leprous and healed, Nile water turned to blood (4:2–9). He is no speaker (4:10). The One who made the mouth will teach him (4:11–12). The last objection has no reason attached: send someone else (4:13). God is angry, and still accommodates him. Aaron will be the voice (4:14–17).</p><p>Moses sets out with his family and the staff (4:18–20). On the way God gives him the message that frames everything to come: Israel is His firstborn son, and if Pharaoh will not release that son, Pharaoh will lose his own (<a href=\"#/bible/2/4/22\">4:22–23</a>). The tenth plague is announced before the first.</p><p>Then come the strangest three verses in the book (4:24–26). At a night stop the LORD comes to kill him. Zipporah circumcises their son, touches the foreskin to his feet, and the danger passes. The Hebrew does not say whether the one threatened is Moses or the boy, or whose feet are meant. <a href=\"#/comm/MHC/2/4/24\">Matthew Henry on 4:24–26</a> calls it a very difficult passage and takes the fault to be a son left uncircumcised. That much seems clear. The man sent to deliver the covenant people cannot ignore the covenant sign in his own house. The reading ends with Aaron’s kiss, the elders’ belief, and a people bowing in worship (4:27–31).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The bush is a <a href=\"#/word/H5572\">seneh</a>, a thorn bush, and the word sounds like Sinai. Horeb is another name for the same mountain. Removing sandals on sacred ground was common across the ancient Near East, and still is in much of the East.</p><p>The name in 3:14 is built on the verb <a href=\"#/word/H1961\">hayah</a>, to be. God says <i>ehyeh asher ehyeh</i>. The form can be translated “I am who I am” or “I will be what I will be”, since Hebrew verbs mark kind of action, not time. He has just used the same word in 3:12: “I will be with you” is <i>ehyeh</i>. The name in 3:15, written with the four letters YHWH and rendered LORD in English Bibles, looks like the third-person form of the same verb: He is. Jews later stopped pronouncing it and said <i>Adonai</i>, Lord, in its place.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>What does the name claim? The Greek Old Testament rendered it “I am the One who is”. From there Augustine, Aquinas and the Catholic and Orthodox traditions read it as a statement about God’s being: He alone exists of Himself, and everything else exists from Him. The Reformers agreed. <a href=\"#/comm/CALVIN/2/3/14\">Calvin on 3:14</a> notes the Hebrew is future in form and still takes it to mean self-existence and eternity.</p><p>Many modern interpreters, Protestant and Jewish, think that reading asks a philosophical question the passage is not asking. In context, they say, the name is a promise of active presence: He will be there, as He will show Himself to be. Others hear a refusal to be defined or controlled, as magic used divine names to do. These readings need not exclude each other. The One who can promise to be present always is the One whose being depends on nothing.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus uses this passage twice. Arguing with the Sadducees, He quotes 3:6: God is the God of Abraham, Isaac and Jacob in the present tense, so they live to Him and will rise (Mark 12:26–27). And in the temple He says that before Abraham was, “I am”, and the crowd picks up stones (John 8:58–59). They understood whose words He was using. Matthew also takes “Israel is My firstborn son” through Hosea 11:1 and applies it to Jesus coming up out of Egypt (Matthew 2:15). The God who came down to the bush has come down further.</p>"
+}
+],
+"carry": {
+"quote": "I will surely be with you",
+"ref": "Exodus 3:12 (BSB)",
+"question": "Moses asked “Who am I?” and God answered with who He is; which of my objections is really a question about Him?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "The bush is seneh (H5572), a thorny bush", "source": "words 2 3:2; lexicon H5572", "result": "ok"},
+{"claim": "3:14 uses ehyeh, from hayah (H1961), to be, three times; 3:12 ‘I will be with you’ uses the same form", "source": "words 2 3:14, 3:12; lexicon H1961", "result": "ok"},
+{"claim": "The name in 3:15 is YHWH (H3068); the lexicon glosses it ‘the existing One’ and notes it is read with the vowels of Adonai", "source": "words 2 3:2; lexicon H3068", "result": "ok"},
+{"claim": "Matthew Henry calls 4:24–26 ‘a very difficult passage’ and names the sin as neglecting to circumcise the son", "source": "MHC 2 4:24-31", "result": "ok"},
+{"claim": "Calvin: the Hebrew verb is future, ‘I will be what I will be’, of the same force as the present; God is self-existent and eternal", "source": "CALVIN 2 3:14", "result": "ok"},
+{"claim": "Matthew Henry likewise reads 3:14 as self-existence, eternity and unchangeableness", "source": "MHC 2 3:11-15", "result": "ok"},
+{"claim": "Mark 12:26 is a cross-reference for 3:6; John 8:58 for 3:14; Hosea 11:1 for 4:22", "source": "xref 2 3:6, 3:14, 4:22", "result": "ok"},
+{"claim": "4:24 in Hebrew has only ‘him’; the BSB supplies ‘Moses’", "source": "words 2 4:24", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 3:12", "result": "ok"},
+{"claim": "Septuagint rendering of 3:14; Augustine and Aquinas on the name; modern ‘presence’ readings; sandal customs; Matthew 2:15 using Hosea 11:1 – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}

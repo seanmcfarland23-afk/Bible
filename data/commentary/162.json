@@ -1,0 +1,55 @@
+{
+"v": 1,
+"idx": 162,
+"ref": "Exodus 21–23",
+"title": "The Book of the Covenant",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>An ox with a habit of goring, an open pit, a borrowed donkey that dies, a poor man’s cloak taken as security for a loan. After the thunder of Sinai, the first laws God gives are about things like these. The setting is a village, and the question is how people who were slaves last spring should treat each other now that they are free.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The people have heard the ten words and backed away, and Moses has gone into the dark cloud alone (20:21). What he receives there is this collection, which 24:7 will call the Book of the Covenant. It applies the commandments to cases. The people will hear it read aloud before they swear to the covenant.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The first laws given to a nation of freed slaves concern servants (21:1–11). A Hebrew who sells his labour to clear a debt serves six years and goes free in the seventh. A woman sold into a household has the standing of a wife and cannot be resold.</p><p>Next come injuries to persons (21:12–36). Murder is capital, and no altar gives the murderer shelter. Accidental killing is treated differently. Kidnapping a person to sell him is punished by death (<a href=\"#/bible/2/21/16\">21:16</a>). The rule of an eye for an eye appears here (21:23–25). It is a limit on judges: the penalty must match the harm and may not exceed it. <a href=\"#/comm/MHC/2/21/24\">Matthew Henry on 21:24</a> stresses that it was never put in private hands. A master who destroys a servant’s eye or tooth loses the servant (21:26–27).</p><p>Property follows (22:1–15): theft, grazing, fire, goods left in trust, borrowed animals. The penalty is restitution, usually double. Nobody is executed for stealing.</p><p>At 22:18 the form changes from cases to direct commands, and the tone warms. Do not wrong the foreigner, since you were foreigners in Egypt. Do not mistreat the widow or the orphan. Do not charge the poor interest. Return the pledged cloak by sunset, because he sleeps in it. God twice says that He personally will hear the cry of the wronged (22:23, 27). Justice in court must be straight, with no following the crowd, no bribes, and no tilting toward rich or poor (23:1–8). Even an enemy’s lost ox must be brought home (23:4–5).</p><p>Then come the rhythms of rest and worship: a fallow year, a weekly day when even animals and servants breathe, and three pilgrim feasts (23:10–19). The book closes with a promise. God will send an angel ahead of them who carries His name, and the land will be given little by little (23:20–33).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The opening word is <a href=\"#/word/H4941\">mishpat</a> in the plural: judgments, the rulings a judge hands down. Most of chapters 21–22 are case law in the standard ancient form, “if a man does this, then that”. They are samples to train a judge’s sense of justice and do not attempt to cover everything.</p><p>The key social term is <a href=\"#/word/H1616\">ger</a>, the sojourner: a resident outsider without land or clan to protect him. Israel is told to remember from the inside what that is like. In 23:9 the Hebrew says they know the <i>nephesh</i>, the very life, of the sojourner. The ethic rests on the people’s own rescue.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>How do these laws bind the church? Aquinas and the Reformed confessions distinguish moral law, which stands, from ceremonial law, fulfilled in Christ, and civil law, which expired with ancient Israel’s state except for its underlying equity. Lutherans tend to treat the whole code as Israel’s national law, binding on others only where it restates what conscience already knows. Many Baptists and dispensationalists hold that the Mosaic law ended as a unit and that Christians live under the law of Christ.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Two objections. First, the laws resemble older Mesopotamian codes. The goring ox appears in Hammurabi’s laws, and the rule for one ox killing another (21:35) nearly matches a law from Eshnunna. That is true, and it is what one would expect of real law in that world, where a common legal tradition was shared. The differences are just as real. Hammurabi grades penalties by social class and executes for some thefts. Exodus does neither, and it protects the slave’s body by law.</p><p>Second, the code regulates slavery and does not abolish it, and 21:20–21 treats a slave’s death differently from a free man’s. This is the harder objection. Defenders note that most of this was debt service with a term limit, that man-stealing was a capital crime, and that the law restrains an existing institution in a subsistence economy. Critics reply that restraint is not condemnation. Both points stand. The law itself gives the reason that would later undo the practice: you were slaves, and God brought you out.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus quotes the eye-for-eye rule and tells His followers not to use it to settle their own scores (Matthew 5:38–39). He extends 23:4–5 into love for enemies (Matthew 5:44). The price set on a gored slave, thirty shekels of silver (21:32), is the sum Judas accepts for Him (Matthew 26:15). The Lord of the covenant was valued at the compensation rate for a dead servant. Many interpreters, Matthew Henry among them, take the angel who bears God’s name (23:20–21) to be the Son before His incarnation. Others think a created angel is meant. Paul at least is clear that Christ was with Israel in the wilderness (1 Corinthians 10:4, 9).</p>"
+}
+],
+"carry": {
+"quote": "I will hear, for I am compassionate",
+"ref": "Exodus 22:27 (BSB)",
+"question": "Israel was told to treat the outsider well because they remembered being one; what have I been through that should make me gentler with someone?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "21:1 ‘ordinances’ is mishpatim, plural of mishpat (H4941): judgment, justice, ordinance", "source": "words 2 21:1; lexicon H4941", "result": "ok"},
+{"claim": "22:21 and 23:9 use ger (H1616), sojourner: a temporary inhabitant lacking inherited rights; 23:9 says they know the nephesh of the sojourner", "source": "words 2 22:21, 23:9; lexicon H1616", "result": "ok"},
+{"claim": "21:32: thirty shekels; Matthew 26:15 and Zechariah 11:12–13 are cross-references", "source": "words 2 21:32; xref 2 21:32", "result": "ok"},
+{"claim": "22:27 ‘compassionate’ is channun (H2587), gracious", "source": "words 2 22:27; lexicon H2587", "result": "ok"},
+{"claim": "Matthew Henry: the law of retaliation, which Jesus refers to in Matthew 5:38, was not put ‘into the hands of private persons’", "source": "MHC 2 21:22-36", "result": "ok"},
+{"claim": "Matthew Henry reports the ‘created angel’ view of 23:20 and himself applies the angel to Christ", "source": "MHC 2 23:20-33", "result": "ok"},
+{"claim": "Matthew 5:38–40 is a cross-reference for 21:24; Matthew 5:44 for 23:4; 1 Corinthians 10:9–10 for 23:20", "source": "xref 2 21:24, 23:4, 23:20", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 22:27", "result": "ok"},
+{"claim": "Parallels in the laws of Hammurabi and Eshnunna and their class-graded penalties; the name ‘Book of the Covenant’ from 24:7; Aquinas, Reformed, Lutheran and dispensational views of the Mosaic law – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}

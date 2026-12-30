@@ -1,0 +1,51 @@
+{
+"v": 1,
+"idx": 158,
+"ref": "Exodus 13–14",
+"title": "Through the sea",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The quick way from the Nile delta to Canaan was the coast road, about ten days on foot. Egypt had lined it with forts and wells for its own armies. God takes Israel the other way, into empty country, and then tells them to turn around and camp with their backs to the water. By any military reading He has led them into a trap. He says as much Himself (14:3).</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The firstborn of Egypt are dead and Israel is out, hurried along by the Egyptians themselves. Chapter 13 fixes that night in Israel’s life before the story moves on. Then Pharaoh, who gave way in grief, changes his mind once more.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The first instruction is a claim: every firstborn male in Israel belongs to God (13:1–2, 11–16). They were spared, and they are His. Animals are sacrificed, and sons are bought back with a price. Each time a father pays it his child will ask why, and the father will tell the story. The week of unleavened bread is tied to the same telling (13:3–10). Israel is to pass on its faith by answering children’s questions at the table.</p><p>God leads them the long way, since a people just out of slavery is not ready for war (13:17–18). They carry Joseph’s coffin, keeping an oath four centuries old (13:19). And God goes in front of them in a pillar of cloud by day and fire by night (13:21–22).</p><p>Then the turn back toward the sea (14:1–4). Pharaoh takes the bait and musters his chariots. When Israel sees them coming, faith collapses into sarcasm: were there no graves in Egypt (14:10–12)? Moses answers with one of the great sentences of the Old Testament. They are to stand, be still and watch. The LORD will do the fighting (<a href=\"#/bible/2/14/13\">14:13–14</a>). <a href=\"#/comm/MHC/2/14/13\">Matthew Henry on 14:13</a> puts it plainly: they are not to think of saving themselves by fighting or by flight.</p><p>God’s reply has some briskness in it. Why cry out? Go forward (14:15). The cloud moves round behind them and stands between the camps all night. Moses stretches out his hand, an east wind blows until morning, and the sea bed lies open. Israel crosses with water on both sides (14:19–22). The chariots follow. Before dawn their wheels fail, and the Egyptians say what Pharaoh never would: the LORD is fighting for Israel (14:25). The waters return. Not one is left.</p><p>The chapter ends by naming the result. Israel saw, feared the LORD, and believed in Him and in His servant Moses (14:30–31).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The coast road is known from Egyptian sources as the Way of Horus, and excavation has found its chain of forts. The chariot was the decisive weapon of the age: a light two-horse car with a driver and an archer. Six hundred picked chariots was an elite strike force, sent against people on foot with children and herds.</p><p>In 14:13 Moses tells them to see the “salvation” of the LORD. The word is <a href=\"#/word/H3444\">yeshuah</a>: deliverance, rescue, victory. Here it has nothing inward about it. It means getting out alive when an army is behind you. This is the first time the noun is used of something God does for Israel, and the rest of Scripture builds on it. The name Jesus, <i>Yeshua</i>, comes from the same root.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Which sea? The Hebrew is <i>yam</i> <a href=\"#/word/H5488\">suph</a>. “Red Sea” comes from the ancient Greek translation. <i>Suph</i> elsewhere means reeds (2:3), so many scholars translate “Sea of Reeds” and look to the lakes and marshes along the line of the modern Suez Canal. Others keep the Gulf of Suez, and a minority argue for the Gulf of Aqaba, since the same name is used of that gulf in 1 Kings 9:26. The place names in 14:2 were plainly meant to pin the spot down, and none has been identified with certainty.</p><p>Sceptics take the “reed” reading further: a party of slaves slipped through a marsh where chariots bogged down, and the story grew. Against that, the account wants walls of water and an army drowned, and the oldest poetry in the book, in the next chapter, already celebrates exactly that. The text names a natural means, a strong east wind blowing all night, and strong winds are known to drive back shallow water. As with the plagues, the miracle is in the timing and the purpose. There is no Egyptian record of the loss. Since Egypt did not record defeats, that is what one would expect either way, and it cannot settle the matter.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Paul reads the crossing as a baptism: all Israel was baptized into Moses in the cloud and in the sea (1 Corinthians 10:1–2). A people went down into the water as slaves and came up the other side free, with their old master dead behind them. That is his picture of what it means to be joined to Christ. Luke shows Mary and Joseph presenting the infant Jesus under the law of the firstborn from 13:2 (Luke 2:22–23). And on the mountain, Moses himself speaks with Jesus about the departure He is about to accomplish at Jerusalem (Luke 9:31). Luke’s word there is <i>exodos</i>.</p>"
+}
+],
+"carry": {
+"quote": "The LORD will fight for you; you need only to be still.",
+"ref": "Exodus 14:14 (BSB)",
+"question": "Israel was told to be still and then told to go forward; in the thing that frightens me most, which of the two is God asking of me today?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "14:13 ‘salvation’ is yeshuah (H3444): salvation, deliverance, victory", "source": "words 2 14:13; lexicon H3444", "result": "ok"},
+{"claim": "The sea is yam suph (H5488); the word list glosses suph as ‘reeds’; the lexicon notes the Gulf of Suez and the Gulf of Aqaba as referents", "source": "words 2 13:18; lexicon H5488", "result": "ok"},
+{"claim": "14:21: a strong east wind (ruach qadim) all night; 14:25: the wheels were turned aside; 14:31: they believed (aman)", "source": "words 2 14:21, 14:25, 14:31", "result": "ok"},
+{"claim": "Matthew Henry on 14:13: ‘think not to save yourselves either by fighting or flying’", "source": "MHC 2 14:10-14", "result": "ok"},
+{"claim": "Calvin on 14:13: while fear possesses the mind it cannot receive God’s help (read, not cited)", "source": "CALVIN 2 14:13", "result": "ok"},
+{"claim": "1 Corinthians 10:1–2 is a cross-reference for 13:21 and 14:22; Luke 2:23 for 13:2", "source": "xref 2 13:21, 14:22, 13:2", "result": "ok"},
+{"claim": "‘Be still’ in 14:14 is from charash; the lexicon entry H2790 gives only the ‘plough, devise’ sense, so the word is not discussed or linked", "source": "lexicon H2790", "result": "corrected – dropped the planned word note"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 14:14", "result": "ok"},
+{"claim": "The Way of Horus and its forts; chariot crews; proposed crossing sites; 1 Kings 9:26; wind effects on shallow water; Luke 9:31 exodos; first use of yeshuah for God’s act toward Israel – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}

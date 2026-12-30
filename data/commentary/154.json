@@ -1,0 +1,52 @@
+{
+"v": 1,
+"idx": 154,
+"ref": "Exodus 5–6",
+"title": "Bricks without straw",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Egyptian mud bricks were mixed with chopped straw. Take the straw supply away, keep the daily tally the same, and you have a quota no crew can meet. That is the first result of Moses’ obedience. He does exactly what God told him, and everything gets worse.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Yesterday ended well. Aaron met Moses, the elders believed, and the people bowed in worship (4:29–31). Today the two brothers walk into the palace with that confidence behind them. By the end of chapter 5 the same people are calling down judgment on them, and Moses is asking God why He sent him.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The demand is short: the LORD says, release My people to keep a feast to Me (5:1). Pharaoh’s reply sets the question for the next ten chapters. Who is the LORD? He does not know Him and owes Him nothing (<a href=\"#/bible/2/5/2\">5:2</a>). Every plague that follows is an answer to that sentence, and the phrase “you shall know that I am the LORD” will run through them like a refrain.</p><p>Pharaoh treats a request to worship as idleness. He cuts off the straw and keeps the quota (5:6–9). The people scatter to gather stubble. The Hebrew foremen are beaten when the count falls short, and they appeal to Pharaoh, who repeats his charge: they are lazy (5:10–18). Coming out, they meet Moses and Aaron and blame them (5:20–21). Moses takes the complaint straight to God, and he is blunt. Since he spoke in God’s name there has been only harm, and no rescue at all (5:22–23).</p><p>God does not rebuke the prayer. He answers it. Now Moses will see (6:1). Then comes one of the central speeches of the Old Testament (6:2–8). It opens and closes with “I am the LORD”, and between those two statements stand seven promises: He will bring out, deliver, redeem, take them as His people, be their God, bring them in, and give them the land. <a href=\"#/comm/MHC/2/6/6\">Matthew Henry on 6:6–8</a> notes the repetition and says it shames our unbelief that we need it.</p><p>The people cannot take it in. Their spirit is crushed and the labour is too hard (<a href=\"#/bible/2/6/9\">6:9</a>). The text does not scold them for it. Moses draws the obvious conclusion: if Israel will not listen, Pharaoh will not either (6:12).</p><p>At this low point the narrative stops for a genealogy (6:14–25). It starts down the list of Jacob’s sons, reaches Levi, the third, and goes no further. It exists to place Moses and Aaron. It is honest about them too. Their father Amram married his own aunt (6:20), a union the later law forbids (Leviticus 18:12). The list runs on to Aaron’s grandson Phinehas, since the priesthood will come from this line. Then the story resumes where it paused (6:28–30).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Straw binds Nile mud and keeps bricks from cracking as they dry. Egyptian records from the New Kingdom tally bricks against set targets, and tomb paintings show foreign labourers at the work under men with rods. Pharaoh was himself counted a god, the son of Ra. His “I do not know the LORD” is less a confession of ignorance than a refusal to recognize a rival.</p><p>The key word is in 6:6: <a href=\"#/word/H1350\">gaal</a>, to redeem. It is a family word. The redeemer was the near relative who bought back a kinsman sold into slavery, or land the family had lost (Leviticus 25:25, 47–49). When God uses it, He claims the place of Israel’s next of kin. Jewish tradition later tied the four cups of the Passover meal to the first four promises of 6:6–7.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>In 6:3 God says He appeared to the patriarchs as God Almighty, but was not known to them by His name the LORD. Yet Genesis uses that name constantly, and Abraham speaks it (Genesis 15:2, 8). This verse is one of the foundations of the documentary hypothesis. On that view, one source held that the name was first revealed to Moses, another used it from the beginning, and an editor kept both.</p><p>The traditional answer is that “name” in Hebrew means character and reputation, not just a sound. The fathers had the name and the promises. They never saw what the name meant in action: the God who keeps His word by redeeming a people. Matthew Henry takes this line, and so does <a href=\"#/comm/CALVIN/2/6/2\">Calvin on 6:2–3</a>, who says “name” here is not syllables but the knowledge of God’s glory. Some also read the clause as a question: was I not known to them? And some conservatives allow that Moses, writing Genesis, used the familiar name for the God the fathers called by older titles. The tension is real, and each side explains it without strain on its own terms.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament takes its vocabulary of salvation from this speech. Zechariah blesses God for visiting and redeeming His people (Luke 1:68). Peter says the ransom was paid in the blood of Christ, a lamb without blemish (1 Peter 1:18–19). Hebrews supplies the kinsman: the Son took flesh and blood and is not ashamed to call us brothers, so that He might free those held in lifelong slavery (Hebrews 2:11–15). And the covenant promise of 6:7, that they will be His people and He their God, is the last promise in the Bible to be fulfilled (Revelation 21:3).</p>"
+}
+],
+"carry": {
+"quote": "I will redeem you with an outstretched arm",
+"ref": "Exodus 6:6 (BSB)",
+"question": "Israel could not hear good news because their spirit was crushed; what is making it hard for me to hear God’s promises just now?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "6:6 ‘redeem’ is gaal (H1350), to redeem, act as kinsman-redeemer", "source": "words 2 6:6; lexicon H1350", "result": "ok"},
+{"claim": "6:9: they did not listen ‘from shortness of spirit and hard labour’", "source": "words 2 6:9", "result": "ok"},
+{"claim": "6:3: God Almighty is El Shaddai; ‘I made myself known’ is from yada", "source": "words 2 6:3", "result": "ok"},
+{"claim": "6:20: Jochebed is Amram’s father’s sister (dodah)", "source": "words 2 6:20", "result": "ok"},
+{"claim": "Seven first-person promises in 6:6–8, framed by ‘I am the LORD’", "source": "BSB 2 6:6-8", "result": "ok"},
+{"claim": "Matthew Henry: the repeated ‘I will’ shames our unbelief ‘which needs such repetitions’; the patriarchs knew the name but not what it signifies", "source": "MHC 2 6:1-9", "result": "ok"},
+{"claim": "Calvin: by ‘His name’ God does not mean syllables or letters but the knowledge of His glory and majesty; the editor’s note there gives the interrogative reading", "source": "CALVIN 2 6:2", "result": "ok"},
+{"claim": "Revelation 21:3 is a cross-reference for 6:7", "source": "xref 2 6:7", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 6:6", "result": "ok"},
+{"claim": "Straw in brick-making; Egyptian brick tallies and tomb scenes; Pharaoh as son of Ra; the four cups; the documentary hypothesis on 6:3 – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
