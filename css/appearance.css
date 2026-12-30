@@ -1,0 +1,110 @@
+/* Reading appearance (js/appearance.js). Night values below equal the original look. */
+:root{--r-bg:#070f21;--r-fg:#f6f1e4;--r-muted:#a9b4cc;--r-accent:#c9a24a;--r-head:#f0d996;--r-card:#15294d;--r-line:#2a406c;
+  --r-font:Arial,Helvetica,sans-serif;--r-size:var(--fs,18px);--r-lh:1.7;--r-measure:38em;--r-pad:20px;--r-align:left;
+  --p-bg:#f6f1e4;--p-fg:#1d2433;--p-head:#0f1f3d;--p-link:#5a4a1c;--p-muted:#5b6478;--p-rule:#c9b88a;--p-pullbg:#0f1f3d;--p-pullfg:#f0d996;--p-pullsm:#a9b4cc;
+  --p-btn:#0f1f3d;--p-btnfg:#f6f1e4;--p-icon:#f0d996;--p-field:#fffdf6;--p-fieldfg:#1d2433;--p-fieldline:#d8cba6}
+
+/* ---------- Scroll reader ---------- */
+.text{font-family:var(--r-font);font-size:var(--r-size);line-height:var(--r-lh);color:var(--r-fg);text-align:var(--r-align);
+  margin-left:max(calc(var(--r-pad) - 20px),calc((100% - var(--r-measure)) / 2));margin-right:max(calc(var(--r-pad) - 20px),calc((100% - var(--r-measure)) / 2))}
+html.look-justify .text,html.look-justify .page p,html.look-justify .page .hook{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+.text .chh{color:var(--r-head);font-family:Arial,Helvetica,sans-serif;text-align:left}
+.text .vs sup,.grid .cell sup{color:var(--r-accent)!important}
+html.vn-hide .text .vs sup,html.vn-hide .grid .cell sup{display:none}
+html.look-lines .text .vs{display:block;margin-bottom:6px}
+.grid .h{color:var(--r-muted);background:var(--r-bg);font-family:Arial,Helvetica,sans-serif}
+.grid .cell{border-bottom-color:color-mix(in srgb,var(--r-line) 60%,transparent);font-size:calc(var(--r-size) - 2px)}
+.stack .vrow{border-bottom-color:color-mix(in srgb,var(--r-line) 70%,transparent)}
+.stack .alt{color:var(--r-muted);font-size:calc(var(--r-size) - 3px)}
+.stack .alt b{color:var(--r-accent);font-family:Arial,Helvetica,sans-serif}
+.text .note{font-family:Arial,Helvetica,sans-serif;text-align:left}
+html.look-light .vs.speaking{background:rgba(201,162,74,.28)}
+html.look-light .vs.sel{outline-color:var(--r-accent)}
+html.look-light mark{background:rgba(214,170,60,.38)}
+html.look-light .hl-gold{background:rgba(214,170,60,.42)}html.look-light .hl-blue{background:rgba(110,150,230,.32)}html.look-light .hl-green{background:rgba(95,181,154,.34)}html.look-light .hl-rose{background:rgba(214,120,150,.30)}html.look-light .hl-violet{background:rgba(170,132,210,.32)}
+
+/* ---------- Commentary page (Today, #/c, classic commentaries) ---------- */
+.page{background:var(--p-bg);color:var(--p-fg);font-family:var(--r-font);font-size:var(--r-size);line-height:calc(var(--r-lh) - .1)}
+.page h3{color:var(--p-head);font-family:Arial,Helvetica,sans-serif}
+.page .q{color:var(--p-head)}
+.page a{color:var(--p-link);text-decoration-color:color-mix(in srgb,var(--p-link) 45%,transparent)}
+.page .doorway{border-top-color:var(--p-rule)}
+.page .pull{background:var(--p-pullbg);color:var(--p-pullfg)}
+.page .pull small{color:var(--p-pullsm)}
+.page .note{color:var(--p-muted)!important}
+.page .btn.plain{background:var(--p-btn)!important;color:var(--p-btnfg)!important;font-family:Arial,Helvetica,sans-serif}
+html:not(.theme-night) .page .btn.plain{border-color:color-mix(in srgb,var(--p-fg) 18%,transparent)}
+.page .btn svg{stroke:var(--p-icon)!important}
+.page textarea{background:var(--p-field)!important;color:var(--p-fieldfg)!important;border-color:var(--p-fieldline)!important;font-family:var(--r-font)}
+.page .row,.page button{font-family:Arial,Helvetica,sans-serif}
+/* Dark commentary pages (Black, Slate, Dusk) sit on a dark app: give them an edge. */
+html.theme-black .page,html.theme-slate .page,html.theme-dusk .page{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--p-fg) 10%,transparent)}
+
+/* ---------- Search results read in the reading theme ---------- */
+html[data-route=search] main .list{border-color:var(--r-line)}
+html[data-route=search] main .list a,html[data-route=search] main .list .it{background:var(--r-card);color:var(--r-fg);border-bottom-color:var(--r-line)}
+html[data-route=search] main .list a strong{color:var(--r-fg)}
+html[data-route=search] main .list .m{color:var(--r-muted);font-family:var(--r-font);font-size:calc(var(--r-size) - 5px)}
+html[data-route=search] main .list .it.note{color:var(--r-muted)}
+
+/* ---------- Whole-app palette (html.pal = a theme other than Night is in effect for the app) ---------- */
+html.pal .rbar{background:color-mix(in srgb,var(--deep) 97%,transparent)}
+html.pal .btn.gold{color:var(--goldfg,#1a1405)}
+html.pal .btn.gold svg{stroke:currentColor!important}
+html.pal .hero{color:#f6f1e4}
+html.pal .hero .eyebrow{color:#f0d996}
+html.pal .toast{box-shadow:0 6px 20px rgba(0,0,0,.25)}
+html.pal.look-light .sheet-bg{background:rgba(40,30,15,.28)}
+html.pal.look-light .sheet{box-shadow:0 -8px 30px rgba(0,0,0,.12)}
+html.pal.look-light .card,html.pal.look-light .g,html.pal.look-light .collapser{box-shadow:0 1px 2px rgba(60,45,20,.06)}
+html.pal.look-light nav.tabs a.on{color:var(--pale)}
+html.pal.look-light .pill{background:var(--panel)}
+html.pal.look-light .player{box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+/* iPhone draws the status bar text in white (black-translucent): keep it readable on light pages. */
+html.pal.look-light body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--safe-t);background:var(--r-bar);z-index:30;pointer-events:none}
+
+/* ---------- Panel (bottom sheet) ---------- */
+.sheet-bg.lk-bg{background:rgba(0,0,0,.18)}
+.sheet.lk-sheet{gap:0;padding-top:12px;max-height:78vh}
+.lk-head{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:-12px;margin:-12px -16px 0;padding:12px 16px 10px;background:var(--navy);z-index:2}
+.lk-body{display:flex;flex-direction:column;gap:14px;padding-top:4px}
+.lk-preview{background:var(--r-bg);border:1px solid var(--r-line);border-radius:12px;padding:10px 14px 12px;max-height:150px;overflow:hidden;position:relative}
+.lk-preview::after{content:"";position:absolute;left:0;right:0;bottom:0;height:26px;background:linear-gradient(180deg,transparent,var(--r-bg))}
+.lk-pref{font:bold 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--r-head);margin-bottom:6px}
+.lk-preview .text{margin:0}
+.lk-preview .vs{cursor:default}
+.lk-themes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 6px;padding:4px 0 2px}
+.lk-theme{display:flex;flex-direction:column;align-items:center;gap:5px;background:none;border:0;padding:2px;color:var(--mute);font-size:12px;cursor:pointer;min-width:52px}
+.lk-chip{width:48px;height:48px;border-radius:24px;border:1px solid;display:flex;align-items:center;justify-content:center;font:20px/1 Georgia,"DejaVu Serif",serif;box-shadow:0 0 0 2px transparent;transition:box-shadow .15s}
+.lk-theme.on .lk-chip{box-shadow:0 0 0 2px var(--navy),0 0 0 4px var(--gold)}
+.lk-theme.on .lk-tn{color:var(--pale);font-weight:bold}
+.lk-split i{font-style:normal}
+.lk-row{display:flex;flex-direction:column;gap:7px}
+.lk-lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:bold;display:flex;justify-content:space-between}
+.lk-val{letter-spacing:0;text-transform:none;color:var(--pale)}
+.lk-size{display:flex;align-items:center;gap:10px}
+.lk-step{flex:0 0 44px;height:44px;border-radius:10px;background:var(--deep);color:var(--ivory);border:1px solid var(--line);font-family:Georgia,"DejaVu Serif",serif;cursor:pointer;line-height:1}
+.lk-range{flex:1;min-width:0;accent-color:var(--gold);height:30px}
+.lk-seg{display:flex;background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:3px;gap:3px}
+.lk-seg button{flex:1;min-width:0;min-height:40px;border:0;border-radius:7px;background:transparent;color:var(--mute);font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;padding:4px 6px}
+.lk-seg button.on{background:var(--panel);color:var(--ivory);font-weight:bold;box-shadow:inset 0 0 0 1px var(--gold)}
+.lk-ic{width:20px;height:auto;max-height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.lk-fonts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lk-fonts button{min-height:44px;border-radius:10px;background:var(--deep);color:var(--ivory);border:1px solid var(--line);font-size:17px;cursor:pointer;padding:6px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lk-fonts button.on{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold);color:var(--pale)}
+.lk-group{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lk-tog{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;min-height:48px;background:var(--panel);border-bottom:1px solid var(--line);font-size:15px;color:var(--ivory);cursor:pointer}
+.lk-tog:last-child{border-bottom:0}
+.lk-tog small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.lk-switch{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:50px;height:30px;border-radius:15px;background:var(--line);position:relative;cursor:pointer;margin:0;transition:background .2s}
+.lk-switch::before{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:12px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s}
+.lk-switch:not(:checked){box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--mute) 55%,transparent)}
+.lk-switch:checked{background:var(--gold)}
+.lk-switch:checked::before{transform:translateX(20px)}
+.lk-reset{align-self:center;color:var(--mute);font-size:14px;padding:6px}
+.lk-aab{font-family:Georgia,"DejaVu Serif",serif;font-size:17px}
+/* The Aa button in the reader's top bar */
+.rbar .aa{font:17px/20px Georgia,"DejaVu Serif",serif;color:var(--pale);min-width:40px}
+.rbar{gap:6px}
+.rbar .icon{padding:8px 8px}
+.rbar select[aria-label=Chapter]{flex:0 0 auto;min-width:56px}
