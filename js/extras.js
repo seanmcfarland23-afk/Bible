@@ -294,6 +294,22 @@ function finishedBooks(J){var bs=bookState(J).filter(function(x){return x.finish
     return h("button",{class:"it xj-fin",onclick:function(){bookSheet(x,J)}},h("span",{},h("span",{class:"xj-chk",html:svgI(ICON.check)}),b.name,
       h("div",{class:"m",text:plural(b.n,"reading")+(span?" over "+plural(span,"day"):"")})),h("span",{class:"r",text:e?niceDate(e):"Before tracking"}))}))}
 
+// Milestones: dates come from the log; ones not reached yet show how far along you are.
+function milestones(J){var log=J.log.slice().sort(function(a,b){return (a.at||a.date)<(b.at||b.date)?-1:1}),out=[];
+  [1,10,50,100,250,516].forEach(function(n){out.push({t:n===1?"First reading":n===516?"The whole Bible":plural(n,"reading"),date:log.length>=n?log[n-1].date:null,got:(J.p.idx||0)>=n,pr:Math.min(1,(J.p.idx||0)/n),sub:n===516?"All 516 readings":null})});
+  var run=0,prev=null,hit={};J.dates.forEach(function(d){run=prev&&dayDiff(prev,d)===1?run+1:1;prev=d;[7,30,100].forEach(function(n){if(run>=n&&!hit[n])hit[n]=d})});
+  [7,30,100].forEach(function(n){out.splice(out.length-1,0,{t:n+"-day streak",date:hit[n]||null,got:!!hit[n]||J.best>=n,pr:Math.min(1,J.best/n)})});
+  var nt=P().books.filter(function(b){return b.tst==="NT"}),ntEnd=nt[nt.length-1].first+nt[nt.length-1].n;
+  out.splice(out.length-1,0,{t:"New Testament",sub:"All 27 books",date:J.byIdx[ntEnd-1]||null,got:(J.p.idx||0)>=ntEnd,pr:Math.min(1,(J.p.idx||0)/ntEnd)});
+  var half=null,w=0;log.forEach(function(l){var s=P().sections[l.idx];if(s)w+=s.w;if(!half&&w>=P().totalWords/2)half=l.date});
+  out.splice(out.length-1,0,{t:"Halfway",sub:"Half of the Bible\u2019s words",date:half,got:J.st.pctWords>=50,pr:Math.min(1,J.st.pctWords/50)});
+  out.sort(function(a,b){return (b.got?1:0)-(a.got?1:0)||(a.got?((a.date||"9")<(b.date||"9")?-1:(a.date||"9")>(b.date||"9")?1:0):b.pr-a.pr)});
+  var got=out.filter(function(m){return m.got}).length,next=out.filter(function(m){return !m.got}).slice(0,2),shown=out.filter(function(m){return m.got}).concat(next);
+  return h("div",{class:"xj-ms"},shown.map(function(m){return h("div",{class:"xj-m"+(m.got?" got":"")},
+    h("span",{class:"xj-medal","aria-hidden":"true",style:m.got?null:"--p:"+(m.pr*360).toFixed(0)+"deg",html:m.got?svgI(ICON.check):""}),
+    h("span",{class:"xj-mt"},h("b",{text:m.t}),h("span",{class:"note",text:m.got?(m.date?niceDate(m.date):m.sub||"Reached"):(m.pr>=.01?"Next \u00b7 "+Math.floor(m.pr*100)+"% there":"Up next")})))}),
+    got===out.length?null:h("p",{class:"note xj-mnote",text:plural(got,"milestone")+" of "+out.length+" reached"}))}
+
 function renderJourney(parts,q,app){setTab("more");
   if(!S().progress){add(app,h("h2",{class:"xj-h",style:"margin-top:16px",text:"Your journey"}),h("div",{class:"card"},h("p",{class:"note",style:"margin:0",text:"Choose your starting point on Today and your reading days will appear here."}),h("a",{class:"btn gold",style:"align-self:flex-start",href:"#/today",text:"Go to Today"})));return}
   var J=journeyData(),st=J.st;
@@ -310,6 +326,7 @@ function renderJourney(parts,q,app){setTab("more");
     statTile(A.fmt(st.sectionsDone),"Readings done","of "+st.totalSections)));
   // Calendar
   add(app,h("section",{class:"card"},h("h3",{text:"Reading days"}),heatmap(J)));
+  add(app,h("section",{class:"card"},h("h3",{text:"Milestones"}),milestones(J)));
   // Pace
   var pace=h("section",{class:"card"},h("h3",{text:"Pace"}));
   if(!J.left)add(pace,h("p",{style:"margin:0",text:"Every reading is complete. Well done, good and faithful reader."}));
