@@ -315,7 +315,8 @@ function renderReader(o){
   trSel.onchange=function(){S.settings.tr=trSel.value;save();render()};
   var bar=h("div",{class:"rbar"},bookSel,chSel,h("span",{class:"grow"}),trSel,
     h("button",{class:"icon","aria-label":"Compare translations",onclick:compareSheet,html:icon("cols")}),
-    h("button",{class:"icon","aria-label":"Listen",onclick:function(){listenChoice(null)},html:icon("speaker")}));
+    h("button",{class:"icon","aria-label":"Listen",onclick:function(){listenChoice(null)},html:icon("speaker")}),
+    window.Appearance?h("button",{class:"icon aa","aria-label":"Reading appearance",onclick:function(){Appearance.openPanel()},text:"Aa"}):null);
   add(app,bar);
   var head=h("div",{});
   if(rIdx!=null){var r2=reading(rIdx);add(head,h("div",{class:"card reading",style:"margin-top:4px"},h("div",{class:"sub",text:"Reading "+(rIdx+1)+" of 516"+(S.progress&&S.progress.idx===rIdx?" · today":"")}),h("h2",{text:r2.ref}),h("div",{class:"title",text:r2.title}),
@@ -608,14 +609,16 @@ function offlineVoiceSection(){
 function renderMore(){
   add(app,h("h2",{style:"margin-top:16px",text:"More"}));
   // Display
+  // Text size and one verse per line live in the Reading appearance card (js/appearance.js) when it is loaded.
+  var look=window.Appearance&&Appearance.moreSection?Appearance.moreSection():null;if(look)add(app,look);
   var fs=h("input",{type:"range",min:"14",max:"26",value:String(S.settings.fs),style:"width:100%"});
   fs.oninput=function(){S.settings.fs=Number(fs.value);applyFont();save()};
   var lines=h("input",{type:"checkbox",checked:S.settings.lines,style:"width:22px;height:22px"});lines.onchange=function(){S.settings.lines=lines.checked;save()};
   var vsel=h("select",{class:"f"});function fillVoices(){vsel.textContent="";var cur=pickVoice();voices().forEach(function(v){vsel.appendChild(h("option",{value:v.voiceURI,text:v.name+" ("+v.lang+")"}))});if(cur)vsel.value=cur.voiceURI}
   fillVoices();if(synth)synth.addEventListener&&synth.addEventListener("voiceschanged",fillVoices);
   vsel.onchange=function(){S.settings.voice=vsel.value;save()};
-  add(app,h("section",{class:"card"},h("h3",{text:"Reading"}),h("label",{class:"f"},"Text size",fs),
-    h("label",{class:"f",style:"flex-direction:row;align-items:center;gap:10px"},lines,"One verse per line"),
+  add(app,h("section",{class:"card"},h("h3",{text:look?"Listening":"Reading"}),look?null:h("label",{class:"f"},"Text size",fs),
+    look?null:h("label",{class:"f",style:"flex-direction:row;align-items:center;gap:10px"},lines,"One verse per line"),
     h("label",{class:"f"},"Phone\u2019s voice (Siri)",vsel,h("span",{class:"note",text:"For a better voice: iPhone Settings › Accessibility › Spoken Content › Voices › English, then download an Enhanced or Premium voice."})),
     h("button",{class:"btn small plain",onclick:function(){primeSpeech("phone");speakQueue([{t:"In the beginning was the Word, and the Word was with God, and the Word was God."}],"Voice test","phone")},text:"Test phone\u2019s voice"})));
   // Offline voice

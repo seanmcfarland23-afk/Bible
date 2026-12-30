@@ -15,6 +15,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="css/app.css?v=11">
+<link rel="stylesheet" href="css/appearance.css?v=11">
 <script>
 // Size the app to the whole screen. Home Screen apps on iPhone can report a viewport
 // shorter than the screen; in that mode use the screen's own height instead.
@@ -24,6 +25,7 @@
 fit();["resize","orientationchange","pageshow"].forEach(function(e){window.addEventListener(e,function(){fit();setTimeout(fit,300)})});
 document.addEventListener("visibilitychange",function(){if(!document.hidden)setTimeout(fit,100)})})();
 </script>
+<script src="js/appearance.js?v=11"></script>
 <script>window.APP_VERSION="1.5.0";</script>
 </head>
 <body>
