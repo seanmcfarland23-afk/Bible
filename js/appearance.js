@@ -57,7 +57,7 @@ var MEASURE={narrow:"30em",medium:"38em",wide:"48em"};
 var PAD={narrow:14,normal:20,wide:32};
 var DEF={theme:"night",font:"arial",size:18,lh:"normal",measure:"medium",pad:"normal",align:"left",vnums:true,lines:false,app:false};
 // Routes that are reading surfaces: the whole screen takes the reading theme there.
-var READING_ROUTES=["read","bible"];
+var READING_ROUTES=["read","bible","pages"];
 
 var S=null;            // the app's state once BibleApp is ready
 var look=null;         // current settings object (S.settings.look once joined)
