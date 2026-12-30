@@ -72,7 +72,7 @@ var PLAN=null,TRS=[],TRMAP={};
 // Extension points for feature modules (pager.js, appearance.js, extras.js, ...):
 // routes[name](parts,query,appEl) renders #/name/...; more/today: functions returning an
 // element (or null) added to those pages; verse(canon,ch,v,code): buttons for the verse sheet.
-var HOOKS={routes:{},more:[],today:[],verse:[]};
+var HOOKS={routes:{},more:[],today:[],verse:[],reader:[]};
 function bookNoOfPlanBook(bi){return CANON.indexOf(PLAN.books[bi].name)+1}
 function chaptersOf(s){var m=s.ref.match(/ (\d+)(?:–(\d+))?$/);if(!m)return [1,1];return [Number(m[1]),Number(m[2]||m[1])]}
 function derive(idx){
@@ -327,6 +327,7 @@ function renderReader(o){
     HOOKS.routes.pages?h("a",{class:"note",href:"#/pages/b/"+canon+"/"+ch1,text:"Pages"}):null,
     h("a",{class:"note esv",href:"https://www.esv.org/"+encodeURIComponent(CANON[canon-1]).replace(/%20/g,"+")+"+"+ch1+"/",target:"_blank",rel:"noopener",text:"ESV ↗"})))}
   add(app,head);
+  var rinfo={canon:canon,ch1:ch1,ch2:ch2,tr:tr,reading:rIdx,bar:bar,head:head};HOOKS.reader.forEach(function(f){try{f(null,rinfo)}catch(e){console.error(e)}});
   var cmp=(setts.cmp||[]).filter(function(x){return x!==tr});
   if(cmp.length){add(app,h("div",{class:"cmp"},"Comparing:",h("span",{class:"chip",text:TRMAP[tr].short}),cmp.map(function(code){return h("span",{class:"chip"},TRMAP[code].short,h("button",{"aria-label":"Remove "+TRMAP[code].short,onclick:function(){S.settings.cmp=S.settings.cmp.filter(function(x){return x!==code});save();render()},text:"×"}))}),
     h("button",{class:"linkbtn",onclick:function(){S.settings.layout=layoutMode(cmp.length)==="grid"?"stack":"grid";save();render()},text:layoutMode(cmp.length)==="grid"?"Stack":"Side by side"})))}
@@ -363,6 +364,7 @@ function renderReader(o){
             var w=t.find(function(x){return x.n===v.n});row.appendChild(h("span",{class:"alt"},h("b",{text:TRMAP[code].short+(w&&w.label?" "+w.label:"")}),w&&w.t?w.t:"–"))});
           st.appendChild(row)});body.appendChild(st)}
     });
+    rinfo.mode=mode;HOOKS.reader.forEach(function(f){try{f(body,rinfo)}catch(e){console.error(e)}});
     if(focusV){var el=body.querySelector('[data-v="'+canon+"."+ch1+"."+focusV+'"]');if(el){el.classList.add("sel");setTimeout(function(){el.scrollIntoView({block:"center"})},50)}}
   })}
 function layoutMode(n){var l=S.settings.layout;if(l==="grid"||l==="stack")return l;return (window.innerWidth>=700||n<=1)?"grid":"stack"}
