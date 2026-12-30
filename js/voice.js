@@ -253,8 +253,10 @@
     return { type: "say", text: p.text, ipa: p.ipa, plain: VT ? VT.normalize(raw) : p.text, pause: VT ? VT.pauseAfter(raw) : 0.25,
       scales: [inf.noise_scale, (v.pace || 1) / sr, inf.noise_w], rate: sr };
   }
+  // A clip made at another speed is still used (playback makes up the difference), so
+  // changing the speed mid-reading never waits for clips to be made again.
   function synth(raw, rate) {
-    var sr = synthRate(rate), key = sr + "|" + raw;
+    var sr = synthRate(rate), key = raw;
     if (cache[key]) return cache[key];
     var p = ensure().then(function () {
       var m = job(raw, rate);
