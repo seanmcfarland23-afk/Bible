@@ -474,7 +474,7 @@ function listenFrom(startKey){
   Promise.all(chs.map(function(c){return chapterVerses(tr,st.canon,c)})).then(function(all){
     var q=[];all.forEach(function(vs,i){if(!vs)return;q.push({t:CANON[st.canon-1]+", chapter "+chs[i]+".",pos:CANON[st.canon-1]+" "+chs[i]});vs.forEach(function(v){if(v.t)q.push({t:spoken(v.t),k:vkey(st.canon,chs[i],v.n),pos:CANON[st.canon-1]+" "+chs[i]+":"+v.n})})});
     var start=0;if(startKey){start=q.findIndex(function(x){return x.k===startKey});if(start<0)start=0}
-    speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);if(startKey){start=SP.q.findIndex(function(x){return x.k===startKey||(x.ks&&x.ks.indexOf(startKey)>=0)});if(start<0)start=0}SP.i=start;if(start){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
+    speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);if(startKey){start=SP.q.findIndex(function(x){return x.k===startKey||(x.ks&&x.ks.indexOf(startKey)>=0)});if(start<0)start=0}SP.i=start;if(start){SP.cur=null;if(SP.engine==="offline")OfflineVoice.stop();else if(synth)synth.cancel();setTimeout(speakNext,60)}
   }).catch(function(){toast("That text isn't saved offline yet.")})}
 // iPhone only lets speech start during a tap. Speak a silent word right away so the
 // real reading, which starts after the passage loads, is allowed to follow.
@@ -702,7 +702,7 @@ function importBackup(){
     var how=confirm("Restore this backup from "+new Date(x.exported).toLocaleString()+"?\n\n"+cnt+(d.progress?", on reading "+(d.progress.idx+1):"")+".\n\nOK replaces what's on this phone. Cancel to merge instead (keeps both; your current progress stays).");
     if(how){S.progress=d.progress||S.progress;S.hl=d.hl||{};S.notes=d.notes||{};S.rnotes=d.rnotes||{};S.journal=d.journal||{};if(d.settings)S.settings=Object.assign(S.settings,d.settings)}
     else{["hl","notes","rnotes","journal"].forEach(function(k){S[k]=Object.assign({},d[k]||{},S[k])});if(!S.progress)S.progress=d.progress}
-    save();toast("Backup restored.");history.replaceState(null,"","#/today");render()}).catch(function(){toast("That file isn't a backup from this app.",4000)})};
+    save();applyFont();if(window.Appearance)Appearance.apply();toast("Backup restored.");history.replaceState(null,"","#/today");render()}).catch(function(){toast("That file isn't a backup from this app.",4000)})};
   inp.click()}
 
 // ---------- Boot ----------

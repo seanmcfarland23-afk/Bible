@@ -27,7 +27,7 @@ el.addEventListener("ended",function(){if(P.sleepAt===-1){stop();A.toast("Sleep 
 el.addEventListener("timeupdate",function(){if(P.bar){var t=P.bar.querySelector(".pos");if(t)t.textContent=fmtT(el.currentTime)+" / "+fmtT(el.duration)+(P.sleepAt>0?" · sleep "+new Date(P.sleepAt).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):P.sleepAt===-1?" · stops after this chapter":"")}});
 function fmtT(s){if(!isFinite(s))return "–";s=Math.floor(s);return Math.floor(s/60)+":"+pad(s%60,2)}
 function rate(){return (A.state().settings.arate)||1}
-function play(items,label){try{speechSynthesis.cancel()}catch(e){}document.querySelectorAll(".player").forEach(function(x){x.remove()});
+function play(items,label){if(A.stopSpeech)A.stopSpeech();else{try{speechSynthesis.cancel()}catch(e){}}document.querySelectorAll(".player").forEach(function(x){x.remove()});
   P.q=items;P.i=0;P.label=label;bar();load()}
 function stop(){el.pause();clearTimeout(P.sleepT);P.sleepAt=0;if(P.bar){P.bar.remove();P.bar=null}document.body.classList.remove("playing")}
 function bar(){if(P.bar)P.bar.remove();
