@@ -116,9 +116,11 @@ function chapterVerses(code,canon,ch){
   if(!trAvail(code,canon))return Promise.resolve(null);
   return getBook(code,canon).then(function(B){
     var m=remap(code,canon,ch),out=[];
-    if(!m){(B[ch-1]||[]).forEach(function(t,i){out.push({n:i+1,t:t})});return out}
-    m.forEach(function(seg){var src=B[seg[0]-1]||[];for(var v=seg[1];v<=Math.min(seg[2],src.length);v++){out.push({n:seg[3]+v-seg[1],t:src[v-1],label:seg[0]+":"+v})}});
+    if(!m){(B[ch-1]||[]).forEach(function(t,i){out.push({n:i+1,t:tidy(t)})});return out}
+    m.forEach(function(seg){var src=B[seg[0]-1]||[];for(var v=seg[1];v<=Math.min(seg[2],src.length);v++){out.push({n:seg[3]+v-seg[1],t:tidy(src[v-1]),label:seg[0]+":"+v})}});
     return out})}
+// Older texts (YLT, Darby, ...) use "--" for a dash; show the en dash instead.
+function tidy(t){return t&&t.indexOf("--")>=0?t.replace(/\s*--+\s*/g," \u2013 "):t}
 
 // ---------- Commentary data ----------
 var COMM_INDEX=null;
