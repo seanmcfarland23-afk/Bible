@@ -173,3 +173,28 @@ html.look-light .pg-cover .pg-art{left:50%;right:auto;width:min(78%,420px);trans
 html.look-light .pg-cover .pg-fade{background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(0,0,0,.18) 100%)}
 html.look-light .pg-cover .pg-chn{background:linear-gradient(180deg,var(--r-fg,#45341f) 40%,var(--acc) 140%);-webkit-background-clip:text;background-clip:text}
 @media (max-height:520px){html.look-light .pg-cover .pg-art{display:none}}
+
+/* Scroll | Pages switch in the reader's chapter header (js/pager.js provides Pages) */
+.modesw{display:inline-flex;border:1px solid var(--line);border-radius:16px;overflow:hidden;letter-spacing:.06em}
+.modesw button{border:0;background:transparent;color:var(--mute);font:bold 12px/1 var(--font);text-transform:uppercase;letter-spacing:.08em;padding:9px 12px;min-height:34px;cursor:pointer}
+.modesw button.on{background:var(--panel);color:var(--pale)}
+.pager.chrome-top .pg-bot{opacity:0;transform:translateY(100%);pointer-events:none}
+.pager.chrome-top .pg-hair{opacity:1}
+
+/* Go to: book and chapter grids */
+.pg-trs{display:flex;flex-wrap:wrap;gap:6px}
+.pg-trc{border:1px solid var(--line,#2a406c);background:var(--deep,#070f21);color:var(--ivory,#f6f1e4);border-radius:16px;padding:8px 12px;font-size:14px;min-height:36px;cursor:pointer}
+.pg-trc.on{border-color:var(--gold,#c9a24a);color:var(--pale,#f0d996)}
+.pg-trc[disabled]{opacity:.4}
+.pg-nav{display:flex;flex-direction:column;gap:8px}
+.pg-grid{display:grid;gap:6px}
+.pg-grid.books{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pg-grid.chs{grid-template-columns:repeat(auto-fill,minmax(52px,1fr))}
+.pg-grid button{min-height:42px;border:1px solid var(--line,#2a406c);background:var(--deep,#070f21);color:var(--ivory,#f6f1e4);border-radius:8px;font-size:14px;padding:6px 4px;cursor:pointer;line-height:1.15}
+.pg-grid button.on{border-color:var(--gold,#c9a24a);color:var(--pale,#f0d996);box-shadow:inset 0 0 0 1px var(--gold,#c9a24a)}
+
+/* Follow along (js/follow.js) */
+.follow-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--safe-b,0px) + 128px);z-index:36;display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--gold,#c9a24a);background:var(--panel,#15294d);color:var(--pale,#f0d996);border-radius:20px;padding:10px 16px;min-height:40px;font:bold 14px/1 var(--font,Arial,sans-serif);box-shadow:0 8px 24px rgba(0,0,0,.35);cursor:pointer}
+.follow-pill svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2}
+body.pager-open .follow-pill{bottom:calc(var(--safe-b,0px) + 76px)}

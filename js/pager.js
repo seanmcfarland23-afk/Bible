@@ -73,7 +73,7 @@ function build(sp){
   var u0=makeUnit(sp);
   P={root:root,scroller:scroller,M:{page:mPage,body:mBody,flow:mFlow},units:[u0],pages:[],cur:-1,origin:outside&&!/^#\/(notes\/|word|xref|comm|c\/)/.test(outside)?outside:(P0origin||"#/today"),
     chromeOn:false,loading:false,sig:"",fontGen:0,userAt:0,resumeKey:u0.key,startUnit:u0};
-  P0origin=P.origin;
+  P0origin=P.origin;setReader(u0);
   buildChrome();
   add(root,scroller,mPage,P.chrome.top,P.chrome.bot,P.chrome.hair);
   document.body.appendChild(root);document.body.classList.add("pager-open");
@@ -83,7 +83,7 @@ function build(sp){
   loadUnit(u0).then(function(){if(!P||P.units[0]!==u0)return;
     P.sig=sig();appendUnitPages(u0);P.lastPaginateMs=Math.round(performance.now()-t0);
     var a=getPos(u0.key);P.resumed=!!a&&!/^t:/.test(a);
-    gotoAnchor(u0,a||"",false);if(P.resumed)showChrome(true);
+    gotoAnchor(u0,a||"",false);showChrome(true,!P.resumed);
     if(u0.commP)u0.commP.then(function(){if(P&&P.units.indexOf(u0)>=0&&u0.comm&&!u0.commBuilt)rebuildUnit(u0);else if(P&&P.pendingAnchor&&P.pendingAnchor.u===u0)resolvePending()});
     try{root.focus({preventScroll:true})}catch(e){}})}
 var P0origin=null;
@@ -93,7 +93,8 @@ function destroy(){if(!P)return;var p=P;P=null;
   window.removeEventListener("resize",p.onResize);window.removeEventListener("keydown",p.onKey,true);
   if(document.fonts&&document.fonts.removeEventListener)document.fonts.removeEventListener("loadingdone",p.onFonts);
   p.root.remove();document.body.classList.remove("pager-open")}
-function close(){var to=P&&P.origin||"#/today";if(to===location.hash)to="#/today";A.go(to)}
+function close(){var u=P&&curUnit();if(u&&u.kind==="b"){A.go("#/bible/"+u.canon+"/"+u.ch1);return}
+  var to=P&&P.origin||"#/today";if(to===location.hash||isPagesHash(to))to="#/today";A.go(to)}
 
 // ---------- Measurement ----------
 function sig(){var f=P.M.flow,cs=getComputedStyle(f);P.M.page.className="pg pg-text pg-measure";
@@ -304,7 +305,7 @@ function pageChanged(){var p=P.pages[P.cur];if(!p)return;if(!P.relaying)P.sticky
   P.pages.forEach(function(x,j){if(Math.abs(j-P.cur)<=1)x.el.classList.toggle("on",j===P.cur);else if(x.el.classList.contains("on"))x.el.classList.remove("on")});
   if(P.cur>0&&!P.hintDone){P.hintDone=true;P.root.querySelectorAll(".pg-hint").forEach(function(e){e.remove()})}
   var u=p.type==="next"?p.u:p.u;
-  if(u!==P.curUnit){P.curUnit=u;if(location.hash!==u.hash){try{history.replaceState(null,"",u.hash)}catch(e){}}
+  if(u!==P.curUnit){P.curUnit=u;setReader(u);if(u.kind==="b"){St().settings.lastBible=[u.canon,u.ch1]}if(location.hash!==u.hash){try{history.replaceState(null,"",u.hash)}catch(e){}}
     document.documentElement.style.setProperty("--accent",u.accent)}
   if(p.el.querySelector(".pg-art canvas")&&window.Scene&&P.sceneEl!==p.el){P.sceneEl=p.el;try{Scene.attach(p.el.querySelector(".pg-art canvas"),u.motif)}catch(e){}}
   update();maybeLoadMore()}
@@ -327,8 +328,8 @@ function buildChrome(){
     h("div",{class:"pg-prog"},h("i",{})));
   var hair=h("div",{class:"pg-hair","aria-hidden":"true"},h("i",{}));
   P.chrome={top:top,bot:bot,hair:hair}}
-function showChrome(auto){if(!P)return;P.chromeOn=true;P.root.classList.add("chrome");clearTimeout(P.hideT);P.hideT=setTimeout(function(){if(P&&!document.querySelector(".sheet"))hideChrome();else if(P)showChrome()},auto?3200:4500)}
-function hideChrome(){if(!P)return;P.chromeOn=false;P.root.classList.remove("chrome");clearTimeout(P.hideT)}
+function showChrome(auto,topOnly){if(!P)return;P.chromeOn=true;P.root.classList.add("chrome");P.root.classList.toggle("chrome-top",!!topOnly);clearTimeout(P.hideT);P.hideT=setTimeout(function(){if(P&&!document.querySelector(".sheet"))hideChrome();else if(P)showChrome()},auto?3200:4500)}
+function hideChrome(){if(!P)return;P.chromeOn=false;P.root.classList.remove("chrome","chrome-top");clearTimeout(P.hideT)}
 function update(){if(!P)return;var p=P.pages[P.cur],c=P.chrome;if(!p)return;var u=p.u;
   c.top.querySelector(".pg-ref").textContent=fixR(u.ref);c.top.querySelector(".pg-tr").textContent=(A.TRMAP()[u.code]||{}).short||u.code;
   var pos="",left="",frac=0,tp=u.pages.filter(function(x){return x.type==="text"});
@@ -353,14 +354,14 @@ function act(name,btn){var u=curUnit();if(!u)return;
   if(name==="notes"){A.go("#/notes/"+u.idx);return}
   if(name==="restart"){gotoAnchor(u,"",true,true);showChrome();return}
   if(name==="journal")return journalSheet(u);
-  if(name==="tr")return trSheet();
+  if(name==="tr")return u.kind==="b"?navSheet(u):trSheet();
   if(name==="aa"){if(window.Appearance&&Appearance.openPanel){Appearance.openPanel(function(){setTimeout(function(){relayout()},30)})}else textSheet();return}
   if(name==="menu")return menuSheet(u)}
 function scrollHash(u){return u.kind==="r"?"#/read/"+u.idx:"#/bible/"+u.canon+"/"+u.ch1}
-function styleSwitch(){var cur=readMode();
+function styleSwitch(key){key=key||"readMode";var cur=St().settings[key]==="scroll"?"scroll":key==="bibleMode"&&St().settings[key]!=="pages"?"scroll":"pages";
   var row=h("div",{class:"pg-seg",role:"radiogroup","aria-label":"Reading style"});
   [["pages","Pages","Full screen, swipe page by page"],["scroll","Scroll","One long page"]].forEach(function(o){
-    var b=h("button",{role:"radio","aria-checked":String(cur===o[0]),class:cur===o[0]?"on":"",onclick:function(){St().settings.readMode=o[0];A.save();row.querySelectorAll("button").forEach(function(x){var on=x===b;x.className=on?"on":"";x.setAttribute("aria-checked",String(on))})}},h("b",{text:o[1]}),h("small",{text:o[2]}));row.appendChild(b)});
+    var b=h("button",{role:"radio","aria-checked":String(cur===o[0]),class:cur===o[0]?"on":"",onclick:function(){St().settings[key]=o[0];A.save();row.querySelectorAll("button").forEach(function(x){var on=x===b;x.className=on?"on":"";x.setAttribute("aria-checked",String(on))})}},h("b",{text:o[1]}),h("small",{text:o[2]}));row.appendChild(b)});
   return row}
 function menuSheet(u){
   A.openSheet(h("h3",{text:fixR(u.ref)}),
@@ -369,8 +370,23 @@ function menuSheet(u){
       h("a",{class:"btn plain",href:scrollHash(u),onclick:function(){A.closeSheet()},text:"Scroll view"}),
       u.kind==="r"?h("a",{class:"btn plain",href:"#/c/"+u.idx,text:"Commentary page"}):null,
       u.kind==="r"?h("a",{class:"btn plain",href:"#/notes/"+u.idx,text:"Notes for this reading"}):null),
-    h("div",{class:"lbl",text:"Reading style for the Read button"}),styleSwitch(),
+    h("div",{class:"lbl",text:u.kind==="r"?"Reading style for the Read button":"Reading style for the Bible tab"}),styleSwitch(u.kind==="r"?"readMode":"bibleMode"),
     h("p",{class:"note",style:"margin:0",text:"Tip: tap the page to show or hide these controls. Press and hold a verse to highlight it or add a note."}))}
+// Jump to any book and chapter, and switch translation (Bible-tab chapters).
+function navSheet(u){var body=h("div",{class:"pg-nav"});
+  var trs=h("div",{class:"pg-trs",role:"group","aria-label":"Translation"});
+  A.translations().forEach(function(t){var okT=A.trAvail(t.code,u.canon);trs.appendChild(h("button",{class:"pg-trc"+(t.code===u.code?" on":""),disabled:!okT,"aria-pressed":String(t.code===u.code),
+    onclick:function(){A.closeSheet();setTr(t.code)},text:t.short}))});
+  function books(){body.textContent="";
+    [["Old Testament",1,39],["New Testament",40,66]].forEach(function(g){var grid=h("div",{class:"pg-grid books"});
+      for(var b=g[1];b<=g[2];b++)(function(b){grid.appendChild(h("button",{class:b===u.canon?"on":"",onclick:function(){chapters(b)},text:CANON[b-1]}))})(b);
+      add(body,h("div",{class:"lbl",text:g[0]}),grid)})}
+  function chapters(b){body.textContent="";var grid=h("div",{class:"pg-grid chs"});
+    for(var c=1;c<=A.CHAPTERS[b-1];c++)(function(c){grid.appendChild(h("button",{class:b===u.canon&&c===u.ch1?"on":"",onclick:function(){A.closeSheet();A.go("#/pages/b/"+b+"/"+c)},text:String(c)}))})(c);
+    add(body,h("div",{class:"row",style:"justify-content:space-between"},h("div",{class:"lbl",text:CANON[b-1]}),h("button",{class:"linkbtn",onclick:books,text:"‹ All books"})),grid);
+    if(A.CHAPTERS[b-1]===1){A.closeSheet();A.go("#/pages/b/"+b+"/1")}}
+  chapters(u.canon);
+  A.openSheet(h("h3",{text:"Go to"}),h("div",{class:"lbl",text:"Translation"}),trs,body)}
 function trSheet(){var u=curUnit(),list=h("div",{class:"list"});
   A.translations().forEach(function(t){var okT=A.trAvail(t.code,u.canon),on=t.code===u.code;
     list.appendChild(h("button",{class:"it pg-tri"+(on?" on":""),disabled:!okT,onclick:function(){A.closeSheet();setTr(t.code)}},h("span",{},t.name,h("div",{class:"m",text:okT?t.year:"Not available for "+CANON[u.canon-1]})),h("span",{class:"r",text:on?"✓":t.short})))});
@@ -398,7 +414,7 @@ function openVerse(el){var k=el.getAttribute("data-v").split(".").map(Number),u=
   setReader(u);hideChrome();A.verseSheet(k[0],k[1],v,u.code,el)}
 // The speech code scrolls the speaking verse into view; turn to its page instead.
 function scrollVerseIntoView(){if(!P)return;var pg=this.closest(".pg");if(!pg)return;var p=P.pages.filter(function(x){return x.el===pg})[0];
-  if(!p||p.i===P.cur)return;if(Date.now()-P.userAt<4000)return;goPage(p.i,true)}
+  if(!p||p.i===P.cur)return;if(Date.now()-P.userAt<5000)return;goPage(p.i,true)}
 // Keep every piece of a split verse in step (highlight colour, speaking).
 function syncVerse(el){var k=el.getAttribute("data-v");if(!k||!el._it)return;
   var parts=P.scroller.querySelectorAll('[data-v="'+k+'"]'),speaking=el.classList.contains("speaking");
@@ -439,6 +455,7 @@ function wire(){var R=P.root,sc=P.scroller,lp=null,lpFired=false;
 // ---------- Registration ----------
 A.hooks.routes.pages=open;
 A.hooks.more.push(function(){return h("section",{class:"card"},h("h3",{text:"Reading style"}),
-  h("p",{class:"note",style:"margin:0",text:"What the Read button on Today opens. Pages is a full-screen reader you swipe through one screen at a time; Scroll is one long page."}),styleSwitch())});
+  h("p",{class:"note",style:"margin:0",text:"Pages is a full-screen reader you swipe through one screen at a time; Scroll is one long page."}),
+  h("div",{class:"lbl",text:"The Read button on Today"}),styleSwitch("readMode"),h("div",{class:"lbl",text:"The Bible tab"}),styleSwitch("bibleMode"))});
 window.Pager={open:function(idx){A.go("#/pages/"+idx)},state:function(){return P},relayout:function(){relayout(true)}};
 })();
