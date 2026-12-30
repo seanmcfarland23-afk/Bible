@@ -234,12 +234,12 @@ function paginateUnit(u){var pages=[];
   function P1(el,type,anchor,extra){var o={el:el,u:u,type:type,anchor:anchor};for(var k in extra)o[k]=extra[k];pages.push(o)}
   var textCount=0,built=[];
   u.chapters.forEach(function(c){
-    if(!c.verses||!c.verses.length){built.push({c:c,pgs:null});return}
+    if(!c.verses||!c.verses.some(function(v){return v.t})){built.push({c:c,pgs:null});return}
     var pgs=paginateText(u,c);textCount+=pgs.length;built.push({c:c,pgs:pgs})});
   var n=0;
   built.forEach(function(b,ci){var ch=b.c.ch;
     P1(titlePage(u,ch,ci===0),"title","t:"+ch);
-    if(!b.pgs){P1(emptyText(u,ch,b.c.verses===null?"This chapter isn't saved on this phone yet and you're offline. Download translations under More › Offline library.":"This chapter isn't in this translation."),"text","v:"+u.canon+"."+ch+".1",{ch:ch,items:[]});return}
+    if(!b.pgs){P1(emptyText(u,ch,b.c.verses===null?"This chapter isn't saved on this phone yet and you're offline. Download translations under More › Offline library.":b.c.verses.length?"This chapter's text is missing from the app's copy of this translation. Tap the page, then the translation name at the top, to choose another.":"This chapter isn't in this translation."),"text","v:"+u.canon+"."+ch+".1",{ch:ch,items:[]});return}
     b.pgs.forEach(function(pg){n++;var it=pg.items[0];var w=0;pg.items.forEach(function(x){var ww=x.v._w||(x.v._w=words(x.v._t||fixR(x.v.t)));w+=(x.to==null?ww.length:x.to)-x.from});
       P1(textPage(u,ch,pg,n,textCount),"text","v:"+u.canon+"."+ch+"."+it.v.n+(it.from?"@"+it.from:""),{ch:ch,items:pg.items,tn:n,tt:textCount,words:w})})});
   u.commBuilt=!!u.comm;

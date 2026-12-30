@@ -352,6 +352,7 @@ function renderReader(o){
       body.appendChild(h("div",{class:"chh"},h("span",{text:CANON[canon-1]+" "+chn}),h("span",{class:"pill",text:TRMAP[tr].short})));
       var primary=texts[0];
       if(primary==="offline"||!primary){body.appendChild(h("p",{class:"note",text:"This chapter isn't saved on this phone yet and you're offline. Download translations under More › Offline library."}));return}
+      if(!primary.some(function(v){return v.t})){body.appendChild(h("p",{class:"note",text:"This chapter's text is missing from the app's copy of "+TRMAP[tr].name+". Choose another translation above."}));return}
       var note=versNote(tr,canon,primary);if(note)body.appendChild(h("p",{class:"note",text:note}));
       if(mode==="single"){var para=h("div",{});primary.forEach(function(v){if(v.t)para.appendChild(verseEl(canon,chn,v,tr));para.appendChild(document.createTextNode(" "))});body.appendChild(para)}
       else if(mode==="grid"){var grid=h("div",{class:"grid",style:"grid-template-columns:repeat("+codes.length+",minmax(0,1fr))"});
