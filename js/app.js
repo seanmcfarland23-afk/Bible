@@ -588,6 +588,7 @@ function renderSearch(q0){
 function hiText(t,re){var frag=document.createDocumentFragment(),last=0;t.replace(re,function(m,off){frag.appendChild(document.createTextNode(t.slice(last,off)));frag.appendChild(h("mark",{text:m}));last=off+m.length;return m});frag.appendChild(document.createTextNode(t.slice(last)));return frag}
 function doSearch(q,scope,out){
   var re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");
+  var gen=out._gen=(out._gen||0)+1; // a newer search, or leaving the page, stops this one
   function sec(title){var list=h("div",{class:"list"}),c=h("span",{class:"pill gold",text:"…"});out.appendChild(h("div",{},h("div",{class:"row",style:"margin-bottom:6px"},h("h3",{class:"lbl",text:title}),c),list));return {list:list,count:c}}
   if(scope==="all"||scope==="mine"){var m=sec("My notes and journal"),n=0;
     Object.keys(S.notes).forEach(function(k){if(re.test(S.notes[k].t)){re.lastIndex=0;var p=k.split(".").map(Number);n++;m.list.appendChild(h("a",{href:"#/bible/"+p[0]+"/"+p[1]+"/"+p[2],style:"flex-direction:column"},h("strong",{text:CANON[p[0]-1]+" "+p[1]+":"+p[2]}),h("div",{class:"m"},hiText(S.notes[k].t,re))))}re.lastIndex=0});
@@ -603,7 +604,7 @@ function doSearch(q,scope,out){
   if(scope==="all"||scope==="bible"){var bm=sec("Scripture · "+TRMAP[S.settings.tr].short),bn=0,cap=300,tr=S.settings.tr;
     var books=[];for(var b=1;b<=66;b++)if(trAvail(tr,b))books.push(b);
     var order=books.filter(function(b){return b>=40}).concat(books.filter(function(b){return b<40}));
-    (function next(i){if(i>=order.length){bm.count.textContent=bn>=cap?cap+"+":bn;if(!bn)bm.list.appendChild(h("div",{class:"it note",text:"No matches"}));return}
+    (function next(i){if(out._gen!==gen||!out.isConnected)return;if(i>=order.length){bm.count.textContent=bn>=cap?cap+"+":bn;if(!bn)bm.list.appendChild(h("div",{class:"it note",text:"No matches"}));return}
       var bk=order[i];getBook(tr,bk).then(function(B){B.forEach(function(ch,ci){ch.forEach(function(t,vi){if(bn<cap&&t&&re.test(t)){re.lastIndex=0;bn++;bm.list.appendChild(h("a",{href:"#/bible/"+bk+"/"+(ci+1)+"/"+(vi+1),style:"flex-direction:column"},h("strong",{text:CANON[bk-1]+" "+(ci+1)+":"+(vi+1)}),h("div",{class:"m"},hiText(t,re))))}re.lastIndex=0})});bm.count.textContent=bn+"…"})
         .catch(function(){}).then(function(){if(bn<cap)next(i+1);else next(order.length)})})(0)}}
 
