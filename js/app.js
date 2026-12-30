@@ -412,14 +412,14 @@ function pickVoice(){var vs=voices(),want=S.settings.voice;return vs.find(functi
 function offlineReady(){return !!(window.OfflineVoice&&OfflineVoice.installed())}
 function defaultEngine(){return offlineReady()&&S.settings.engine!=="phone"?"offline":"phone"}
 // The offline voice works sentence by sentence, so long paragraphs start quickly.
-function sentences(t){var parts=(t.match(/[^.!?;]+[.!?;]+["”’')\]]*\s*|[^.!?;]+$/g)||[t]).map(function(x){return x.trim()}).filter(Boolean),out=[];
+function sentences(t){if(window.VoiceText)return VoiceText.split(t);var parts=(t.match(/[^.!?;]+[.!?;]+["”’')\]]*\s*|[^.!?;]+$/g)||[t]).map(function(x){return x.trim()}).filter(Boolean),out=[];
   parts.forEach(function(x){if(out.length&&(out[out.length-1].length<40||x.length<12)&&out[out.length-1].length+x.length<300)out[out.length-1]+=" "+x;else out.push(x)});
   var res=[];out.forEach(function(x){while(x.length>320){var cut=x.lastIndexOf(",",300);if(cut<80)cut=x.lastIndexOf(" ",300);res.push(x.slice(0,cut+1).trim());x=x.slice(cut+1).trim()}if(x)res.push(x)});return res}
 function speakQueue(items,label,engine){
   engine=engine||SP.want||defaultEngine();SP.want=null;
   if(engine==="phone"&&!synth){toast("This browser has no built-in voice.");return}
   if(window.Recorded)Recorded.stop();stopSpeech();
-  if(engine==="offline"){OfflineVoice.unlock();var q=[];items.forEach(function(it){sentences(it.t).forEach(function(t){q.push({t:t,k:it.k,pos:it.pos})})});items=q}
+  if(engine==="offline"){OfflineVoice.unlock();var q=[];items.forEach(function(it){var ss=sentences(it.t);ss.forEach(function(t,j){q.push({t:j===ss.length-1?t+"\n":t,k:it.k,pos:it.pos})})});items=q}
   SP.engine=engine;SP.q=items;SP.i=0;SP.on=true;SP.paused=false;SP.label=label;showPlayer();speakNext()}
 function speakNext(){
   if(!SP.on)return;
