@@ -58,17 +58,27 @@ A.hooks.reader.push(function(body,info){
   if(!body){var row=info.head&&info.head.querySelector(".row");if(!row)return;var esv=row.querySelector(".esv"),on=cfg().il||cfg().xr;
     var b=h("button",{type:"button",class:(info.reading!=null?"btn small plain":"s2-hl")+" s2-tb"+(on?" on":""),"aria-label":"Study tools: original language and cross-references",title:"Study tools",
       onclick:function(){toolsSheet(info.canon,function(){A.render()})}},h("span",{class:"s2-glyph","aria-hidden":"true",html:"α<i>א</i>"}),info.reading!=null?h("span",{text:"Study"}):null);
-    row.insertBefore(b,esv||null);return}
+    row.insertBefore(b,esv||null);
+    // start loading now, alongside the chapter text, so the verses can be built in one go
+    var c0=cfg();if(c0.il)loadWords(info.canon);if(c0.xr)loadX(info.canon);return}
   var c=cfg(),canon=info.canon;if(!c.il&&!c.xr)return;
-  var verses=Array.prototype.slice.call(body.querySelectorAll(".vs[data-v]"));
   var wantIL=c.il&&info.mode!=="grid";
-  Promise.all([wantIL?loadWords(canon):Promise.resolve(false),c.xr?loadX(canon):Promise.resolve(false)]).then(function(ok){
-    if(!body.isConnected)return;
-    if(wantIL&&!ok[0])body.insertBefore(missNote(canon,function(){A.render()}),body.firstChild);
+  function run(okW,okX){if(!body.isConnected)return;
+    if(wantIL&&!okW)body.insertBefore(missNote(canon,function(){A.render()}),body.firstChild);
     var counts={};
-    verses.forEach(function(el){var k=el.getAttribute("data-v").split(".").map(Number),ch=k[1],v=k[2];if(k[0]!==canon)return;
-      var mk=null;if(ok[1]&&strong(canon,ch,v)){counts[ch]=(counts[ch]||0)+1;mk=marker(canon,ch,v,String.fromCharCode(97+(counts[ch]-1)%26))}
-      if(wantIL&&ok[0])enhanceIL(el,canon,ch,v,mk);else if(mk){var nm=el.querySelector(".nm");el.insertBefore(mk,nm)}})})});
+    body.querySelectorAll(".vs[data-v]").forEach(function(el){var k=el.getAttribute("data-v").split(".").map(Number),ch=k[1],v=k[2];if(k[0]!==canon)return;
+      var mk=null;if(okX&&strong(canon,ch,v)){counts[ch]=(counts[ch]||0)+1;mk=marker(canon,ch,v,String.fromCharCode(97+(counts[ch]-1)%26))}
+      if(wantIL&&okW)enhanceIL(el,canon,ch,v,mk);else if(mk&&!el.querySelector(".s2-xm")){var nm=el.querySelector(".nm");el.insertBefore(mk,nm)}})}
+  // Already in memory: build now, before the reader scrolls to a verse.
+  if((!wantIL||WB[canon])&&(!c.xr||XB[canon])){run(!!WB[canon],!!XB[canon]);return}
+  Promise.all([wantIL?loadWords(canon):Promise.resolve(false),c.xr?loadX(canon):Promise.resolve(false)]).then(function(ok){
+    var keep=anchorOf(body);run(ok[0],ok[1]);restore(keep)})});
+// Keep the verse at the top of the screen where it was while the layout grows.
+function anchorOf(body){var sel=body.querySelector(".vs.sel");if(sel)return {el:sel,center:true};
+  var vs=body.querySelectorAll(".vs[data-v]");for(var i=0;i<vs.length;i++){var r=vs[i].getBoundingClientRect();if(r.bottom>60)return {el:vs[i],top:r.top}}return null}
+function restore(a){if(!a||!a.el.isConnected)return;if(a.center){a.el.scrollIntoView({block:"center"});return}
+  var d=a.el.getBoundingClientRect().top-a.top;if(Math.abs(d)<1)return;var sc=document.getElementById("app"),t0=a.el.getBoundingClientRect().top;
+  if(sc)sc.scrollTop+=d;if(Math.abs(a.el.getBoundingClientRect().top-t0)<1)window.scrollBy(0,d)}
 function enhanceIL(el,c,ch,v,mk){if(el.hasAttribute("data-il"))return;el.setAttribute("data-il","");
   var en=h("span",{class:"s2-en"});while(el.firstChild)en.appendChild(el.firstChild);
   var nm=en.querySelector(".nm");if(mk)en.insertBefore(mk,nm);
@@ -139,7 +149,7 @@ function toolsBody(canon,apply){var c=cfg();
     sw("Cross-reference markers","Small letters on verses with many cross-references. Tap one to see them.",c.xr,function(on){c.xr=on;A.save();apply()}),
     packRow(canon))}
 function toolsSheet(canon,apply){A.openSheet(h("h3",{text:"Study while reading"}),toolsBody(canon,apply),
-  h("p",{class:"note",style:"margin:0",text:"Press on a verse and choose Study this verse for translations side by side, the original words, cross-references and classic commentaries."}))}
+  h("p",{class:"note",style:"margin:0",text:"Tap a verse (press and hold in Pages) and choose Study this verse for translations side by side, the original words, cross-references and classic commentaries."}))}
 
 // ---------- Cross-reference sheet ----------
 function rangeVerses(o){return A.chapterVerses("BSB",o.b,o.c).then(function(vs){var end=o.ev&&o.ec===o.c?o.ev:o.ev?999:o.v;
