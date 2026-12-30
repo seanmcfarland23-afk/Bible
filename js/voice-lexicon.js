@@ -1,7 +1,8 @@
-/* Pronunciations of Bible names (and Greek and Hebrew words the commentary quotes) for the offline voice: American pronunciations as given
-   in common Bible pronunciation guides, written in eSpeak NG's English phoneme notation
-   (the symbols the Piper voices were trained on; ˈ and ˌ come just before the stressed
-   vowel). js/voice-text.js uses these for names eSpeak's own rules get wrong. */
+/* Pronunciations for the offline voice: Bible names, book titles and the Greek and
+   Hebrew words the commentary quotes, as in common American Bible pronunciation guides.
+   Written in eSpeak NG's English phoneme notation (the symbols the Piper voices were
+   trained on; ˈ and ˌ come just before the stressed vowel). js/voice-text.js uses them
+   for words eSpeak's own rules get wrong. Keys are matched with accents removed. */
 window.VOICE_LEXICON={
 "Aaron":"ˈeəɹən","Abaddon":"əbˈadən","Abba":"ˈɒbə","Abdon":"ˈabdɒn","Abednego":"əbˈɛdnɪɡˌəʊ","Abiathar":"əbˈaɪəθə","Abib":"ˈeɪbɪb",
 "Abiezer":"ˌeɪbaɪˈiːzə","Abigail":"ˈabɪɡˌeɪl","Abihu":"əbˈaɪhjuː","Abijah":"əbˈaɪdʒə","Abijam":"əbˈaɪdʒəm","Abilene":"ˌabɪlˈiːni",
