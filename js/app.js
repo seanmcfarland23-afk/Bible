@@ -69,6 +69,10 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast("
 
 // ---------- Plan ----------
 var PLAN=null,TRS=[],TRMAP={};
+// Extension points for feature modules (pager.js, appearance.js, extras.js, ...):
+// routes[name](parts,query,appEl) renders #/name/...; more/today: functions returning an
+// element (or null) added to those pages; verse(canon,ch,v,code): buttons for the verse sheet.
+var HOOKS={routes:{},more:[],today:[],verse:[]};
 function bookNoOfPlanBook(bi){return CANON.indexOf(PLAN.books[bi].name)+1}
 function chaptersOf(s){var m=s.ref.match(/ (\d+)(?:–(\d+))?$/);if(!m)return [1,1];return [Number(m[1]),Number(m[2]||m[1])]}
 function derive(idx){
@@ -156,6 +160,7 @@ function render(){
   if(route==="search")return renderSearch(q.get("q")||"");
   if(route==="more")return renderMore();
   if(route==="word"||route==="comm"||route==="xref")return window.Study?window.Study.render(route,parts,app):renderStudyMissing();
+  if(HOOKS.routes[route])return HOOKS.routes[route](parts,q,app);
   renderToday()}
 function renderStudyMissing(){add(app,h("div",{class:"card"},h("h2",{text:"Study tools are on the way"}),h("p",{class:"note",text:"Greek and Hebrew words, cross-references and the classic commentaries arrive in the next version of the app. The link you followed will work then."}),h("a",{class:"btn ghost",href:"#/today",text:"Back to Today"})))}
 
@@ -200,6 +205,7 @@ function renderToday(){
   var past=(p.log||[]).slice(-5).reverse();
   if(past.length){add(app,h("section",{class:"card"},h("h3",{text:"Past readings"}),h("div",{class:"list"},past.map(function(l){var r=reading(l.idx);return h("a",{href:"#/c/"+l.idx},h("span",{},r.ref,h("div",{class:"m",text:r.title})),h("span",{class:"r",text:short(l.date)}))})),
     h("a",{href:"#/past",class:"note",text:"All past readings"})))}
+  HOOKS.today.forEach(function(f){try{add(app,f(p,c))}catch(e){console.error(e)}});
   backupNudge()}
 
 function showCommentary(box,idx,isToday){
@@ -390,7 +396,8 @@ function verseSheet(canon,ch,v,code,el){
     h("div",{class:"lbl",text:"Highlight"}),sw,h("div",{class:"lbl",text:"Note"}),ta,
     h("div",{class:"row"},h("button",{class:"btn gold small",onclick:function(){var t=ta.value.trim();if(t)S.notes[k]={t:t,at:new Date().toISOString(),tr:code};else delete S.notes[k];save();closeSheet();render()},text:"Save note"}),
       h("button",{class:"btn plain small",onclick:function(){primeSpeech();closeSheet();listenFrom(k)},text:"Listen from here"}),
-      h("button",{class:"btn plain small",onclick:function(){copyText(ref+" ("+TRMAP[code].short+") "+v.t)},text:"Copy"})),
+      h("button",{class:"btn plain small",onclick:function(){copyText(ref+" ("+TRMAP[code].short+") "+v.t)},text:"Copy"}),
+      HOOKS.verse.map(function(f){try{return f(canon,ch,v,code)}catch(e){console.error(e);return null}})),
     window.Study?window.Study.verseTools(canon,ch,v.n):h("p",{class:"note",text:"Greek and Hebrew words, cross-references and classic commentaries come in the next update."}));
   return sh}
 function copyText(t){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast("Copied")},function(){toast("Copy not available")})}
@@ -623,6 +630,7 @@ function renderMore(){
     row.dataset.code=t.code;lib.appendChild(row);trStatus(t.code,st,pg)});
   var commN=COMM_INDEX?Object.keys(COMM_INDEX.readings||{}).length:0;
   add(app,h("p",{class:"note",text:"Daily commentary: "+commN+" reading"+(commN===1?"":"s")+" published; each is kept on this phone after the app sees it online."}));
+  HOOKS.more.forEach(function(f){try{add(app,f())}catch(e){console.error(e)}});
   if(window.Recorded)add(app,window.Recorded.moreSection());
   if(window.Study&&window.Study.moreSection)add(app,window.Study.moreSection());
   // Backup
@@ -692,6 +700,10 @@ function boot(){
   if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
   window.addEventListener("online",function(){loadCommIndex()});
 }
-window.BibleApp={CANON:CANON,CHAPTERS:CHAPTERS,h:h,add:add,go:go,toast:toast,openSheet:openSheet,closeSheet:closeSheet,safeHTML:safeHTML,chapterVerses:chapterVerses,getBook:getBook,fetchCached:fetchCached,speakQueue:speakQueue,trAvail:trAvail,reading:reading,readingFor:readingFor,state:function(){return S},save:save,TRMAP:function(){return TRMAP}};
+window.BibleApp={CANON:CANON,CHAPTERS:CHAPTERS,h:h,add:add,go:go,toast:toast,openSheet:openSheet,closeSheet:closeSheet,safeHTML:safeHTML,chapterVerses:chapterVerses,getBook:getBook,fetchCached:fetchCached,speakQueue:speakQueue,trAvail:trAvail,reading:reading,readingFor:readingFor,state:function(){return S},save:save,TRMAP:function(){return TRMAP},
+  // added for feature modules
+  hooks:HOOKS,render:function(){render()},plan:function(){return PLAN},translations:function(){return TRS},derive:derive,laDate:laDate,icon:icon,fmt:fmt,short:short,
+  verseSheet:verseSheet,verseEl:verseEl,vkey:vkey,prevCh:prevCh,nextCh:nextCh,markComplete:markComplete,undo:undo,getComm:getComm,commentaryView:commentaryView,
+  listenChoice:listenChoice,stopSpeech:stopSpeech,primeSpeech:primeSpeech,copyText:copyText,ACCENT:ACCENT,HLC:HLC,applyFont:applyFont};
 document.addEventListener("DOMContentLoaded",boot);
 })();
