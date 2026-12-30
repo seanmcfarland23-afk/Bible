@@ -1,0 +1,50 @@
+{
+"v": 1,
+"idx": 159,
+"ref": "Exodus 15–16",
+"title": "The song and the manna",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Three days. That is how long it takes Israel to get from singing on the shore to complaining about the water. A month later they are saying they wish they had died in Egypt, where at least there was meat. These chapters are honest about how short the memory of a rescued people can be, and about how patient God is with them.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The sea has closed over Pharaoh’s army, and Israel stands on the far side, alive and free. Chapter 14 ended with the people fearing the LORD and believing. Chapter 15 gives that faith a voice. Then the wilderness begins, and with it the testing.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The song (15:1–18) is the first hymn in the Bible. It looks back and then forward. The first half tells what God has done at the sea: horse and rider thrown down, the deep covering them, the enemy’s boasts cut off by one breath (15:9–10). At its centre is a question that expects no answer: who is like the LORD among the gods (<a href=\"#/bible/2/15/11\">15:11</a>)? The second half looks ahead. The God who redeemed them will lead them, the nations will freeze like stone, and He will plant His people on His own mountain (15:13–17). The last line is a shout that He reigns for ever. Miriam, called a prophetess here, leads the women in the refrain with drums and dancing (15:20–21).</p><p>Then come three days without water, and when water is found at Marah it is bitter. The people grumble. Moses prays, God shows him a piece of wood, and the water turns sweet (15:22–25). God calls this a test and names Himself their healer (15:26). The next stop, Elim, has twelve springs and seventy palms.</p><p>In the second month the food runs out and the grumbling turns ugly (16:1–3). God’s answer is generous. Quail come in the evening and bread in the morning (16:4, 13). But the bread comes with rules, and the rules are the test. Gather only enough for the day. Keep none overnight. On the sixth day gather double, and on the seventh stay home. Some hoard, and it rots. Some go out on the seventh day and find nothing (16:19–20, 27). Everyone who gathers has enough, whether he gathered much or little (16:18). <a href=\"#/comm/MHC/2/16/21\">Matthew Henry on 16:21</a> hears this daily gathering behind the petition Jesus taught for daily bread.</p><p>The Sabbath appears here for the first time as something Israel keeps, before Sinai commands it. It comes as a gift (16:29). A jar of manna is set aside so that later generations can see what God fed them on (16:32–34).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The song is written in a very old form of Hebrew. Its grammar and style resemble Canaanite poetry of the late second millennium BC, and many scholars, including a number who date the surrounding prose late, count it among the oldest passages in the Bible. If so, Israel’s earliest surviving poem is already about the sea.</p><p>The name of the bread is a joke. Seeing the flakes, the people ask <i>man hu</i>, “what is it?”, and the name stuck: <a href=\"#/word/H4478\">man</a>, manna. Israel ate “whatsit” for forty years. In 15:13 the song says God leads His people in His <a href=\"#/word/H2617\">chesed</a>, a word for loyal love inside a relationship: kindness that keeps its commitments. It will become one of the main Old Testament words for the character of God.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>In John 6 Jesus takes up the manna and calls Himself the true bread from heaven, then says that His flesh is true food and His blood true drink. Catholic and Orthodox readers, with many Lutherans and Anglicans, hear the Eucharist in those words: the manna prefigures the sacrament in which Christ feeds His people with Himself. Many Reformed and Baptist readers note that the discourse comes a year before the Supper was given and that Jesus equates eating with coming and believing (John 6:35). On that reading the bread is Christ received by faith, and the Supper illustrates the same truth. Calvin held something of both: John 6 is about faith, and the Supper seals what it teaches. All agree that the manna points to Him.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The crowd in John 6 quotes this chapter at Jesus and asks for a sign like it. His reply moves the manna from the past tense to the present: it was not Moses who gave the bread, and the Father gives the true bread now (John 6:31–33). Those who ate manna died. Whoever eats this bread will live for ever (John 6:49–51). Paul calls the manna spiritual food (1 Corinthians 10:3) and uses 16:18 to teach churches to share (2 Corinthians 8:15). And the song is still sung at the end. In Revelation 15:3 those who have conquered stand beside a sea and sing the song of Moses and of the Lamb.</p>"
+}
+],
+"carry": {
+"quote": "The LORD is my strength and my song",
+"ref": "Exodus 15:2 (BSB)",
+"question": "The manna could not be stored, only gathered each morning; where am I trying to live on yesterday’s trust?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "16:15: the people ask man hu, ‘what is it?’; 16:31 names the bread man (H4478), manna", "source": "words 2 16:15, 16:31; lexicon H4478", "result": "ok"},
+{"claim": "15:13 ‘loving devotion’ is chesed (H2617): goodness, kindness, faithfulness; the word list glosses it ‘covenant loyalty’", "source": "words 2 15:13; lexicon H2617", "result": "ok"},
+{"claim": "15:26: ‘your healer’ is from rapha (H7495), to heal; 15:25 and 16:4 both use nasah, to test", "source": "words 2 15:25, 15:26, 16:4; lexicon H7495", "result": "ok"},
+{"claim": "15:13 uses gaal, redeem, the verb promised in 6:6", "source": "words 2 15:13", "result": "ok"},
+{"claim": "Matthew Henry: to the daily raining and gathering of manna ‘our Saviour seems to allude’ in ‘Give us this day our daily bread’", "source": "MHC 2 16:13-21", "result": "ok"},
+{"claim": "John 6:31–32 is a cross-reference for 16:4 and 16:15; 1 Corinthians 10:3 for 16:4; 2 Corinthians 8:14–15 for 16:18; Revelation 15:3 for 15:1", "source": "xref 2 16:4, 16:15, 16:18, 15:1", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 15:2", "result": "ok"},
+{"claim": "Archaic language of the Song of the Sea; summaries of eucharistic and faith readings of John 6, including Calvin’s – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
