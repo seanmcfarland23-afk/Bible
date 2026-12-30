@@ -1,7 +1,7 @@
 /* Offline support. Shell: cache-first with background refresh. Bible text: cache-first.
    Commentary: handled by the page (network first, kept for offline). */
-var SHELL="shell-v12";
-var FILES=["./","index.html","css/app.css?v=12","js/app.js?v=12","js/art.js?v=12","js/scene.js?v=12","js/study.js?v=12","js/audio.js?v=12","js/voice.js?v=12","js/extras.js?v=12","js/pager.js?v=12","js/appearance.js?v=12","css/extras.css?v=12","css/pager.css?v=12","css/appearance.css?v=12","data/plan.json","data/translations.json","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png"];
+var SHELL="shell-v13";
+var FILES=["./","index.html","css/app.css?v=13","js/app.js?v=13","js/art.js?v=13","js/scene.js?v=13","js/study.js?v=13","js/audio.js?v=13","js/voice.js?v=13","js/extras.js?v=13","js/pager.js?v=13","js/appearance.js?v=13","css/extras.css?v=13","css/pager.css?v=13","css/appearance.css?v=13","data/plan.json","data/translations.json","manifest.webmanifest","icons/apple-touch-icon.png","icons/icon-192.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(SHELL).then(function(c){return c.addAll(FILES)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return /^shell-/.test(k)&&k!==SHELL}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener("fetch",function(e){
