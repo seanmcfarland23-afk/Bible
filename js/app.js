@@ -123,10 +123,10 @@ function chapterVerses(code,canon,ch){
 function tidy(t){return t&&t.indexOf("--")>=0?t.replace(/\s*--+\s*/g," \u2013 "):t}
 
 // ---------- Commentary data ----------
-var COMM_INDEX=null;
+var COMM_INDEX=null,COMM_AT=0;
 function loadCommIndex(force){
   var url="data/commentary/index.json";
-  var net=fetch(url,{cache:"no-store"}).then(ok).then(function(r){var c=r.clone();if(window.caches)caches.open(COMM_CACHE).then(function(x){x.put(url,c)});return r.json()});
+  var net=fetch(url,{cache:"no-store"}).then(ok).then(function(r){var c=r.clone();COMM_AT=Date.now();if(window.caches)caches.open(COMM_CACHE).then(function(x){x.put(url,c)});return r.json()});
   var cached=window.caches?caches.open(COMM_CACHE).then(function(c){return c.match(url)}).then(function(r){return r?r.json():null}):Promise.resolve(null);
   return net.catch(function(){return cached}).then(function(ix){COMM_INDEX=ix||COMM_INDEX||{readings:{}};prefetchComm();return COMM_INDEX})}
 function getComm(idx){var url="data/commentary/"+idx+".json";
@@ -135,6 +135,8 @@ function getComm(idx){var url="data/commentary/"+idx+".json";
   return caches.open(COMM_CACHE).then(function(c){return c.match(url).then(function(hit){
     var stale=hit&&entry&&entry.updated&&hit.headers.get("x-updated")!==entry.updated;
     if(hit&&!stale)return hit.json();
+    // An index fetched in the last 10 minutes lists every published reading; skip a request that can only 404.
+    if(!hit&&!entry&&COMM_INDEX&&Date.now()-COMM_AT<6e5)return Promise.reject(new Error("No commentary for this reading"));
     return fetch(url,{cache:"no-store"}).then(ok).then(function(r){return r.text()}).then(function(txt){
       c.put(url,new Response(txt,{headers:{"content-type":"application/json","x-updated":entry&&entry.updated||""}}));return JSON.parse(txt)})
       .catch(function(e){if(hit)return hit.json();throw e})})})}
@@ -149,7 +151,7 @@ function render(){
   var hsh=location.hash||"#/today";
   if(/^#setup=/.test(hsh)){renderSetup(hsh.slice(7));return}
   var parts=hsh.replace(/^#\/?/,"").split("?")[0].split("/"),q=new URLSearchParams(hsh.split("?")[1]||"");
-  route=parts[0]||"today";
+  route=parts[0]||"today";renderedDay=laDate();
   closeSheet();app.textContent="";app.scrollTop=0;window.scrollTo(0,0);
   document.querySelectorAll("nav.tabs a").forEach(function(a){a.classList.toggle("on",a.dataset.tab===({read:"bible",bible:"bible",c:"today",past:"today",notes:"notes",journal:"notes",word:"bible",comm:"bible",xref:"bible"}[route]||route))});
   if(route==="today")return renderToday();
@@ -167,6 +169,12 @@ function render(){
   if(route==="word"||route==="comm"||route==="xref")return window.Study?window.Study.render(route,parts,app):renderStudyMissing();
   if(HOOKS.routes[route])return HOOKS.routes[route](parts,q,app);
   renderToday()}
+// The Home Screen app is often resumed the next morning without reloading. Today and the
+// Journey depend on the date (done today, get ahead, streak), so redraw them on a new day.
+var renderedDay=null;
+function dayCheck(){if(document.hidden||!PLAN||!renderedDay||laDate()===renderedDay)return;
+  if((route==="today"||route==="journey")&&!sheetEls){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA)$/.test(a.tagName))return;render()}}
+document.addEventListener("visibilitychange",dayCheck);window.addEventListener("pageshow",dayCheck);window.addEventListener("focus",dayCheck);
 function renderStudyMissing(){add(app,h("div",{class:"card"},h("h2",{text:"Study tools are on the way"}),h("p",{class:"note",text:"Greek and Hebrew words, cross-references and the classic commentaries arrive in the next version of the app. The link you followed will work then."}),h("a",{class:"btn ghost",href:"#/today",text:"Back to Today"})))}
 
 // ---------- Today ----------
@@ -311,7 +319,7 @@ function renderSetup(arg){
 var readerState={};
 function renderReader(o){
   var setts=S.settings,canon,ch1,ch2,rIdx=null,focusV=o.v||null;
-  if(o.reading!=null&&!isNaN(o.reading)){var r=reading(o.reading);rIdx=r.idx;canon=r.canon;ch1=r.ch1;ch2=r.ch2}
+  if(o.reading!=null&&o.reading>=0&&o.reading<=515){var r=reading(o.reading|0);rIdx=r.idx;canon=r.canon;ch1=r.ch1;ch2=r.ch2}
   else{canon=o.canon||readerState.canon||(S.progress?reading(Math.min(S.progress.idx,515)).canon:40);ch1=ch2=o.ch||readerState.ch||1}
   canon=Math.min(66,Math.max(1,canon));ch1=Math.min(CHAPTERS[canon-1],Math.max(1,ch1));ch2=Math.min(CHAPTERS[canon-1],Math.max(ch1,ch2));
   readerState={canon:canon,ch:ch1,reading:rIdx,ch2:ch2};
@@ -354,6 +362,7 @@ function renderReader(o){
       body.appendChild(h("div",{class:"chh"},h("span",{text:CANON[canon-1]+" "+chn}),ci===0&&HOOKS.routes.pages?modeSwitch(rIdx,canon,chn):h("span",{class:"pill",text:TRMAP[tr].short})));
       var primary=texts[0];
       if(primary==="offline"||!primary){body.appendChild(h("p",{class:"note",text:"This chapter isn't saved on this phone yet and you're offline. Download translations under More › Offline library."}));return}
+      if(!primary.some(function(v){return v.t})){body.appendChild(h("p",{class:"note",text:"This chapter's text is missing from the app's copy of "+TRMAP[tr].name+". Choose another translation above."}));return}
       var note=versNote(tr,canon,primary);if(note)body.appendChild(h("p",{class:"note",text:note}));
       if(mode==="single"){var para=h("div",{});primary.forEach(function(v){if(v.t)para.appendChild(verseEl(canon,chn,v,tr));para.appendChild(document.createTextNode(" "))});body.appendChild(para)}
       else if(mode==="grid"){var grid=h("div",{class:"grid",style:"grid-template-columns:repeat("+codes.length+",minmax(0,1fr))"});
@@ -397,9 +406,16 @@ function compareSheet(){
 
 // ---------- Verse sheet ----------
 var sheetEls=null;
-function openSheet(){closeSheet();var bg=h("div",{class:"sheet-bg",onclick:closeSheet}),sh=h("div",{class:"sheet",role:"dialog","aria-modal":"true"});
-  for(var i=0;i<arguments.length;i++)add(sh,arguments[i]);document.body.appendChild(bg);document.body.appendChild(sh);sheetEls=[bg,sh];return sh}
-function closeSheet(){if(sheetEls){sheetEls.forEach(function(e){e.remove()});sheetEls=null}document.querySelectorAll(".vs.sel").forEach(function(e){e.classList.remove("sel")})}
+// Sheets take focus when they open (so VoiceOver and keyboards start inside), close with
+// Escape, and hand focus back to what opened them.
+var sheetFrom=null;
+function openSheet(){closeSheet();var bg=h("div",{class:"sheet-bg",onclick:closeSheet}),sh=h("div",{class:"sheet",role:"dialog","aria-modal":"true",tabindex:"-1"});
+  for(var i=0;i<arguments.length;i++)add(sh,arguments[i]);sheetFrom=document.activeElement;document.body.appendChild(bg);document.body.appendChild(sh);sheetEls=[bg,sh];
+  if(!sh.getAttribute("aria-label")){var t=sh.querySelector("h3");if(t)sh.setAttribute("aria-label",t.textContent)}
+  try{sh.focus({preventScroll:true})}catch(e){}return sh}
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sheetEls){e.preventDefault();e.stopPropagation();closeSheet()}},true);
+function closeSheet(){if(sheetEls){var had=sheetEls[1].contains(document.activeElement);sheetEls.forEach(function(e){e.remove()});sheetEls=null;
+    var f=sheetFrom;sheetFrom=null;if(had&&f&&f.isConnected&&f.focus)try{f.focus({preventScroll:true})}catch(e){}}document.querySelectorAll(".vs.sel").forEach(function(e){e.classList.remove("sel")})}
 function verseSheet(canon,ch,v,code,el){
   var k=vkey(canon,ch,v.n),ref=CANON[canon-1]+" "+ch+":"+v.n;
   el.classList.add("sel");
@@ -451,7 +467,7 @@ function speakNext(){
   if(SP.i>=SP.q.length){if(S.settings.keepReading&&SP.src)continueNextChapter();else stopSpeech();return}
   var it=SP.q[SP.i];
   document.querySelectorAll(".speaking").forEach(function(e){e.classList.remove("speaking")});
-  (it.ks||(it.k?[it.k]:[])).forEach(function(k,j){var el=document.querySelector('[data-v="'+k+'"]');if(el){el.classList.add("speaking");if(!j){if(HOOKS.follow)HOOKS.follow(el);else el.scrollIntoView({block:"center",behavior:"smooth"})}}});
+  (it.ks||(it.k?[it.k]:[])).forEach(function(k,j){var el=document.querySelector('[data-v="'+k+'"]');if(el){el.classList.add("speaking");if(!j){if(HOOKS.follow)HOOKS.follow(el);else el.scrollIntoView({block:"center",behavior:window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}}});
   if(SP.engine==="offline"){var me=SP.i;SP.cur=me;
     OfflineVoice.play(it.t,S.settings.rate||1,function(){if(SP.on&&!SP.paused&&SP.cur===me){SP.i++;speakNext()}},
       function(e){if(!SP.on||SP.cur!==me)return;if(SP.i===0&&!SP.warned){SP.warned=true;toast("The offline voice couldn't start. Using the phone's voice instead.");SP.engine="phone";speakNext();return}SP.i++;speakNext()});
@@ -504,7 +520,7 @@ function listenFrom(startKey){
   Promise.all(chs.map(function(c){return chapterVerses(tr,st.canon,c)})).then(function(all){
     var q=[];all.forEach(function(vs,i){if(!vs)return;q.push({t:CANON[st.canon-1]+", chapter "+chs[i]+".",pos:CANON[st.canon-1]+" "+chs[i]});vs.forEach(function(v){if(v.t)q.push({t:spoken(v.t),k:vkey(st.canon,chs[i],v.n),pos:CANON[st.canon-1]+" "+chs[i]+":"+v.n})})});
     var start=0;if(startKey){start=q.findIndex(function(x){return x.k===startKey});if(start<0)start=0}
-    speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);SP.src={canon:st.canon,ch:st.ch2,tr:tr};if(startKey){start=SP.q.findIndex(function(x){return x.k===startKey||(x.ks&&x.ks.indexOf(startKey)>=0)});if(start<0)start=0}SP.i=start;if(start){SP.cur=null;synth.cancel();setTimeout(speakNext,60)}
+    speakQueue(q,CANON[st.canon-1]+" "+st.ch+(st.ch2>st.ch?"–"+st.ch2:"")+" · "+TRMAP[tr].short);SP.src={canon:st.canon,ch:st.ch2,tr:tr};if(startKey){start=SP.q.findIndex(function(x){return x.k===startKey||(x.ks&&x.ks.indexOf(startKey)>=0)});if(start<0)start=0}SP.i=start;if(start){SP.cur=null;if(SP.engine==="offline")OfflineVoice.stop();else if(synth)synth.cancel();setTimeout(speakNext,60)}
   }).catch(function(){toast("That text isn't saved offline yet.")})}
 // iPhone only lets speech start during a tap. Speak a silent word right away so the
 // real reading, which starts after the passage loads, is allowed to follow.
@@ -552,11 +568,11 @@ function renderNotes(){
   add(app,h("div",{class:"row",style:"justify-content:space-between;margin-top:16px"},h("h2",{text:"Notes"}),h("div",{class:"row"},h("a",{class:"btn small plain",href:"#/highlights",text:"Highlights"}),h("a",{class:"btn small plain",href:"#/journal",text:"Journal"}))));
   var ids={};function mark(k){var p=k.split(".").map(Number),ri=readingFor(p[0],p[1]);if(ri!=null)ids[ri]=1}
   Object.keys(S.notes).forEach(mark);Object.keys(S.hl).forEach(mark);Object.keys(S.rnotes).forEach(function(i){ids[i]=1});Object.keys(S.journal).forEach(function(i){ids[i]=1});
-  if(S.progress)ids[S.progress.idx]=1;
+  if(S.progress&&S.progress.idx<=515)ids[S.progress.idx]=1;
   var list=Object.keys(ids).map(Number).sort(function(a,b){return a-b});
   add(app,h("p",{class:"note",text:"A notes page for each reading: your verse notes, highlights, a note on the whole reading and your journal answer."}));
   var pick=h("select",{class:"f","aria-label":"Open any reading's notes"});PLAN.sections.forEach(function(s,i){pick.appendChild(h("option",{value:i,text:(i+1)+". "+s.ref}))});
-  if(S.progress)pick.value=String(S.progress.idx);
+  if(S.progress)pick.value=String(Math.min(S.progress.idx,515));
   pick.onchange=function(){go("#/notes/"+pick.value)};
   add(app,h("div",{class:"card"},h("h3",{text:"Open any reading's notes"}),pick));
   add(app,h("div",{class:"list"},list.map(function(i){var r=reading(i),inR=rangeKeys(i);
@@ -594,8 +610,8 @@ function renderJournal(){
 
 // ---------- Search ----------
 function renderSearch(q0,tr0){
-  var inp=h("input",{type:"search",placeholder:"Search Scripture, commentary and your notes",value:q0,enterkeyhint:"search"});
-  var scope=h("select",{class:"f",style:"width:auto"},h("option",{value:"all",text:"Everything"}),h("option",{value:"bible",text:"Scripture"}),h("option",{value:"comm",text:"Commentary"}),h("option",{value:"mine",text:"My notes"}));
+  var inp=h("input",{type:"search","aria-label":"Search",placeholder:"Search Scripture, commentary and your notes",value:q0,enterkeyhint:"search"});
+  var scope=h("select",{class:"f",style:"width:auto","aria-label":"Search in"},h("option",{value:"all",text:"Everything"}),h("option",{value:"bible",text:"Scripture"}),h("option",{value:"comm",text:"Commentary"}),h("option",{value:"mine",text:"My notes"}));
   var out=h("div",{style:"display:flex;flex-direction:column;gap:14px"});
   // Which Bible to search: any single translation, or all of them.
   var trSel=h("select",{class:"f",style:"width:auto","aria-label":"Translation to search"},TRS.map(function(t){return h("option",{value:t.code,text:t.short})}),h("option",{value:"ALL",text:"All translations"}));
@@ -609,6 +625,7 @@ function renderSearch(q0,tr0){
 function hiText(t,re){var frag=document.createDocumentFragment(),last=0;t.replace(re,function(m,off){frag.appendChild(document.createTextNode(t.slice(last,off)));frag.appendChild(h("mark",{text:m}));last=off+m.length;return m});frag.appendChild(document.createTextNode(t.slice(last)));return frag}
 function doSearch(q,scope,out,trPick){
   var re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");
+  var gen=out._gen=(out._gen||0)+1; // a newer search, or leaving the page, stops this one
   function sec(title){var list=h("div",{class:"list"}),c=h("span",{class:"pill gold",text:"…"});out.appendChild(h("div",{},h("div",{class:"row",style:"margin-bottom:6px"},h("h3",{class:"lbl",text:title}),c),list));return {list:list,count:c}}
   if(scope==="all"||scope==="mine"){var m=sec("My notes and journal"),n=0;
     Object.keys(S.notes).forEach(function(k){if(re.test(S.notes[k].t)){re.lastIndex=0;var p=k.split(".").map(Number);n++;m.list.appendChild(h("a",{href:"#/bible/"+p[0]+"/"+p[1]+"/"+p[2],style:"flex-direction:column"},h("strong",{text:CANON[p[0]-1]+" "+p[1]+":"+p[2]}),h("div",{class:"m"},hiText(S.notes[k].t,re))))}re.lastIndex=0});
@@ -625,11 +642,11 @@ function doSearch(q,scope,out,trPick){
     var trs=trPick==="ALL"?TRS.map(function(t){return t.code}):[trPick&&TRMAP[trPick]?trPick:S.settings.tr];
     var cap=trs.length>1?100:300,missing=0;
     // Search one translation after another so results appear as they are found.
-    (function nextTr(ti){if(ti>=trs.length){if(missing)out.appendChild(h("p",{class:"note",text:"Some books weren't searched because they aren't saved on this phone. Download translations under More › Offline library to search them offline."}));return}
+    (function nextTr(ti){if(out._gen!==gen||!out.isConnected)return;if(ti>=trs.length){if(missing)out.appendChild(h("p",{class:"note",text:"Some books weren't searched because they aren't saved on this phone. Download translations under More › Offline library to search them offline."}));return}
       var tr=trs[ti],bm=sec("Scripture · "+TRMAP[tr].short),bn=0;
       var books=[];for(var b=1;b<=66;b++)if(trAvail(tr,b))books.push(b);
       var order=books.filter(function(b){return b>=40}).concat(books.filter(function(b){return b<40}));
-      (function next(i){if(i>=order.length){bm.count.textContent=bn>=cap?cap+"+":bn;if(!bn)bm.list.appendChild(h("div",{class:"it note",text:"No matches"}));nextTr(ti+1);return}
+      (function next(i){if(out._gen!==gen||!out.isConnected)return;if(i>=order.length){bm.count.textContent=bn>=cap?cap+"+":bn;if(!bn)bm.list.appendChild(h("div",{class:"it note",text:"No matches"}));nextTr(ti+1);return}
         var bk=order[i];getBook(tr,bk).then(function(B){B.forEach(function(ch,ci){ch.forEach(function(t,vi){if(bn<cap&&t&&re.test(t)){re.lastIndex=0;bn++;
           bm.list.appendChild(h("a",{href:"#/bible/"+bk+"/"+(ci+1)+"/"+(vi+1),style:"flex-direction:column",onclick:function(){if(S.settings.tr!==tr){S.settings.tr=tr;save()}}},h("strong",{text:CANON[bk-1]+" "+(ci+1)+":"+(vi+1)+(trs.length>1?" · "+TRMAP[tr].short:"")}),h("div",{class:"m"},hiText(t,re))))}re.lastIndex=0})});bm.count.textContent=bn+"…"})
           .catch(function(){missing++}).then(function(){if(bn<cap)next(i+1);else next(order.length)})})(0)})(0)}}
@@ -658,6 +675,9 @@ function offlineVoiceSection(){
         .then(function(){S.settings.engine="offline";save();toast(v.name+" is ready.");draw()},function(e){msg.textContent="Download stopped: "+(e&&e.message||e)+". Check your connection and try again.";box.querySelectorAll("button").forEach(function(b){b.disabled=false})})}
     add(box,h("div",{class:"list"},rows),pg,msg)}
   draw();return box}
+// One voiceschanged listener for the app; each More page replaces the callback (a listener
+// per visit kept every old More page alive).
+var onVoices=null,voicesHooked=false;
 function renderMore(){
   add(app,h("h2",{style:"margin-top:16px",text:"More"}));
   // Display
@@ -667,7 +687,7 @@ function renderMore(){
   fs.oninput=function(){S.settings.fs=Number(fs.value);applyFont();save()};
   var lines=h("input",{type:"checkbox",checked:S.settings.lines,style:"width:22px;height:22px"});lines.onchange=function(){S.settings.lines=lines.checked;save()};
   var vsel=h("select",{class:"f"});function fillVoices(){vsel.textContent="";var cur=pickVoice();voices().forEach(function(v){vsel.appendChild(h("option",{value:v.voiceURI,text:v.name+" ("+v.lang+")"}))});if(cur)vsel.value=cur.voiceURI}
-  fillVoices();if(synth)synth.addEventListener&&synth.addEventListener("voiceschanged",fillVoices);
+  fillVoices();onVoices=fillVoices;if(synth&&synth.addEventListener&&!voicesHooked){voicesHooked=true;synth.addEventListener("voiceschanged",function(){if(onVoices)onVoices()})}
   vsel.onchange=function(){S.settings.voice=vsel.value;save()};
   add(app,h("section",{class:"card"},h("h3",{text:look?"Listening":"Reading"}),look?null:h("label",{class:"f"},"Text size",fs),
     look?null:h("label",{class:"f",style:"flex-direction:row;align-items:center;gap:10px"},lines,"One verse per line"),
@@ -734,6 +754,8 @@ function exportBackup(){
   if(file&&navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:name}).then(done,function(e){if(e&&e.name!=="AbortError")fallback()})}
   else fallback();
   function fallback(){var a=h("a",{href:URL.createObjectURL(new Blob([json],{type:"application/json"})),download:name});document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},2000);done()}}
+// Translation codes from storage or a backup must exist in this version (the reader and search look them up).
+function sanitizeSettings(){var st=S.settings;if(!TRMAP[st.tr])st.tr="BSB";st.cmp=Array.isArray(st.cmp)?st.cmp.filter(function(c){return TRMAP[c]}):[]}
 function importBackup(){
   var inp=h("input",{type:"file",accept:"application/json,.json",style:"display:none"});document.body.appendChild(inp);
   inp.onchange=function(){var f=inp.files[0];inp.remove();if(!f)return;f.text().then(function(t){var x=JSON.parse(t);if(!x||x.app!=="bible-reading"||!x.data)throw new Error("not a backup");
@@ -741,7 +763,7 @@ function importBackup(){
     var how=confirm("Restore this backup from "+new Date(x.exported).toLocaleString()+"?\n\n"+cnt+(d.progress?", on reading "+(d.progress.idx+1):"")+".\n\nOK replaces what's on this phone. Cancel to merge instead (keeps both; your current progress stays).");
     if(how){S.progress=d.progress||S.progress;S.hl=d.hl||{};S.notes=d.notes||{};S.rnotes=d.rnotes||{};S.rnoteAt=d.rnoteAt||{};S.journal=d.journal||{};if(d.settings)S.settings=Object.assign(S.settings,d.settings)}
     else{["hl","notes","rnotes","rnoteAt","journal"].forEach(function(k){S[k]=Object.assign({},d[k]||{},S[k])});if(!S.progress)S.progress=d.progress}
-    save();toast("Backup restored.");history.replaceState(null,"","#/today");render()}).catch(function(){toast("That file isn't a backup from this app.",4000)})};
+    sanitizeSettings();save();applyFont();if(window.Appearance)Appearance.apply();toast("Backup restored.");history.replaceState(null,"","#/today");render()}).catch(function(){toast("That file isn't a backup from this app.",4000)})};
   inp.click()}
 
 // ---------- Boot ----------
@@ -749,7 +771,7 @@ function boot(){
   app=$("#app");applyFont();
   Promise.all([fetch("data/plan.json").then(ok).then(function(r){return r.json()}),fetch("data/translations.json").then(ok).then(function(r){return r.json()})]).then(function(x){
     PLAN=x[0];TRS=x[1];TRS.forEach(function(t){TRMAP[t.code]=t});
-    if(!TRMAP[S.settings.tr])S.settings.tr="BSB";
+    sanitizeSettings();
     render();loadCommIndex().then(function(){if(route==="today"||route==="past")render()});
     if(S.progress)startOfflineBasics();
   }).catch(function(err){console.error(err);app.textContent="";add(app,h("div",{class:"card",style:"margin-top:20px"},h("h2",{text:"Can't load the app's data"}),h("p",{class:"note",text:"Open the app once while online so it can save itself for offline use."})))});

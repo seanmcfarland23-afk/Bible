@@ -245,12 +245,12 @@ function paginateUnit(u){var pages=[];
   function P1(el,type,anchor,extra){var o={el:el,u:u,type:type,anchor:anchor};for(var k in extra)o[k]=extra[k];pages.push(o)}
   var textCount=0,built=[];
   u.chapters.forEach(function(c){
-    if(!c.verses||!c.verses.length){built.push({c:c,pgs:null});return}
+    if(!c.verses||!c.verses.some(function(v){return v.t})){built.push({c:c,pgs:null});return}
     var pgs=null;if(HOOKS.text){try{pgs=HOOKS.text(u,c,API)}catch(e){console.error(e);pgs=null}}if(!pgs)pgs=paginateText(u,c);textCount+=pgs.length;built.push({c:c,pgs:pgs})});
   var n=0;
   built.forEach(function(b,ci){var ch=b.c.ch;
     P1(titlePage(u,ch,ci===0),"title","t:"+ch);
-    if(!b.pgs){P1(emptyText(u,ch,b.c.verses===null?"This chapter isn't saved on this phone yet and you're offline. Download translations under More › Offline library.":"This chapter isn't in this translation."),"text","v:"+u.canon+"."+ch+".1",{ch:ch,items:[]});return}
+    if(!b.pgs){P1(emptyText(u,ch,b.c.verses===null?"This chapter isn't saved on this phone yet and you're offline. Download translations under More › Offline library.":b.c.verses.length?"This chapter's text is missing from the app's copy of this translation. Tap the page, then the translation name at the top, to choose another.":"This chapter isn't in this translation."),"text","v:"+u.canon+"."+ch+".1",{ch:ch,items:[]});return}
     b.pgs.forEach(function(pg){n++;var it=pg.items[0];var w=0;pg.items.forEach(function(x){var ww=x.v._w||(x.v._w=words(x.v._t||fixR(x.v.t)));w+=(x.to==null?ww.length:x.to)-x.from});
       P1(textPage(u,ch,pg,n,textCount),"text","v:"+u.canon+"."+ch+"."+it.v.n+(it.from?"@"+it.from:""),{ch:ch,items:pg.items,tn:n,tt:textCount,words:w})})});
   u.commBuilt=!!u.comm;
@@ -321,9 +321,10 @@ function pageChanged(){var p=P.pages[P.cur];if(!p)return;if(!P.relaying)P.sticky
   update();maybeLoadMore()}
 function settled(){if(!P)return;var p=P.pages[P.cur];if(!p)return;savePos(p.u.key,p.anchor)}
 function maybeLoadMore(){if(P.loading)return;var last=P.units[P.units.length-1];if(P.cur<P.pages.length-3)return;
-  var sp=successor(last);if(!sp)return;var u=makeUnit(sp);P.loading=true;
-  loadUnit(u).then(function(){if(!P)return;P.loading=false;P.units.push(u);appendUnitPages(u);update();
-    if(u.commP)u.commP.then(function(){if(P&&P.units.indexOf(u)>=0&&u.comm&&!u.commBuilt)rebuildUnit(u)})},function(){if(P)P.loading=false})}
+  var sp=successor(last);if(!sp)return;var u=makeUnit(sp),me=P;P.loading=true;
+  // A pager closed (and maybe another opened) while this loaded must not receive it.
+  loadUnit(u).then(function(){if(P!==me)return;P.loading=false;P.units.push(u);appendUnitPages(u);update();
+    if(u.commP)u.commP.then(function(){if(P&&P.units.indexOf(u)>=0&&u.comm&&!u.commBuilt)rebuildUnit(u)})},function(){if(P===me)P.loading=false})}
 
 // ---------- Chrome ----------
 function buildChrome(){
@@ -402,8 +403,8 @@ function trSheet(){var u=curUnit(),list=h("div",{class:"list"});
   A.translations().forEach(function(t){var okT=A.trAvail(t.code,u.canon),on=t.code===u.code;
     list.appendChild(h("button",{class:"it pg-tri"+(on?" on":""),disabled:!okT,onclick:function(){A.closeSheet();setTr(t.code)}},h("span",{},t.name,h("div",{class:"m",text:okT?t.year:"Not available for "+CANON[u.canon-1]})),h("span",{class:"r",text:on?"✓":t.short})))});
   A.openSheet(h("h3",{text:"Translation"}),list)}
-function setTr(code){St().settings.tr=code;A.save();var a=curAnchor();
-  Promise.all(P.units.map(function(u){var c0=u.code;u.code=codeFor(u.canon);return u.code===c0?null:loadUnit(u)})).then(function(){if(!P)return;
+function setTr(code){St().settings.tr=code;A.save();var a=curAnchor(),me=P;
+  Promise.all(P.units.map(function(u){var c0=u.code;u.code=codeFor(u.canon);return u.code===c0?null:loadUnit(u)})).then(function(){if(P!==me)return;
     P.units.forEach(function(u){u.pages=paginateUnit(u)});P.scroller.textContent="";P.units.forEach(function(u){u.pages.forEach(function(p){P.scroller.appendChild(p.el)})});reindex();
     if(a)gotoAnchor(a.u,a.a,false,true);update()})}
 function textSheet(){var s=St().settings;

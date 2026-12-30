@@ -172,6 +172,8 @@ html.look-light .pg-cover .pg-art{left:50%;right:auto;width:min(78%,420px);trans
   box-shadow:0 0 0 1px var(--r-line,#d9c7a0),0 18px 40px rgba(60,40,10,.22)}
 html.look-light .pg-cover .pg-fade{background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(0,0,0,.18) 100%)}
 html.look-light .pg-cover .pg-chn{background:linear-gradient(180deg,var(--r-fg,#45341f) 40%,var(--acc) 140%);-webkit-background-clip:text;background-clip:text}
+/* Keep the arch above the title block on shorter phones (it covered the book name on an iPhone SE). */
+html.look-light .pg-cover .pg-art{height:clamp(120px,calc(100% - 450px - var(--safe-t,0px) - var(--safe-b,0px)),46%)}
 @media (max-height:520px){html.look-light .pg-cover .pg-art{display:none}}
 
 /* Scroll | Pages switch in the reader's chapter header (js/pager.js provides Pages) */

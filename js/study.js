@@ -23,6 +23,8 @@ function commEntries(code,canon,c,v){return fetchJSON("commentary/"+code+"/"+can
 function keyLabel(k){var r=keyRange(k);if(!r)return k;if(r.intro==="book")return "Introduction";if(r.intro==="chapter")return "Chapter "+r.c;return r.c1+":"+r.v1+(r.c2!==r.c1?"–"+r.c2+":"+r.v2:r.v2!==r.v1?"–"+r.v2:"")}
 function plain(html){var d=document.createElement("div");d.innerHTML=A.safeHTML(html);return d.textContent}
 function cname(code){var c=MAN&&MAN.commentaries.find(function(x){return x.code===code});return c?c.author:code}
+// Lexicon entries use the em dash; the app shows a spaced en dash instead.
+function dash(t){return String(t).replace(/\s*\u2014\s*/g," \u2013 ")}
 function stem(w){return w.toLowerCase().replace(/[^a-z]/g,"").replace(/(ing|ed|es|s)$/,"")}
 
 // ----- Verse sheet tools -----
@@ -66,8 +68,8 @@ function wordSheet(w,canon,ch,v){
 function lexView(s,L,canon,ch,v){var el=h("div",{style:"display:flex;flex-direction:column;gap:8px"});
   if(!L){el.appendChild(h("p",{class:"note",text:"No dictionary entry for "+s+"."}));return el}
   el.appendChild(h("div",{},h("span",{style:"font-size:24px",lang:s[0]==="G"?"grc":"hbo",text:L.w}),"  ",h("span",{style:"color:var(--pale)",text:L.t||""}),L.p?h("span",{class:"sub",text:"  ("+L.p+")"}):null,h("span",{class:"pill",style:"margin-left:8px",text:s})));
-  el.appendChild(h("div",{style:"font-size:18px;color:var(--ivory)",text:L.d||""}));
-  if(L.l)el.appendChild(h("div",{style:"font-size:15px;color:var(--mute);line-height:1.5",text:L.l}));
+  el.appendChild(h("div",{style:"font-size:18px;color:var(--ivory)",text:dash(L.d||"")}));
+  if(L.l)el.appendChild(h("div",{style:"font-size:15px;color:var(--mute);line-height:1.5",text:dash(L.l)}));
   el.appendChild(h("a",{class:"btn small plain",href:"#/word/"+s+(canon?"?b="+canon+"&c="+ch+"&v="+v:""),text:"Where else it appears in "+(canon?CANON[canon-1]:"this book")}));
   return el}
 var NOUN={N:"noun",V:"verb",A:"adjective",T:"article",P:"pronoun",PREP:"preposition",CONJ:"conjunction",ADV:"adverb",PRT:"particle",INJ:"interjection"};

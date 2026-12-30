@@ -30,7 +30,7 @@ el.addEventListener("ended",function(){if(P.sleepAt===-1){stop();A.toast("Sleep 
 el.addEventListener("timeupdate",function(){if(P.bar){var t=P.bar.querySelector(".pos");if(t)t.textContent=fmtT(el.currentTime)+" / "+fmtT(el.duration)+(P.sleepAt>0?" · sleep "+new Date(P.sleepAt).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):P.sleepAt===-1?" · stops after this chapter":"")}});
 function fmtT(s){if(!isFinite(s))return "–";s=Math.floor(s);return Math.floor(s/60)+":"+pad(s%60,2)}
 function rate(){return (A.state().settings.arate)||1}
-function play(items,label){try{speechSynthesis.cancel()}catch(e){}document.querySelectorAll(".player").forEach(function(x){x.remove()});
+function play(items,label){if(A.stopSpeech)A.stopSpeech();else{try{speechSynthesis.cancel()}catch(e){}}document.querySelectorAll(".player").forEach(function(x){x.remove()});
   P.q=items;P.i=0;P.label=label;bar();load()}
 function stop(){el.pause();clearTimeout(P.sleepT);P.sleepAt=0;if(P.bar){P.bar.remove();P.bar=null}document.body.classList.remove("playing")}
 function bar(){if(P.bar)P.bar.remove();
@@ -65,7 +65,7 @@ function removeBook(b){return caches.open(CACHE).then(function(cc){return cc.key
 function moreSection(){
   var sec=h("section",{class:"card"},h("h3",{text:"Recorded narration (BSB)"}),
     h("p",{class:"note",style:"margin:0",text:"The Berean Standard Bible read by Barry Hays, dedicated to the public domain and streamed from the publisher (openbible.com). Save books for offline listening here; a chapter is about 2–6 MB."}));
-  var sel=h("select",{class:"f"},CANON.map(function(n,i){return h("option",{value:i+1,text:n+" ("+CHAPTERS[i]+" ch.)"})}));
+  var sel=h("select",{class:"f","aria-label":"Book to save or play"},CANON.map(function(n,i){return h("option",{value:i+1,text:n+" ("+CHAPTERS[i]+" ch.)"})}));
   var s=A.state();var cur=s.progress?A.reading(Math.min(s.progress.idx,515)).canon:40;sel.value=cur;
   var st=h("span",{class:"note"}),pg=h("div",{class:"prog"},h("i",{}));
   function refresh(){var b=Number(sel.value);bookStatus(b).then(function(n){st.textContent=n>=CHAPTERS[b-1]?"Offline ✓":n?n+" of "+CHAPTERS[b-1]+" chapters saved":"Streams online";pg.firstChild.style.width=(Math.min(1,n/CHAPTERS[b-1])*100)+"%"})}
