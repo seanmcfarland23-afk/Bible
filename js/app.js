@@ -63,7 +63,7 @@ function safeHTML(src){
 
 // ---------- Store ----------
 var S=load();
-function blank(){return {v:1,progress:null,hl:{},notes:{},rnotes:{},journal:{},settings:{tr:"BSB",cmp:[],fs:18,rate:1,voice:"",layout:"auto",lines:false},lastBackup:null,created:new Date().toISOString()}}
+function blank(){return {v:1,progress:null,hl:{},notes:{},rnotes:{},journal:{},rnoteAt:{},settings:{tr:"BSB",cmp:[],fs:18,rate:1,voice:"",layout:"auto",lines:false},lastBackup:null,created:new Date().toISOString()}}
 function load(){try{var x=JSON.parse(localStorage.getItem(KEY));if(x&&x.v===1){var b=blank();for(var k in b)if(x[k]==null)x[k]=b[k];for(k in b.settings)if(x.settings[k]==null)x.settings[k]=b.settings[k];return x}}catch(e){}return blank()}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast("Could not save – storage is full or blocked.",4000)}}
 
@@ -155,6 +155,7 @@ function render(){
   if(route==="bible")return renderReader({canon:Number(parts[1])||null,ch:Number(parts[2])||null,v:Number(parts[3])||null});
   if(route==="c")return renderCommentaryPage(Number(parts[1]));
   if(route==="past")return renderPast();
+  if((route==="notes"||route==="journal")&&HOOKS.routes[route])return HOOKS.routes[route](parts,q,app);
   if(route==="notes")return parts[1]!=null&&parts[1]!==""?renderReadingNotes(Number(parts[1])):renderNotes();
   if(route==="journal")return renderJournal();
   if(route==="search")return renderSearch(q.get("q")||"",q.get("tr")||"");
@@ -229,14 +230,15 @@ function commentaryView(C,r){
   (C.sections||[]).forEach(function(s){page.appendChild(h("h3",{text:s.h}));page.appendChild(h("div",{html:safeHTML(s.html)}))});
   if(C.carry){page.appendChild(h("h3",{text:"Carry this today"}));
     if(C.carry.quote)page.appendChild(h("div",{class:"pull"},"“"+C.carry.quote.replace(/^[“"]|[”"]$/g,"")+"”",h("small",{text:C.carry.ref+" (ESV)"})));
-    if(C.carry.question){page.appendChild(h("p",{class:"q",text:C.carry.question}));page.appendChild(journalBox(r.idx,C.carry.question))}}
+    if(C.carry.question){page.appendChild(h("p",{class:"q",text:C.carry.question}));page.appendChild(journalBox(r.idx,C.carry.question,C.carry))}}
   if(C.book_end)page.appendChild(h("p",{class:"note",style:"color:#5b6478",text:C.book_end}));
   (C.doorways||[]).forEach(function(dw){page.appendChild(h("div",{class:"doorway"},h("h3",{text:"Another doorway · "+short(dw.date)}),h("div",{html:safeHTML(dw.html)})))});
   page.appendChild(h("p",{class:"note",style:"color:#5b6478;font-size:12px",text:"Commentary refers to the ESV. "+(C.date?"Published "+nice(C.date)+".":"")}));
   page.addEventListener("click",function(e){var a=e.target.closest("a");if(a&&/^#\//.test(a.getAttribute("href")||"")){stopSpeech()}});
   return page}
 
-function journalBox(idx,question){
+function journalBox(idx,question,carry){
+  if(HOOKS.journalBox)try{return HOOKS.journalBox(idx,question,carry)}catch(e){console.error(e)}
   var cur=S.journal[idx]||{};
   var ta=h("textarea",{placeholder:"Your answer – kept only on this phone","aria-label":"Journal entry"});ta.value=cur.a||"";
   var stat=h("span",{class:"note",style:"color:#5b6478"});
@@ -694,7 +696,7 @@ function startOfflineBasics(){
   if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
   var code=S.settings.tr||"BSB";setTimeout(function(){downloadTr(code,null,null);if(code!=="BSB")downloadTr("BSB",null,null)},1500)}
 
-function backupData(){return {app:"bible-reading",kind:"backup",version:1,exported:new Date().toISOString(),data:{progress:S.progress,hl:S.hl,notes:S.notes,rnotes:S.rnotes,journal:S.journal,settings:S.settings}}}
+function backupData(){return {app:"bible-reading",kind:"backup",version:1,exported:new Date().toISOString(),data:{progress:S.progress,hl:S.hl,notes:S.notes,rnotes:S.rnotes,rnoteAt:S.rnoteAt,journal:S.journal,settings:S.settings}}}
 function exportBackup(){
   var json=JSON.stringify(backupData(),null,1),name="bible-reading-backup-"+laDate()+".json";
   var file=null;try{file=new File([json],name,{type:"application/json"})}catch(e){}
@@ -707,8 +709,8 @@ function importBackup(){
   inp.onchange=function(){var f=inp.files[0];inp.remove();if(!f)return;f.text().then(function(t){var x=JSON.parse(t);if(!x||x.app!=="bible-reading"||!x.data)throw new Error("not a backup");
     var d=x.data,cnt=Object.keys(d.notes||{}).length+" notes, "+Object.keys(d.hl||{}).length+" highlights, "+Object.keys(d.journal||{}).length+" journal entries";
     var how=confirm("Restore this backup from "+new Date(x.exported).toLocaleString()+"?\n\n"+cnt+(d.progress?", on reading "+(d.progress.idx+1):"")+".\n\nOK replaces what's on this phone. Cancel to merge instead (keeps both; your current progress stays).");
-    if(how){S.progress=d.progress||S.progress;S.hl=d.hl||{};S.notes=d.notes||{};S.rnotes=d.rnotes||{};S.journal=d.journal||{};if(d.settings)S.settings=Object.assign(S.settings,d.settings)}
-    else{["hl","notes","rnotes","journal"].forEach(function(k){S[k]=Object.assign({},d[k]||{},S[k])});if(!S.progress)S.progress=d.progress}
+    if(how){S.progress=d.progress||S.progress;S.hl=d.hl||{};S.notes=d.notes||{};S.rnotes=d.rnotes||{};S.rnoteAt=d.rnoteAt||{};S.journal=d.journal||{};if(d.settings)S.settings=Object.assign(S.settings,d.settings)}
+    else{["hl","notes","rnotes","rnoteAt","journal"].forEach(function(k){S[k]=Object.assign({},d[k]||{},S[k])});if(!S.progress)S.progress=d.progress}
     save();toast("Backup restored.");history.replaceState(null,"","#/today");render()}).catch(function(){toast("That file isn't a backup from this app.",4000)})};
   inp.click()}
 
