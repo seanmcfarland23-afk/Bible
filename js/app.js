@@ -192,7 +192,7 @@ function renderToday(){
     h("div",{class:"sub",text:"Reading "+c.sectionNo+" of "+c.sectionCount+" in "+c.book+(c.bookStart?" · a new book begins":"")}),
     h("h2",{text:c.ref}),h("div",{class:"title",text:c.title}),
     h("div",{class:"sub num",text:"About "+fmt(c.words)+" words · roughly "+c.minutes+" minutes"}),
-    h("div",{class:"row"},h("a",{class:"btn gold",href:"#/read/"+c.idx,html:icon("bible").replace('<svg','<svg style="width:20px;height:20px;stroke:#1a1405;fill:none;stroke-width:1.8"')+" Read"}),
+    h("div",{class:"row"},h("a",{class:"btn gold",href:(S.settings.readMode!=="scroll"&&HOOKS.routes.pages?"#/pages/":"#/read/")+c.idx,html:icon("bible").replace('<svg','<svg style="width:20px;height:20px;stroke:#1a1405;fill:none;stroke-width:1.8"')+" Read"}),
       h("button",{class:"btn ghost",onclick:function(){listenChoice(c.idx)},text:"Listen"}),
       h("a",{class:"btn plain",href:c.esvUrl,target:"_blank",rel:"noopener",text:"ESV"})),
     h("div",{class:"row"},h("button",{class:"btn gold",onclick:markComplete,text:doneToday?"Mark complete early":"Mark complete"}),h("a",{class:"btn small plain",href:"#/notes/"+c.idx,text:"Notes for this reading"}))));
@@ -319,9 +319,10 @@ function renderReader(o){
   add(app,bar);
   var head=h("div",{});
   if(rIdx!=null){var r2=reading(rIdx);add(head,h("div",{class:"card reading",style:"margin-top:4px"},h("div",{class:"sub",text:"Reading "+(rIdx+1)+" of 516"+(S.progress&&S.progress.idx===rIdx?" · today":"")}),h("h2",{text:r2.ref}),h("div",{class:"title",text:r2.title}),
-    h("div",{class:"row"},h("a",{class:"btn small plain",href:"#/c/"+rIdx,text:"Commentary"}),h("a",{class:"btn small plain",href:"#/notes/"+rIdx,text:"Notes"}),h("a",{class:"btn small plain esv",href:r2.esvUrl,target:"_blank",rel:"noopener",text:"ESV ↗"}))))}
+    h("div",{class:"row"},h("a",{class:"btn small plain",href:"#/c/"+rIdx,text:"Commentary"}),h("a",{class:"btn small plain",href:"#/notes/"+rIdx,text:"Notes"}),HOOKS.routes.pages?h("a",{class:"btn small plain",href:"#/pages/"+rIdx,text:"Pages"}):null,h("a",{class:"btn small plain esv",href:r2.esvUrl,target:"_blank",rel:"noopener",text:"ESV ↗"}))))}
   else{var ri=readingFor(canon,ch1);add(head,h("div",{class:"row",style:"justify-content:space-between;margin-top:4px"},
     ri!=null?h("a",{class:"note",href:"#/read/"+ri,text:"Part of reading "+(ri+1)+": "+PLAN.sections[ri].ref}):h("span"),
+    HOOKS.routes.pages?h("a",{class:"note",href:"#/pages/b/"+canon+"/"+ch1,text:"Pages"}):null,
     h("a",{class:"note esv",href:"https://www.esv.org/"+encodeURIComponent(CANON[canon-1]).replace(/%20/g,"+")+"+"+ch1+"/",target:"_blank",rel:"noopener",text:"ESV ↗"})))}
   add(app,head);
   var cmp=(setts.cmp||[]).filter(function(x){return x!==tr});
@@ -704,6 +705,6 @@ window.BibleApp={CANON:CANON,CHAPTERS:CHAPTERS,h:h,add:add,go:go,toast:toast,ope
   // added for feature modules
   hooks:HOOKS,render:function(){render()},plan:function(){return PLAN},translations:function(){return TRS},derive:derive,laDate:laDate,icon:icon,fmt:fmt,short:short,
   verseSheet:verseSheet,verseEl:verseEl,vkey:vkey,prevCh:prevCh,nextCh:nextCh,markComplete:markComplete,undo:undo,getComm:getComm,commentaryView:commentaryView,
-  listenChoice:listenChoice,stopSpeech:stopSpeech,primeSpeech:primeSpeech,copyText:copyText,ACCENT:ACCENT,HLC:HLC,applyFont:applyFont};
+  listenChoice:listenChoice,listenFrom:listenFrom,setReader:function(o){readerState=Object.assign({},o)},stopSpeech:stopSpeech,primeSpeech:primeSpeech,copyText:copyText,ACCENT:ACCENT,HLC:HLC,applyFont:applyFont};
 document.addEventListener("DOMContentLoaded",boot);
 })();
