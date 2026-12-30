@@ -171,5 +171,7 @@ function dl(it,st,pg){if(!window.caches)return;var done=0;st.textContent="Downlo
 function rm(it){Object.keys(mem).forEach(function(k){if(it.files.indexOf(k)>=0)delete mem[k]});return caches.open(CACHE).then(function(c){return Promise.all(it.files.map(function(f){return c.delete("data/study/"+f)}))})}
 
 cacheManifest();
-window.Study={verseTools:verseTools,render:render,searchScopes:searchScopes,search:search,moreSection:moreSection};
+window.Study={verseTools:verseTools,render:render,searchScopes:searchScopes,search:search,moreSection:moreSection,
+  // used by js/study2.js
+  CACHE:CACHE,fetchJSON:fetchJSON,manifest:manifest,lexFor:lexFor,words:words,xrefs:xrefs,parseRef:parseRef,refLabel:refLabel,commEntries:commEntries,keyLabel:keyLabel,plain:plain,wordSheet:wordSheet,parseMorph:parseMorph};
 })();

@@ -8,6 +8,11 @@
 var A=window.BibleApp;if(!A)return;
 var h=A.h,add=A.add,CANON=A.CANON;
 function St(){return A.state()}
+// Extension points for other modules (e.g. js/study2.js interlinear):
+//  load: fn(unit) -> Promise, run after a unit's text loads (before pagination);
+//  text: fn(unit, chapter, api) -> pages [{items,nodes}] or null to use the default text pagination;
+//  verse: fn(el, unit, ch, item), decorates each verse node; menu: fn(unit) -> element for the ⋯ sheet.
+var HOOKS={load:[],text:null,verse:[],menu:[]};
 var RANGE=/(\d)[\u2013\u2014](?=\d)/g;
 function fixR(t){return String(t==null?"":t).replace(RANGE,"$1-")}
 var RM=window.matchMedia?matchMedia("(prefers-reduced-motion: reduce)"):null;
@@ -51,7 +56,7 @@ function codeFor(canon){var tr=St().settings.tr;return A.trAvail(tr,canon)?tr:"B
 function loadUnit(u){
   u.code=codeFor(u.canon);var chs=[];for(var c=u.ch1;c<=u.ch2;c++)chs.push(c);
   var text=Promise.all(chs.map(function(c){return A.chapterVerses(u.code,u.canon,c).then(function(vs){return {ch:c,verses:vs||[]}},function(){return {ch:c,verses:null}})}))
-    .then(function(list){u.chapters=list;return u});
+    .then(function(list){u.chapters=list;return Promise.all(HOOKS.load.map(function(f){try{return Promise.resolve(f(u)).catch(function(){})}catch(e){return null}}))}).then(function(){return u});
   if(u.kind==="r"&&u.comm===undefined){u.commP=A.getComm(u.idx).then(function(C){u.comm=C||null;return C},function(){u.comm=null;return null})}
   return text}
 
@@ -115,7 +120,12 @@ function verseNode(u,ch,it){
   el.appendChild(document.createTextNode(t));
   if(s.notes[k]&&(it.to==null||it.to>=(v._w||words(t)).length))el.appendChild(h("i",{class:"nm",title:"Has a note"}));
   el._it=it;el._u=u;el._ch=ch;el.scrollIntoView=scrollVerseIntoView;
+  HOOKS.verse.forEach(function(f){try{f(el,u,ch,it)}catch(e){}});
   return el}
+// For HOOKS.text: what a custom paginator needs to measure and to build verse nodes the pager understands.
+var API={prep:function(){return prep("text")},fits:function(){return fits()},flowH:function(){return flowH()},fixR:fixR,words:words,
+  tag:function(el,u,ch,it){var v=it.v,k=u.canon+"."+ch+"."+v.n;el.className=vsClass(k,it,"");el.setAttribute("data-v",k);el._it=it;el._u=u;el._ch=ch;el.scrollIntoView=scrollVerseIntoView;return el},
+  label:function(u,v){return v.label&&u.code!=="BSB"?v.label:v.n},verse:function(u,ch,it){return verseNode(u,ch,it)}};
 function vsClass(k,it,keep){var s=St();return "vs"+(s.hl[k]?" hl-"+s.hl[k]:"")+(it.from?" cont":"")+(it.to!=null?" part":"")+keep}
 
 function paginateText(u,chObj){
@@ -236,7 +246,7 @@ function paginateUnit(u){var pages=[];
   var textCount=0,built=[];
   u.chapters.forEach(function(c){
     if(!c.verses||!c.verses.length){built.push({c:c,pgs:null});return}
-    var pgs=paginateText(u,c);textCount+=pgs.length;built.push({c:c,pgs:pgs})});
+    var pgs=null;if(HOOKS.text){try{pgs=HOOKS.text(u,c,API)}catch(e){console.error(e);pgs=null}}if(!pgs)pgs=paginateText(u,c);textCount+=pgs.length;built.push({c:c,pgs:pgs})});
   var n=0;
   built.forEach(function(b,ci){var ch=b.c.ch;
     P1(titlePage(u,ch,ci===0),"title","t:"+ch);
@@ -370,6 +380,7 @@ function menuSheet(u){
       h("a",{class:"btn plain",href:scrollHash(u),onclick:function(){A.closeSheet()},text:"Scroll view"}),
       u.kind==="r"?h("a",{class:"btn plain",href:"#/c/"+u.idx,text:"Commentary page"}):null,
       u.kind==="r"?h("a",{class:"btn plain",href:"#/notes/"+u.idx,text:"Notes for this reading"}):null),
+    HOOKS.menu.map(function(f){try{return f(u)}catch(e){return null}}),
     h("div",{class:"lbl",text:u.kind==="r"?"Reading style for the Read button":"Reading style for the Bible tab"}),styleSwitch(u.kind==="r"?"readMode":"bibleMode"),
     h("p",{class:"note",style:"margin:0",text:"Tip: tap the page to show or hide these controls. Press and hold a verse to highlight it or add a note."}))}
 // Jump to any book and chapter, and switch translation (Bible-tab chapters).
@@ -457,5 +468,5 @@ A.hooks.routes.pages=open;
 A.hooks.more.push(function(){return h("section",{class:"card"},h("h3",{text:"Reading style"}),
   h("p",{class:"note",style:"margin:0",text:"Pages is a full-screen reader you swipe through one screen at a time; Scroll is one long page."}),
   h("div",{class:"lbl",text:"The Read button on Today"}),styleSwitch("readMode"),h("div",{class:"lbl",text:"The Bible tab"}),styleSwitch("bibleMode"))});
-window.Pager={open:function(idx){A.go("#/pages/"+idx)},state:function(){return P},relayout:function(){relayout(true)}};
+window.Pager={open:function(idx){A.go("#/pages/"+idx)},state:function(){return P},relayout:function(){relayout(true)},hooks:HOOKS};
 })();
