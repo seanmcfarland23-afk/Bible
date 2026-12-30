@@ -1,0 +1,52 @@
+{
+"v": 1,
+"idx": 155,
+"ref": "Exodus 7–8",
+"title": "The plagues begin",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Moses is eighty and Aaron eighty-three when they walk back into the palace. Two old men with a shepherd’s stick stand in front of the king of the strongest state on earth and his college of magicians. Watch the magicians in these chapters. They are the first people in Egypt to work out what is happening.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 6 ended with Moses sure that Pharaoh would never listen to a man who could not speak well. God answers that fear at once (7:1–2), then repeats what He said at the start: Pharaoh will refuse, and God will act (7:3–5). Pharaoh’s question from 5:2, “Who is the LORD?”, now begins to be answered.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The first encounter is a sign, not a plague. Aaron’s staff becomes a serpent. The court magicians match it, and then his staff swallows theirs (7:8–12). They can imitate, and they lose anyway. Pharaoh is unmoved (7:13).</p><p>Four plagues follow in this reading, and each comes closer to home than the last.</p><p><b>Blood</b> (7:14–25). Moses meets Pharaoh at the river in the morning. The Nile turns to blood, the fish die, the water stinks. The magicians copy it on a small scale, which only adds to the problem, and Pharaoh goes home.</p><p><b>Frogs</b> (8:1–15). They come up out of the river into bedrooms, ovens and kneading bowls. Again the magicians can make more frogs. They cannot take any away. For the first time Pharaoh asks for prayer. Moses lets him name the hour, so that the timing will prove whose hand is in it (8:9–10). Relief comes, and Pharaoh makes his own heart heavy (<a href=\"#/bible/2/8/15\">8:15</a>).</p><p><b>Gnats</b> (8:16–19). No warning this time. Dust becomes insects. Here the magicians fail, and they say so to their king: this is the finger of God. <a href=\"#/comm/MHC/2/8/16\">Matthew Henry on 8:16–19</a> hears in it a forced confession that their power has a limit set by another.</p><p><b>Flies</b> (8:20–32). Now a new element appears. God marks off Goshen, where Israel lives, and the swarms stay out (8:22–23). Pharaoh begins to bargain: sacrifice here, inside Egypt. Then: go, but not far. Moses holds to the three days’ journey. The flies leave, every one, and Pharaoh hardens his heart again.</p><p>The plagues are carefully arranged. The first nine fall in three sets of three. In each set the first is announced to Pharaoh in the morning outdoors (7:15; 8:20; 9:13), the second in his palace, and the third comes without warning. And one sentence keeps returning: by this you will know that I am the LORD (7:5, 17; 8:10, 22).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Egypt was the Nile. Its flood was honoured as a god, Hapi, and the frog-headed goddess Heqet was linked with childbirth. God later says the plagues are judgments on all the gods of Egypt (12:12). Not every plague matches a known deity neatly, and the lists that claim so go beyond the evidence. The overall point stands: Egypt’s own sacred things are turned against it.</p><p>Three Hebrew verbs describe Pharaoh’s heart. Two appear here. <a href=\"#/word/H2388\">chazaq</a> means to be strong or firm (7:13, 22; 8:19). <a href=\"#/word/H3513\">kavad</a> means to be heavy (8:15, 32). The second may carry an edge for Egyptian ears. In Egyptian belief the heart of the dead was weighed against the feather of truth, and a heavy heart failed. The serpent of 7:9 is a <i>tannin</i>, a larger word than the snake of 4:3, used elsewhere for sea monsters and, in Ezekiel 29:3, for Pharaoh himself.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Who hardens Pharaoh’s heart? God says beforehand that He will (4:21; 7:3). Yet through the first five plagues the text says either that the heart “was hard” or that Pharaoh hardened it himself. Only at 9:12 does it say outright that the LORD did so.</p><p>Reformed readers start from the announcement. God purposed the hardening for His glory, as Paul argues from this story (Romans 9:17–18), and Pharaoh sinned willingly within that purpose. <a href=\"#/comm/CALVIN/2/7/3\">Calvin on 7:3</a> rejects the idea of bare permission: the hardness is man’s sin, the hardening is God’s judgment.</p><p>Wesleyan and Arminian readers, with much of the Catholic and Orthodox tradition, start from the sequence. Pharaoh first chose, repeatedly, and God then confirmed him in his choice by withdrawing grace he had despised. <a href=\"#/comm/CLARKE/2/4/21\">Adam Clarke on 4:21</a> argues this, quoting Augustine that God hardens by not imparting mercy, not by putting in malice. Lutherans generally speak the same way of a judicial hardening that follows persistent refusal.</p><p>Both sides agree that Pharaoh was responsible and that God was never caught out.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus borrows the magicians’ phrase. Accused of casting out demons by Satan’s power, He says that if He does it by the finger of God, then the kingdom of God has arrived (Luke 11:20). He casts Himself as the one through whom the God of the exodus is again breaking a tyrant’s hold. His first sign in John also echoes the first plague, in reverse. Moses turned water to blood and brought death. Jesus turned water to wine at a wedding (John 2:1–11). The last book of the Bible reuses these plagues for the final judgment (Revelation 16).</p>"
+}
+],
+"carry": {
+"quote": "This is the finger of God",
+"ref": "Exodus 8:19 (BSB)",
+"question": "Pharaoh asked for prayer while it hurt and changed his mind when relief came; what have I promised God under pressure and quietly dropped?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "7:13, 7:22 and 8:19 use chazaq (H2388), to be strong; 8:15 and 8:32 use kavad (H3513), to be heavy, with Pharaoh as subject", "source": "words 2 7:13, 7:22, 8:15, 8:19, 8:32; lexicon H2388, H3513", "result": "ok"},
+{"claim": "7:3 uses a third verb, qashah (H7185), to harden; 9:12 is the first place the LORD is the stated subject after the plagues begin", "source": "words 2 7:3, 9:12; lexicon H7185", "result": "ok"},
+{"claim": "The serpent of 7:9 is tannin. The word list glosses it ‘serpent’, but the lexicon entry H8577 gives ‘tan, jackal’ (a known confusion of two similar words); wording kept and the word left unlinked", "source": "words 2 7:9; lexicon H8577", "result": "kept – lexicon entry does not fit this verse"},
+{"claim": "Matthew Henry: ‘finger of God’ means the check put on the magicians ‘must needs be from a divine power’", "source": "MHC 2 8:16-19", "result": "ok"},
+{"claim": "Calvin: those who refer hardening ‘to a mere bare permission’ are mistaken; ‘the hardness of heart is the sin of man, but the hardening of the heart is the judgment of God’", "source": "CALVIN 2 7:3", "result": "ok"},
+{"claim": "Clarke quotes Augustine: God hardens not by infusing malice but by not imparting mercy; God withholds graces the sinner had despised", "source": "CLARKE 2 4:21", "result": "ok"},
+{"claim": "Luke 11:20 is a cross-reference for 8:19; Romans 9 is linked from the hardening verses", "source": "xref 2 8:19, 7:3", "result": "corrected – xref for 7:3 lists Romans 15:19, not Romans 9; Romans 9:17–18 kept as Paul’s own citation of Exodus 9:16"},
+{"claim": "Announcement pattern: 7:15 and 8:20 are morning meetings by the water; 8:16 has no warning", "source": "BSB 2 7:15, 8:16, 8:20", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 8:19", "result": "ok"},
+{"claim": "Hapi and Heqet; the weighing of the heart; Lutheran, Catholic and Orthodox summaries of hardening; John 2 as a reversal of the first plague – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
