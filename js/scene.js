@@ -138,14 +138,17 @@ var B={};
 function ground(I,P,p,d,rim,rimA,shade){layer(I,I.H*.25,d,function(x,L){ridge(I,x,p,mx(P.land,P.haze,shade||.15),P.land,rim,rimA);grain(I,L,.035)})}
 
 B.mountain=function(I,P,f){var W=I.W,H=I.H,u=I.u,r=I.r,sx=f.sx!=null?f.sx:.66+r()*.2,hz=.56,night=P.body==="moon";
-  paintSky(I,P,{hz:hz,bx:sx,by:night?.2:.44,br:night?11:15,body:P.body});starsDyn(I);
-  if(!night)rays(I,P,sx*W,.44*H,30,H*1.5,.8,0);
+  var crag=f.crag?1.35:1,pv=prof(I,H*.5,H*.2*crag,3,5,true),sy=night?.2:(pv(sx*W)-4*I.u)/H;
+  paintSky(I,P,{hz:hz,bx:sx,by:sy,br:night?11:15,body:P.body});starsDyn(I);
+  if(!night)rays(I,P,sx*W,sy*H,30,H*1.5,.8,0);
   clouds(I,P,3,H*.04,H*.3,.05,{a:.8});
-  var crag=f.crag?1.35:1,pf=prof(I,H*.52,H*.32*crag,2.2,5,true);layer(I,H*.02,.12,function(x){ridge(I,x,pf,mx(P.haze,P.land,.12),mx(P.haze,P.land,.45),P.rim,.55);
+  layer(I,H*.02,.06,function(x){ridge(I,x,pv,mx(P.haze,P.sky[3],.4),mx(P.haze,P.sky[3],.15),P.rim,.6,H*.6)});
+  fog(I,P,H*.5,3,.08,.6);
+  var pf=prof(I,H*.58,H*.24*crag,2.2,5,true);layer(I,H*.1,.14,function(x){ridge(I,x,pf,mx(P.haze,P.land,.3),mx(P.haze,P.land,.62),P.rim,.45,H*.66);
     x.save();x.globalCompositeOperation="source-atop";var g=x.createLinearGradient(sx*W-W*.45,0,sx*W+W*.25,0);g.addColorStop(0,rgba(P.rim,0));g.addColorStop(.7,rgba(P.rim,.14));g.addColorStop(1,rgba(P.rim,0));x.fillStyle=g;x.fillRect(-I.m,0,W+2*I.m,H);x.restore()});
-  fog(I,P,H*.54,4,.2,.8);
-  var pm=prof(I,H*.62,H*.13,3.2,4);layer(I,H*.2,.35,function(x){ridge(I,x,pm,mx(P.haze,P.land,.4),mx(P.haze,P.land,.65),P.rim,.35)});
-  if(f.lake)water(I,P,H*.6,sx*W,.4);
+  fog(I,P,H*.6,4,.2,.8);
+  var pm=prof(I,H*.645,H*.07,3.2,4);layer(I,H*.3,.35,function(x){ridge(I,x,pm,mx(P.haze,P.land,.6),mx(P.haze,P.land,.8),P.rim,.3)});
+  if(f.lake)water(I,P,H*.625,sx*W,.4);
   if(f.tower){var tx=W*.8,ty=pm(tx);layer(I,H*.2,.35,function(x){sil(x,function(x){x.fillRect(tx-5*u,ty-24*u,10*u,26*u);x.fillRect(tx-7*u,ty-27*u,14*u,4*u);for(var k=0;k<3;k++)x.fillRect(tx-7*u+k*5*u,ty-30*u,3*u,3*u)},rgba(mx(P.haze,P.land,.75)),rgba(P.rim,.6),.8,-.6);
     x.fillStyle="rgba(255,200,120,.8)";x.fillRect(tx-1*u,ty-18*u,2*u,3*u)})}
   var pn=prof(I,H*.8,H*.16,2,3),trees=[];for(var i=0;i<5;i++){var tx2=W*(.42+i*.13+r()*.08);trees.push([tx2,(.8+r()*1)*u])}trees.sort(function(a,b){return a[1]-b[1]});
