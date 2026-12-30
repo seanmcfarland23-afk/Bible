@@ -223,9 +223,9 @@ main#app>*{animation:appIn .24s ease-out}
 /* Lists */
 .list{border-radius:var(--radius);border-color:var(--rim);box-shadow:var(--lift)}
 .list a,.list .it{background:var(--panel);transition:background-color .15s;border-bottom-color:color-mix(in srgb,var(--line) 70%,transparent)}
-.list a{justify-content:flex-start;align-items:center}
-.list a>:first-child{flex:1 1 auto;min-width:0}
-.list a::after{content:"";flex:0 0 auto;width:7px;height:7px;margin:0 2px 0 4px;border-top:1.6px solid var(--mute);border-right:1.6px solid var(--mute);transform:rotate(45deg);opacity:.55}
+.list a:not([style*=column]){justify-content:flex-start;align-items:center}
+.list a:not([style*=column])>:first-child{flex:1 1 auto;min-width:0}
+.list a:not([style*=column])::after{content:"";flex:0 0 auto;width:7px;height:7px;margin:0 2px 0 4px;border-top:1.6px solid var(--mute);border-right:1.6px solid var(--mute);transform:rotate(45deg);opacity:.55}
 .list a:active{background:color-mix(in srgb,var(--panel) 82%,var(--pale))}
 
 /* Tab bar: a gold indicator over the current tab */
