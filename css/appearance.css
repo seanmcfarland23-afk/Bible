@@ -61,7 +61,7 @@ html.pal.look-light nav.tabs a.on{color:var(--pale)}
 html.pal.look-light .pill{background:var(--panel)}
 html.pal.look-light .player{box-shadow:0 -4px 16px rgba(0,0,0,.08)}
 /* iPhone draws the status bar text in white (black-translucent): keep it readable on light pages. */
-html.pal.look-light body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--safe-t);background:var(--r-bar);z-index:30;pointer-events:none}
+/* No strip behind the clock: iPhone draws the status bar text dark on light pages. */
 
 /* ---------- Panel (bottom sheet) ---------- */
 .sheet-bg.lk-bg{background:rgba(0,0,0,.18)}

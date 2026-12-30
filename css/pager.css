@@ -14,7 +14,7 @@ body.pager-open main,body.pager-open nav.tabs{visibility:hidden}
   -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .pg-measure{position:absolute;left:0;top:0;width:100%;visibility:hidden;pointer-events:none;contain:strict;z-index:-1}
 .pg-head{flex:0 0 auto;height:calc(var(--safe-t,0px) + 46px);padding-top:var(--safe-t,0px);display:flex;align-items:center;justify-content:center;
-  font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--r-muted,#a9b4cc);opacity:.8;white-space:nowrap;overflow:hidden}
+  font:600 12px/1 Arial,Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--r-muted,#a9b4cc);white-space:nowrap;overflow:hidden;-webkit-font-smoothing:antialiased}
 .pg-foot{flex:0 0 auto;height:calc(var(--safe-b,0px) + 38px);padding-bottom:var(--safe-b,0px);display:flex;align-items:center;justify-content:center;
   font-size:11px;letter-spacing:.08em;color:var(--r-muted,#a9b4cc);opacity:.7;font-variant-numeric:tabular-nums}
 body.playing .pg-foot{height:calc(var(--safe-b,0px) + 100px);align-items:flex-start;padding-top:10px}
@@ -165,7 +165,6 @@ body.pager-open .player{bottom:0;padding-bottom:calc(8px + var(--safe-b,0px));z-
 
 /* Light page colours (Sepia, Paper, Sage): the iPhone status bar text is always white,
    so give it the theme's strip; show the cover scene as an arched window, not a fade. */
-html.look-light .pager::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--safe-t,0px);background:var(--r-bar,transparent);z-index:4;pointer-events:none}
 html.look-light .pg-cover{background:radial-gradient(110% 60% at 50% 30%,var(--acc-soft,rgba(201,162,74,.14)) 0%,transparent 70%),linear-gradient(180deg,var(--r-card,#ede1c4) 0%,var(--r-bg,#f6eedb) 55%)}
 html.look-light .pg-cover .pg-art{left:50%;right:auto;width:min(78%,420px);transform:translateX(-50%);top:calc(var(--safe-t,0px) + 54px);height:46%;
   -webkit-mask-image:none;mask-image:none;border-radius:999px 999px 18px 18px;border:3px solid var(--r-card,#ede1c4);

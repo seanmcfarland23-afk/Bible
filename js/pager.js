@@ -369,10 +369,10 @@ function act(name,btn){var u=curUnit();if(!u)return;
   if(name==="aa"){if(window.Appearance&&Appearance.openPanel){Appearance.openPanel(function(){setTimeout(function(){relayout()},30)})}else textSheet();return}
   if(name==="menu")return menuSheet(u)}
 function scrollHash(u){return u.kind==="r"?"#/read/"+u.idx:"#/bible/"+u.canon+"/"+u.ch1}
-function styleSwitch(key){key=key||"readMode";var cur=St().settings[key]==="scroll"?"scroll":key==="bibleMode"&&St().settings[key]!=="pages"?"scroll":"pages";
+function styleSwitch(key,onPick){key=key||"readMode";var cur=St().settings[key]==="scroll"?"scroll":key==="bibleMode"&&St().settings[key]!=="pages"?"scroll":"pages";
   var row=h("div",{class:"pg-seg",role:"radiogroup","aria-label":"Reading style"});
   [["pages","Pages","Full screen, swipe page by page"],["scroll","Scroll","One long page"]].forEach(function(o){
-    var b=h("button",{role:"radio","aria-checked":String(cur===o[0]),class:cur===o[0]?"on":"",onclick:function(){St().settings[key]=o[0];A.save();row.querySelectorAll("button").forEach(function(x){var on=x===b;x.className=on?"on":"";x.setAttribute("aria-checked",String(on))})}},h("b",{text:o[1]}),h("small",{text:o[2]}));row.appendChild(b)});
+    var b=h("button",{role:"radio","aria-checked":String(cur===o[0]),class:cur===o[0]?"on":"",onclick:function(){St().settings[key]=o[0];A.save();row.querySelectorAll("button").forEach(function(x){var on=x===b;x.className=on?"on":"";x.setAttribute("aria-checked",String(on))});if(onPick)onPick(o[0])}},h("b",{text:o[1]}),h("small",{text:o[2]}));row.appendChild(b)});
   return row}
 function menuSheet(u){
   A.openSheet(h("h3",{text:fixR(u.ref)}),
@@ -382,7 +382,9 @@ function menuSheet(u){
       u.kind==="r"?h("a",{class:"btn plain",href:"#/c/"+u.idx,text:"Commentary page"}):null,
       u.kind==="r"?h("a",{class:"btn plain",href:"#/notes/"+u.idx,text:"Notes for this reading"}):null),
     HOOKS.menu.map(function(f){try{return f(u)}catch(e){return null}}),
-    h("div",{class:"lbl",text:u.kind==="r"?"Reading style for the Read button":"Reading style for the Bible tab"}),styleSwitch(u.kind==="r"?"readMode":"bibleMode"),
+    h("div",{class:"lbl",text:u.kind==="r"?"Reading style for the Read button":"Reading style for the Bible tab"}),styleSwitch(u.kind==="r"?"readMode":"bibleMode",function(v){
+      // Choosing a style here applies it now: Scroll leaves the pager for the scroll view.
+      if(v==="scroll"){A.closeSheet();A.go(scrollHash(u))}else{A.closeSheet();A.toast("Pages it is. This reader opens from now on.")}}),
     h("p",{class:"note",style:"margin:0",text:"Tip: tap the page to show or hide these controls. Press and hold a verse to highlight it or add a note."}))}
 // Jump to any book and chapter, and switch translation (Bible-tab chapters).
 function navSheet(u){var body=h("div",{class:"pg-nav"});
