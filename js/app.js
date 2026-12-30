@@ -385,9 +385,16 @@ function compareSheet(){
 
 // ---------- Verse sheet ----------
 var sheetEls=null;
-function openSheet(){closeSheet();var bg=h("div",{class:"sheet-bg",onclick:closeSheet}),sh=h("div",{class:"sheet",role:"dialog","aria-modal":"true"});
-  for(var i=0;i<arguments.length;i++)add(sh,arguments[i]);document.body.appendChild(bg);document.body.appendChild(sh);sheetEls=[bg,sh];return sh}
-function closeSheet(){if(sheetEls){sheetEls.forEach(function(e){e.remove()});sheetEls=null}document.querySelectorAll(".vs.sel").forEach(function(e){e.classList.remove("sel")})}
+// Sheets take focus when they open (so VoiceOver and keyboards start inside), close with
+// Escape, and hand focus back to what opened them.
+var sheetFrom=null;
+function openSheet(){closeSheet();var bg=h("div",{class:"sheet-bg",onclick:closeSheet}),sh=h("div",{class:"sheet",role:"dialog","aria-modal":"true",tabindex:"-1"});
+  for(var i=0;i<arguments.length;i++)add(sh,arguments[i]);sheetFrom=document.activeElement;document.body.appendChild(bg);document.body.appendChild(sh);sheetEls=[bg,sh];
+  if(!sh.getAttribute("aria-label")){var t=sh.querySelector("h3");if(t)sh.setAttribute("aria-label",t.textContent)}
+  try{sh.focus({preventScroll:true})}catch(e){}return sh}
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sheetEls){e.preventDefault();e.stopPropagation();closeSheet()}},true);
+function closeSheet(){if(sheetEls){var had=sheetEls[1].contains(document.activeElement);sheetEls.forEach(function(e){e.remove()});sheetEls=null;
+    var f=sheetFrom;sheetFrom=null;if(had&&f&&f.isConnected&&f.focus)try{f.focus({preventScroll:true})}catch(e){}}document.querySelectorAll(".vs.sel").forEach(function(e){e.classList.remove("sel")})}
 function verseSheet(canon,ch,v,code,el){
   var k=vkey(canon,ch,v.n),ref=CANON[canon-1]+" "+ch+":"+v.n;
   el.classList.add("sel");
@@ -563,8 +570,8 @@ function renderJournal(){
 
 // ---------- Search ----------
 function renderSearch(q0){
-  var inp=h("input",{type:"search",placeholder:"Search Scripture, commentary and your notes",value:q0,enterkeyhint:"search"});
-  var scope=h("select",{class:"f",style:"width:auto"},h("option",{value:"all",text:"Everything"}),h("option",{value:"bible",text:"Scripture"}),h("option",{value:"comm",text:"Commentary"}),h("option",{value:"mine",text:"My notes"}));
+  var inp=h("input",{type:"search","aria-label":"Search",placeholder:"Search Scripture, commentary and your notes",value:q0,enterkeyhint:"search"});
+  var scope=h("select",{class:"f",style:"width:auto","aria-label":"Search in"},h("option",{value:"all",text:"Everything"}),h("option",{value:"bible",text:"Scripture"}),h("option",{value:"comm",text:"Commentary"}),h("option",{value:"mine",text:"My notes"}));
   var out=h("div",{style:"display:flex;flex-direction:column;gap:14px"});
   add(app,h("div",{style:"margin-top:16px;display:flex;flex-direction:column;gap:10px"},h("h2",{text:"Search"}),inp,h("div",{class:"row"},scope,h("span",{class:"note",text:"Scripture search uses "+TRMAP[S.settings.tr].short+"."}))),out);
   function run(){var q=inp.value.trim();history.replaceState(null,"","#/search?q="+encodeURIComponent(q));out.textContent="";if(q.length<2)return;doSearch(q,scope.value,out)}

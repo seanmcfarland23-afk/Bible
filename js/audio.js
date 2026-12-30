@@ -62,7 +62,7 @@ function removeBook(b){return caches.open(CACHE).then(function(cc){return cc.key
 function moreSection(){
   var sec=h("section",{class:"card"},h("h3",{text:"Recorded narration (BSB)"}),
     h("p",{class:"note",style:"margin:0",text:"The Berean Standard Bible read by Barry Hays, dedicated to the public domain and streamed from the publisher (openbible.com). Save books for offline listening here; a chapter is about 2–6 MB."}));
-  var sel=h("select",{class:"f"},CANON.map(function(n,i){return h("option",{value:i+1,text:n+" ("+CHAPTERS[i]+" ch.)"})}));
+  var sel=h("select",{class:"f","aria-label":"Book to save or play"},CANON.map(function(n,i){return h("option",{value:i+1,text:n+" ("+CHAPTERS[i]+" ch.)"})}));
   var s=A.state();var cur=s.progress?A.reading(Math.min(s.progress.idx,515)).canon:40;sel.value=cur;
   var st=h("span",{class:"note"}),pg=h("div",{class:"prog"},h("i",{}));
   function refresh(){var b=Number(sel.value);bookStatus(b).then(function(n){st.textContent=n>=CHAPTERS[b-1]?"Offline ✓":n?n+" of "+CHAPTERS[b-1]+" chapters saved":"Streams online";pg.firstChild.style.width=(Math.min(1,n/CHAPTERS[b-1])*100)+"%"})}
