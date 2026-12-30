@@ -1,0 +1,52 @@
+{
+"v": 1,
+"idx": 156,
+"ref": "Exodus 9–10",
+"title": "The plagues intensify",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Every morning the priests of Egypt greeted the sun as the god Ra, reborn after his night journey, and the king was called Ra’s son. Today’s reading ends with three days in which the sun does not come up over Egypt at all. Before that come dead herds, boils, hail and locusts, and a king who twice says “I have sinned” and does not mean it.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Four plagues have passed: blood, frogs, gnats, flies. The magicians have conceded, and Goshen has been set apart. Pharaoh has started to bargain and has broken his word twice. These two chapters carry the count from five to nine and bring Egypt to the edge of the last night.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p><b>Livestock</b> (9:1–7). A disease kills Egypt’s animals in the field. Pharaoh sends men to check on Israel’s herds. They are untouched, and he knows it, and nothing changes.</p><p><b>Boils</b> (9:8–12). Moses throws furnace soot into the air. The magicians appear for the last time, unable even to stand in front of him. Here, for the first time, the text says plainly that the LORD hardened Pharaoh’s heart.</p><p><b>Hail</b> (9:13–35). The longest speech of the series explains the whole. God could have wiped Egypt out already. He has kept Pharaoh standing for a reason: to show His power and to have His name told in all the earth (<a href=\"#/bible/2/9/16\">9:16</a>). There is mercy inside the warning. Anyone who brings servants and animals indoors will save them, and some of Pharaoh’s own officials believe and do it (9:19–21). The Egyptians themselves are beginning to divide. Pharaoh confesses, the storm stops, and he sins again (9:27, 34).</p><p><b>Locusts</b> (10:1–20). God adds a second purpose: Israel is to tell this to children and grandchildren (10:2). The courtiers now plead openly with the king: does he not see that Egypt is ruined (10:7)? He offers to release the men only. The locusts eat what the hail left. He confesses again. A west wind clears the land.</p><p><b>Darkness</b> (10:21–29). No warning. Three days of darkness thick enough to feel, and light where Israel lives. Pharaoh makes a final offer: go, families and all, but leave the herds. Moses will not leave a hoof (10:26). The king threatens him with death if he sees his face again, and Moses agrees that he will not.</p><p>Follow Pharaoh’s four offers: worship here (8:25), not far (8:28), men only (10:11), no animals (10:24). Each gives a little more and keeps a hold. God’s demand never moves.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The note about crops in 9:31–32 is a farmer’s detail. In Egypt flax flowers and barley ripens around January and February, while wheat and spelt come later. That places the hail some weeks before the spring Passover and fits the story’s own timetable. The east wind that brings the locusts and the “darkness to be felt” both suit Egypt, where hot desert winds can fill the air with sand for days.</p><p>In 9:16 God says He has “raised up” Pharaoh. The Hebrew is from <a href=\"#/word/H5975\">amad</a>, to stand: literally, I have made you stand, which can mean kept you alive or put you in your place. <a href=\"#/comm/MHC/2/9/16\">Matthew Henry on 9:16</a> gives both senses: raised to the throne, and made to stand through the plagues so far. In 10:3 God asks how long Pharaoh will refuse to humble himself. The verb, <i>anah</i>, is the one used in 1:11 for what Egypt did to Israel.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Two questions are worth facing. First, the plagues resemble things that do happen in Egypt: a red, fouled Nile at flood, frogs leaving bad water, swarming insects, cattle disease, skin infections, hail, locusts, sandstorms. Some scholars have linked them in a single natural chain. Sceptics conclude that ordinary bad seasons were later turned into legend. Many believers accept the natural links and see the miracle in the timing, the scale, the advance notice and the line drawn around Goshen. The text itself points that way: it names an east wind as the means (10:13). What no natural chain explains is the tenth plague. And Egypt’s records are silent. That weighs less than it may seem, since royal inscriptions did not record defeats and little survives from the Delta, but it is still silence.</p><p>Second, 9:6 says all the livestock of Egypt died, yet animals are there to be hailed on in 9:19–21. The warning in 9:3 was limited to animals in the field, and “all” in Hebrew narrative often means all kinds or the great bulk. The narrator sets the two statements a few lines apart and evidently saw no contradiction.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Paul quotes 9:16 in Romans 9:17 to show that God’s purpose is to make His name known everywhere, and that even a tyrant’s resistance ends up serving it. That purpose arrives in Jesus, whose name is now told in all the earth. John may have the ninth plague in view when Jesus calls Himself the light of the world and promises that His followers will not walk in darkness (John 8:12). At the cross the pattern turns over. Darkness covers the land for three hours (Matthew 27:45), and then a firstborn Son dies. This time He is God’s own.</p>"
+}
+],
+"carry": {
+"quote": "all the Israelites had light in their dwellings",
+"ref": "Exodus 10:23 (BSB)",
+"question": "Pharaoh kept offering God most of what He asked; what is the “flocks and herds” I am still trying to keep back?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "9:16 ‘raised you up’ is he’emadtikha, from amad (H5975), to stand: ‘I have caused you to stand’", "source": "words 2 9:16; lexicon H5975", "result": "ok"},
+{"claim": "10:3 ‘humble yourself’ and 1:11 ‘afflict’ use the same verb anah (H6031B). The lexicon has only the base entry H6031, ‘be occupied’, a different sense, so the word is left unlinked", "source": "words 2 10:3, 1:11; lexicon H6031", "result": "kept – lexicon lacks the H6031B sense"},
+{"claim": "10:21: darkness that may be felt (mashash, H4959, to feel, grope)", "source": "words 2 10:21; lexicon H4959", "result": "ok"},
+{"claim": "9:12 is the first plague verse with the LORD as the stated subject of hardening", "source": "words 2 9:12", "result": "ok"},
+{"claim": "Matthew Henry on 9:16: ‘raised thee up to the throne at this time, and made thee to stand the shock of the plagues hitherto’", "source": "MHC 2 9:13-21", "result": "ok"},
+{"claim": "Romans 9:17 is a cross-reference for 9:16", "source": "xref 2 9:16", "result": "ok"},
+{"claim": "Matthew 27:45 and John 8:12 as cross-references for 10:21–23", "source": "xref 2 10:22, 10:23", "result": "corrected – neither is listed there (the list has Revelation 16:10 and Isaiah 60:1–3); wording made tentative for John and the Matthew link presented as a pattern, not a citation"},
+{"claim": "9:3 limits the fifth plague to livestock ‘in the field’; 9:19–21 has livestock again", "source": "BSB 2 9:3, 9:6, 9:19-21", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 10:23", "result": "ok"},
+{"claim": "Ra and the king as son of Ra; Egyptian crop calendar; sandstorm winds; natural-chain explanations of the plagues; silence of Egyptian records – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
