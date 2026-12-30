@@ -1,0 +1,50 @@
+{
+"v": 1,
+"idx": 161,
+"ref": "Exodus 19–20",
+"title": "Sinai and the Ten Commandments",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Before God gives a single command at Sinai, He tells Israel what He has already done for them. He carried them out and brought them to Himself. Only then does He say “you shall”. The order matters more than anything else in these two chapters, and getting it backwards has distorted the reading of the commandments ever since.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Seven weeks out of Egypt, Israel reaches the mountain where Moses first saw the bush. God had promised him then that the people would worship at this place (3:12), and the sign is now fulfilled. The rescue is complete. What begins here, and runs to the end of the book, is the relationship the rescue was for.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The offer comes first (19:3–6). God reminds them of Egypt and of His care, then states the terms. If they keep His covenant, they will be His treasured possession among all peoples, a kingdom of priests and a holy nation. A priest stands between God and others. The whole nation is given that role toward the rest of the world. The people accept before they have heard the details (19:8).</p><p>Three days of preparation follow. Clothes are washed, a boundary is set around the mountain, and no one may touch it (19:10–15). On the third morning come thunder, fire, thick cloud, a trumpet growing louder, and the mountain shaking (19:16–19). God is near and cannot be approached casually. Both things are true at once, and the fence is there as a mercy to the people.</p><p>Then God speaks (20:1–17). The first sentence is not a command. It is His name and His act: the LORD, who brought them out of slavery (<a href=\"#/bible/2/20/2\">20:2</a>). The ten words that follow describe the life of a people already freed. The first group concerns God: no rival gods, no carved image, no empty use of His name, a day kept holy. The command to honour parents joins the two halves. The rest protect the neighbour’s life, marriage, property and reputation. The last moves inside to desire, where no court can see. A law against coveting can be enforced only by the conscience. It shows that the list was aimed at the heart from the beginning.</p><p>The people cannot bear the voice and ask Moses to stand between them and God (20:18–19). He tells them not to be afraid and also that the fear of God will keep them from sin (20:20). The chapter ends with a plain rule about altars. They are to be made of earth or uncut stone, so that the place of worship shows off no human craft (20:24–26).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The shape of the covenant would have been familiar. Treaties between a great king and a subject people, known best from Hittite archives of the second millennium BC, open with the king’s name, recount what he has done for the vassal, and then list obligations. Exodus 20 follows that pattern: name, history, stipulations. Scholars debate how much this shows about the date of the text. It certainly shows the genre. Israel is being bound to a king who has earned the right.</p><p>The Bible itself never says “Ten Commandments”. It says the ten words (34:28). In 19:5 Israel is called God’s <a href=\"#/word/H5459\">segullah</a>, a word for a king’s personal treasure as distinct from the realm he rules. The verb in 20:13 is <a href=\"#/word/H7523\">ratsach</a>, which is used for unlawful killing of a person, not for every taking of life. “Murder” is closer than “kill”.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The text does not number the ten, and traditions divide them differently. Catholics and Lutherans follow Augustine: the ban on images belongs to the first command, and coveting is split in two. Orthodox, Reformed, Anglican and most other Protestant churches treat the image ban as the second command and coveting as one. Jewish tradition counts 20:2 as the first word.</p><p>The numbering reflects a real difference over images. Orthodox and Catholic teaching holds that the command forbids idols, not all sacred art, and that since God took visible flesh, images of Christ may be honoured without being worshipped. The Reformed tradition reads it as forbidding any image of God in worship; <a href=\"#/comm/CALVIN/2/20/4\">Calvin on 20:4</a> argues this at length. Lutherans permit images as aids to teaching and reject their veneration. On the Sabbath, some keep the seventh day, many hold Sunday as the Christian Sabbath, and others see the day of rest fulfilled in Christ and honoured freely.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus says He came to fulfil the law, not to abolish it, and then presses the commandments inward: anger under murder, lust under adultery (Matthew 5:17, 21–28). He sums up both tables as love of God and love of neighbour (Matthew 22:37–40). Peter takes the titles of 19:5–6 and gives them to the church gathered around Christ: a royal priesthood, a holy nation (1 Peter 2:9). Hebrews sets the two mountains side by side. We have not come to fire and a voice no one could bear, but to Mount Zion and to Jesus, the mediator the people asked for at Sinai (Hebrews 12:18–24).</p>"
+}
+],
+"carry": {
+"quote": "I carried you on eagles’ wings and brought you to Myself",
+"ref": "Exodus 19:4 (BSB)",
+"question": "Do I obey God in order to be accepted, or because He has already brought me to Himself?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "19:5 ‘treasured possession’ is segullah (H5459): valued property, peculiar treasure", "source": "words 2 19:5; lexicon H5459", "result": "ok"},
+{"claim": "20:13 uses ratsach (H7523), to murder, slay", "source": "words 2 20:13; lexicon H7523", "result": "kept – the lexicon also lists accidental killing under this verb (as in the manslaughter laws); ‘unlawful killing of a person’ kept as the general sense"},
+{"claim": "20:1 calls the commandments ‘the words’ (devarim); 20:4 ‘image’ is pesel (H6459)", "source": "words 2 20:1, 20:4; lexicon H6459", "result": "ok"},
+{"claim": "Calvin treats the image ban as a distinct commandment and holds that God is insulted when represented by any outward likeness", "source": "CALVIN 2 20:4", "result": "ok"},
+{"claim": "Matthew Henry: 20:2 is ‘the preface of the Law-maker’, asserting His authority before the commands (read, not cited)", "source": "MHC 2 20:1-11", "result": "ok"},
+{"claim": "1 Peter 2:9 is a cross-reference for 19:6; Matthew 5:21–22 for 20:13; Matthew 5:28 for 20:17; Hebrews 12:18–21 for 19:12 and 19:16", "source": "xref 2 19:6, 20:13, 20:17, 19:12, 19:16", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 19:4", "result": "ok"},
+{"claim": "Hittite treaty form; ‘ten words’ in 34:28; numbering traditions; Catholic, Orthodox, Lutheran and Reformed positions on images; views of the Sabbath – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
