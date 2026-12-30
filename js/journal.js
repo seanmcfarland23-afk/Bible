@@ -297,7 +297,7 @@ function exportSheet(){var s=S(),pref=s.settings[INC_KEY]||{order:"reading",jour
   function box(key,label){var i=h("input",{type:"checkbox",value:key});i.checked=pref[key]!==false;return h("label",{class:"jx-opt"},i,h("span",{text:label}))}
   var sh=A.openSheet(h("h3",{text:"Export my journal"}),
     h("p",{class:"note",style:"margin:0",text:"Made here on your phone. It goes only where you choose to send or save it."}),
-    h("fieldset",{class:"jx-fs"},h("legend",{text:"Order"}),radio("order","reading","Reading order (Genesis to Revelation)"),radio("order","date","Date order (oldest first)")),
+    h("fieldset",{class:"jx-fs"},h("legend",{text:"Order"}),radio("order","reading","Reading plan order"),radio("order","date","Date order (oldest first)")),
     h("fieldset",{class:"jx-fs"},h("legend",{text:"Include"}),box("journal","Journal answers"),box("reading","Reading notes"),box("verse","Verse notes, with the verse text (BSB)")),
     h("div",{class:"row"},h("button",{class:"btn gold",type:"button",onclick:function(){go("md")},text:"Markdown file"}),h("button",{class:"btn ghost",type:"button",onclick:function(){go("print")},text:"Printable page / PDF"})));
   function read(){var o={order:sh.querySelector("input[name=order]:checked").value};sh.querySelectorAll("input[type=checkbox]").forEach(function(c){o[c.value]=c.checked});s.settings[INC_KEY]=o;A.save();return o}
@@ -323,7 +323,13 @@ function buildModel(o){var list=entries().filter(function(e){return o[e.type]});
     return {order:o.order,groups:groups,counts:c,total:list.length,made:A.laDate()}})}
 function countLine(m){var b=[];if(m.counts.journal)b.push(plural(m.counts.journal,"journal entry").replace("entrys","entries"));if(m.counts.reading)b.push(plural(m.counts.reading,"reading note"));if(m.counts.verse)b.push(plural(m.counts.verse,"verse note"));return b.join(" · ")}
 function hlName(c){return c?c.charAt(0).toUpperCase()+c.slice(1)+" highlight":""}
-function mdBody(text){return String(text).split("\n").map(function(l){return isHead(l)?"\n**"+l.trim().replace(/:$/,"")+"**\n":l}).join("\n").replace(/\n{3,}/g,"\n\n").trim()}
+// Headings become bold lines; single line breaks are kept with Markdown's two-space break.
+function mdBody(text){var L=String(text).replace(/\r/g,"").split("\n"),out=[];
+  L.forEach(function(l,i){if(isHead(l)){out.push("","**"+l.trim().replace(/:$/,"")+"**","");return}
+    var nx=L[i+1];out.push(l.replace(/\s+$/,"")+(l.trim()&&nx!=null&&nx.trim()&&!isHead(nx)?"  ":""))});
+  return out.join("\n").replace(/\n{3,}/g,"\n\n").trim()}
+// Number ranges use a plain hyphen (Matthew 1-2), as in the app.
+function ranges(s){return s.replace(/(\d)\u2013(?=\d)/g,"$1-")}
 function toMarkdown(m){var L=[];
   L.push("# My Bible journal","","Exported "+niceDate(m.made)+" · "+countLine(m)+" · "+(m.order==="date"?"in date order":"in reading order"),"");
   m.groups.forEach(function(g){L.push("## "+g.title);if(g.sub)L.push("*"+g.sub+"*");L.push("");
@@ -337,7 +343,7 @@ function toMarkdown(m){var L=[];
         if(e.vt)L.push("> "+e.vt+" (BSB)","");L.push(mdBody(e.text),"")}});
     L.push("---","")});
   L.push("*Kept on my phone in the Bible reading app. Scripture quotations marked BSB are from the Berean Standard Bible.*","");
-  return L.join("\n")}
+  return ranges(L.join("\n"))}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function htmlBody(text){var out=[],para=[];function flush(){if(para.length){out.push("<p>"+para.map(esc).join("<br>")+"</p>");para=[]}}
   String(text).split("\n").forEach(function(l){if(isHead(l)){flush();out.push("<h5>"+esc(l.trim().replace(/:$/,""))+"</h5>")}else if(!l.trim())flush();else para.push(l)});flush();return out.join("")}
@@ -349,6 +355,7 @@ var PRINT_CSS=[
   ".jx-doc .cover p{margin:2px 0;color:#5b6478;font-size:13px}",
   ".jx-doc .orn{color:#c9a24a;font-size:18px;letter-spacing:.5em}",
   ".jx-doc h2{font-size:21px;color:#0f1f3d;margin:30px 0 2px;padding-top:6px;border-top:1px solid #e2d6b4}",
+  ".jx-doc section:first-of-type h2{border-top:0;margin-top:18px}",
   ".jx-doc .gsub{color:#7a6a3f;font-size:12.5px;margin:0 0 10px;letter-spacing:.02em}",
   ".jx-doc .e{margin:14px 0 0;padding:12px 14px;background:#fff;border:1px solid #e6dcc2;border-left:4px solid #c9a24a;border-radius:6px;break-inside:avoid;page-break-inside:avoid}",
   ".jx-doc .e.reading{border-left-color:#6e7fa8}.jx-doc .e.verse{border-left-color:var(--hl,#b9ad8c)}",
@@ -362,7 +369,7 @@ var PRINT_CSS=[
   ".jx-doc h5{font-size:13px;color:#7a5a12;margin:10px 0 2px;letter-spacing:.02em}",
   ".jx-doc p{margin:0 0 8px}",
   ".jx-doc .foot{margin-top:34px;text-align:center;color:#7d8597;font-size:11.5px}",
-  "@media print{.jx-doc{background:#fff;font-size:12pt}.jx-doc .wrap{padding:0;max-width:none}.jx-doc .e{border-color:#ddd}.jx-doc h2{break-after:avoid;page-break-after:avoid}.jx-doc blockquote{-webkit-print-color-adjust:exact;print-color-adjust:exact}}",
+  "@media print{.jx-doc{background:#fff;font-size:12pt}.jx-doc .wrap{padding:0;max-width:none}.jx-doc .e{border-top-color:#ddd;border-right-color:#ddd;border-bottom-color:#ddd}.jx-doc h2{break-after:avoid;page-break-after:avoid}.jx-doc blockquote{-webkit-print-color-adjust:exact;print-color-adjust:exact}}",
   "@page{margin:16mm 14mm}"].join("\n");
 function toHTMLInner(m){var o=[];
   o.push('<div class="wrap"><header class="cover"><div class="orn">✦ ✦ ✦</div><h1>My Bible journal</h1><p>'+esc(countLine(m))+'</p><p>Exported '+esc(niceDate(m.made))+' · '+(m.order==="date"?"in date order":"in reading order")+'</p></header>');
@@ -376,7 +383,7 @@ function toHTMLInner(m){var o=[];
     o.push("</section>")});
   o.push('<p class="foot">Kept in the Bible reading app. Scripture quotations marked BSB are from the Berean Standard Bible.</p></div>');
   return o.join("")}
-function toHTML(m){return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Bible journal</title><style>html,body{margin:0}'+PRINT_CSS+'</style></head><body class="jx-doc">'+toHTMLInner(m)+"</body></html>"}
+function toHTML(m){return ranges('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Bible journal</title><style>html,body{margin:0}'+PRINT_CSS+'</style></head><body class="jx-doc">'+toHTMLInner(m)+"</body></html>")}
 function shareFile(name,text,type){var file=null;
   try{file=new File([text],name,{type:type})}catch(e){}
   if(file&&navigator.canShare&&navigator.share){var ok=false;try{ok=navigator.canShare({files:[file]})}catch(e){}
@@ -387,7 +394,7 @@ function shareFile(name,text,type){var file=null;
 // The printable page opens over the app; Print uses the phone's print sheet (Save as PDF from there).
 function printView(m){closePrint();
   var html=toHTML(m),root=document.documentElement;
-  var doc=h("div",{class:"jx-doc",html:toHTMLInner(m)});
+  var doc=h("div",{class:"jx-doc",html:ranges(toHTMLInner(m))});
   var bar=h("div",{class:"jx-pbar"},h("button",{type:"button",class:"btn small plain",onclick:closePrint,text:"Close"}),
     h("button",{type:"button",class:"btn small plain",onclick:function(){shareFile(fileName("html"),html,"text/html")},text:"Share file"}),
     h("button",{type:"button",class:"btn small gold",onclick:function(){window.print()},text:"Print / Save as PDF"}));
