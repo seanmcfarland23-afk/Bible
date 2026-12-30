@@ -1,0 +1,54 @@
+{
+"v": 1,
+"idx": 157,
+"ref": "Exodus 11–12",
+"title": "The Passover",
+"date": "2026-12-30",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The instructions come before the event. On the tensest night in Israel’s history the narrative slows down to give a recipe, a dress code and a calendar. God is telling them how to remember the rescue before He has performed it. Jewish families have kept this meal every spring since, and Jesus chose it for His last supper.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Nine plagues have fallen. Pharaoh has thrown Moses out and sworn to kill him if he returns. Chapter 11 seems to belong to that same interview: before he leaves, Moses delivers the last warning, the one God announced back in 4:22–23. Egypt took Israel’s sons. Now God will require Egypt’s firstborn.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The warning is brief and terrible (11:4–8). Around midnight every firstborn in Egypt will die, from the palace to the hand mill. Among Israel not a dog will growl. Moses goes out angry, and Pharaoh does not move (11:9–10).</p><p>Then the pace changes. The year is reset: this month is now the first (12:2). On the tenth day each household chooses a lamb, a year-old male without defect. Small households join with neighbours so that nothing is wasted (12:3–5). On the fourteenth, at twilight, it is killed. Its blood goes on the two doorposts and the lintel. The meat is roasted whole and eaten that night with flat bread and bitter herbs, by people dressed for the road (12:6–11).</p><p>God explains what the blood is for. He will pass through Egypt in judgment, on its firstborn and on its gods, and where He sees the blood He will pass over (<a href=\"#/bible/2/12/13\">12:12–13</a>). The text does not say Israelite homes are spared because Israel is better. It says they are spared because a lamb has died there and the household is sheltering behind its blood. A week of unleavened bread is added as a lasting memorial (12:14–20).</p><p>Moses passes the instructions on, and adds one thing: children will ask what it means, and they are to be told (12:21–27). The people bow and obey.</p><p>The blow itself takes two verses (12:29–30). No house in Egypt is without its dead. Pharaoh summons Moses in the night and gives up everything he bargained over: people, flocks, herds. Then he asks for a blessing (12:31–32). Israel leaves in a hurry with unrisen dough and Egyptian silver, and a mixed crowd of others leaves with them (12:33–39). The chapter closes with rules on who may eat the meal. Any foreigner may, once circumcised, and no bone of the lamb is to be broken (12:43–49).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The first month, Abib, falls in March and April, when the barley ripens. Hyssop is a small bushy herb that holds liquid well, and it is used later in rites of cleansing. Roasting whole over fire is the cooking of shepherds and travellers, not of settled kitchens.</p><p>The feast is the <a href=\"#/word/H6453\">pesach</a>, from the verb <a href=\"#/word/H6452\">pasach</a>, to pass or spring over. The same verb appears in Isaiah 31:5 alongside words for shielding and rescuing, and many scholars think it carries the sense of standing guard. Verse 23 supports that. The LORD passes over the door and does not let the destroyer in. He is not skipping the house. He is covering it.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Jesus instituted the Lord’s Supper at Passover, and churches read the link differently. Catholic and Orthodox teaching takes “memorial” (12:14) in the strong sense Israel gave it: the Eucharist makes Christ’s one sacrifice present, and the faithful truly receive His body and blood. Lutherans confess the real presence in the bread and wine and deny that the Supper is a sacrifice offered. Reformed churches speak of a covenant meal in which believers feed on Christ by faith through the Spirit. Baptists and others in the Zwinglian line see an ordinance of remembrance and proclamation, as the Passover retold the exodus.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Verse 37 counts about 600,000 men on foot, which implies two million people or more. Critics note that this approaches the likely population of Egypt itself, that such a column would stretch for many miles, and that elsewhere Israel is called too few to fill Canaan (23:29–30; Deuteronomy 7:7). Three responses are common. Some take the figure as it stands and point to God’s provision. Some note that the word for thousand, <a href=\"#/word/H505\">eleph</a>, can also mean a clan or troop, which would give around 600 units and a total in the tens of thousands. Others see the conventions of ancient census lists, where large round numbers carried meaning other than headcount. None of these is free of problems, and the question is open.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament is direct here. Paul writes that Christ, our Passover lamb, has been sacrificed (1 Corinthians 5:7). John the Baptist names Him the Lamb of God (John 1:29). Peter says we were ransomed by blood like that of a lamb without blemish (1 Peter 1:19). When the soldiers leave Jesus’ legs unbroken, John sees 12:46 fulfilled (John 19:36). <a href=\"#/comm/MHC/2/12/5\">Matthew Henry on 12:5</a> traces the likeness point by point. The logic of the night carries over whole. Judgment is real, it falls on every house, and safety lies only in being under the blood of the Lamb whom God Himself has provided.</p>"
+}
+],
+"carry": {
+"quote": "when I see the blood, I will pass over you",
+"ref": "Exodus 12:13 (BSB)",
+"question": "The firstborn inside was kept safe by the blood on the door, not by his own courage or calm; where am I resting my confidence?"
+},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "The feast is pesach (H6453); the verb in 12:13 and 12:23 is pasach (H6452), to pass over, spring over", "source": "words 2 12:11, 12:13, 12:23; lexicon H6453, H6452", "result": "ok"},
+{"claim": "12:23: the LORD passes through (avar), passes over the door (pasach), and does not let the destroyer (mashchit) enter", "source": "words 2 12:23", "result": "ok"},
+{"claim": "12:37 ‘thousand’ is eleph (H505), which the lexicon also glosses as a company of men under one leader", "source": "words 2 12:37; lexicon H505", "result": "ok"},
+{"claim": "12:5 ‘without defect’ is tamim (H8549), unblemished, whole", "source": "words 2 12:5; lexicon H8549", "result": "ok"},
+{"claim": "Matthew Henry: the paschal lamb was typical; Christ is our Passover (1 Corinthians 5:7), the Lamb of God (John 1:29), compared point by point", "source": "MHC 2 12:1-20", "result": "ok"},
+{"claim": "1 Corinthians 5:7 and John 1:29 are cross-references for 12:3; 1 Peter 1:18–19 for 12:5; John 19:36 for 12:46", "source": "xref 2 12:3, 12:5, 12:46", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 12:13", "result": "ok"},
+{"claim": "Isaiah 31:5 as evidence for a protective sense of pasach; Abib and the barley harvest; hyssop; summaries of Catholic, Orthodox, Lutheran, Reformed and Baptist teaching on the Supper; population objections and the ‘clan’ reading of eleph – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
