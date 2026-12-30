@@ -175,6 +175,8 @@ function renderToday(){
   if(!S.progress){renderSetup("");return}
   var p=S.progress,d=derive(p.idx),c=d.cur,st=d.stats,today=laDate();
   document.documentElement.style.setProperty("--accent",c?ACCENT[c.motif]:"#c9a24a");
+  // js/today2.js draws the refreshed Today; this function stays as the fallback.
+  if(HOOKS.todayView){try{HOOKS.todayView(app,p,c,st);return}catch(e){console.error(e);app.textContent=""}}
   add(app,hero(c,c?(c.testament==="NT"?"New Testament":"Old Testament")+" · Book "+c.bookNo+" of 66":"All 66 books"));
   var lastLog=p.log&&p.log.length?p.log[p.log.length-1]:null;
   var doneToday=lastLog&&lastLog.date===today;
@@ -676,7 +678,8 @@ function renderMore(){
     h("p",{class:"note",style:"margin:0",text:"Bible texts are public domain: "+TRS.map(function(t){return t.name+" ("+t.year+")"}).join(", ")+". Weymouth from Project Gutenberg; Brenton via eBible.org. Greek and Hebrew words and lexicons: STEPBible.org, Tyndale House Cambridge (CC BY 4.0), with Strong\u2019s dictionary via Open Scriptures. Cross-references: OpenBible.info (CC BY). Classic commentaries are public domain, from CrossWire SWORD modules and HelloAO; Chrysostom excerpts from the NEUU commentaries dataset (CC BY 4.0)."}),
     h("p",{class:"note",style:"margin:0",text:"Offline voice: Piper voices Kristin and Norman (public domain, trained on LibriVox recordings), run with ONNX Runtime Web (MIT) and piper-phonemize with eSpeak NG (GPL-3.0; source at github.com/espeak-ng/espeak-ng). Details in vendor/tts/LICENSES.md."}),
     h("p",{class:"note",style:"margin:0",text:"The ESV is not included (it is under copyright); each reading links to esv.org."}),
-    h("p",{class:"note",style:"margin:0",text:"Version "+(window.APP_VERSION||"")})))}
+    h("p",{class:"note",style:"margin:0",text:"Version "+(window.APP_VERSION||"")}),
+    window.WhatsNew?h("button",{class:"btn small plain",style:"align-self:flex-start",onclick:function(){WhatsNew.open()},text:"What\u2019s new"}):null))}
 function applyFont(){document.documentElement.style.setProperty("--fs",S.settings.fs+"px")}
 function trStatus(code,st,pg){var t=TRMAP[code],want=[];for(var b=1;b<=66;b++)if(trAvail(code,b))want.push(b);
   if(!window.caches){st.textContent="";return}
@@ -730,6 +733,7 @@ window.BibleApp={CANON:CANON,CHAPTERS:CHAPTERS,h:h,add:add,go:go,toast:toast,ope
   // added for feature modules
   hooks:HOOKS,render:function(){render()},plan:function(){return PLAN},translations:function(){return TRS},derive:derive,laDate:laDate,icon:icon,fmt:fmt,short:short,
   verseSheet:verseSheet,verseEl:verseEl,vkey:vkey,prevCh:prevCh,nextCh:nextCh,markComplete:markComplete,undo:undo,getComm:getComm,commentaryView:commentaryView,
-  listenChoice:listenChoice,listenFrom:listenFrom,setReader:function(o){readerState=Object.assign({},o)},stopSpeech:stopSpeech,primeSpeech:primeSpeech,copyText:copyText,ACCENT:ACCENT,HLC:HLC,applyFont:applyFont};
+  listenChoice:listenChoice,listenFrom:listenFrom,setReader:function(o){readerState=Object.assign({},o)},stopSpeech:stopSpeech,primeSpeech:primeSpeech,copyText:copyText,ACCENT:ACCENT,HLC:HLC,applyFont:applyFont,
+  hero:hero,gauges:gauges,showCommentary:showCommentary,backupNudge:backupNudge,liveStreak:liveStreak,nice:nice,addDays:addDays,commIndex:function(){return COMM_INDEX},loadCommIndex:loadCommIndex,exportBackup:exportBackup};
 document.addEventListener("DOMContentLoaded",boot);
 })();
