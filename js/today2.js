@@ -23,6 +23,9 @@ var I={
   down:'<path d="M6 9l6 6 6-6"/>',
   pen:'<path d="M5 19l1-4 10-10 3 3-10 10z"/><path d="M14 7l3 3"/>',
   ext:'<path d="M14 5h5v5M19 5l-8 8"/><path d="M17 13v6H5V7h6"/>',
+  heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+  heartF:'<path class="f" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+  share:'<path d="M12 15V4M7.5 8.5 12 4l4.5 4.5"/><path d="M6 12v7h12v-7"/>',
   spark:'<path d="M12 3l1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6z"/>'};
 
 // ---------- Greeting ----------
@@ -110,6 +113,43 @@ function hookCards(p,c){var out=[];
     el.classList.add("t2-hook");out.push(el)}catch(e){console.error(e)}});
   return out.length?h("div",{class:"t2-hooks"},out):null}
 
+// ---------- Verse for today ----------
+// One verse a day from js/today-verses.js, chosen by the date in America/Los_Angeles,
+// in the reader's translation (BSB when that translation lacks the book).
+function mod(a,n){return ((a%n)+n)%n}
+function dailyVerse(){var V=window.TodayVerses;if(!V||!V.REFS||!V.REFS.length)return null;
+  var n=dayDiff("2026-01-01",A.laDate()),ref=V.REFS[mod(n,V.REFS.length)],m=/^(\d+)\.(\d+)\.(\d+)(?:-(\d+))?$/.exec(ref);if(!m)return null;
+  var enc=V.ENC&&V.ENC.length&&mod(n,3)!==2?V.ENC[mod(n*7,V.ENC.length)]:null;
+  return {canon:+m[1],ch:+m[2],v1:+m[3],v2:+(m[4]||m[3]),enc:enc}}
+var SUPER=/^[^.?!]{0,110}\b(choirmaster|Psalm|song|Maskil|Miktam|Michtam|David|Solomon|Asaph|Korah|Ethan|Moses|ascents|Alamoth|Sabbath|Shiggaion|Gittith|Sheminith|Jeduthun)\b[^.?!]*\.\s+/;
+function tidy(t,canon,v){t=String(t||"");if(canon===19&&v===1){var k=0;while(SUPER.test(t)&&k++<3)t=t.replace(SUPER,"")}
+  return window.Extras&&Extras.cleanText?Extras.cleanText(t):t.replace(/[\[\]¶]/g,"").replace(/\s*\u2014\s*/g," \u2013 ").trim()}
+function refLabel(d){return (d.canon===19?"Psalm":A.CANON[d.canon-1])+" "+d.ch+":"+d.v1+(d.v2>d.v1?"-"+d.v2:"")}
+function verseCard(){var d=dailyVerse();if(!d)return null;
+  var code=A.trAvail(S().settings.tr,d.canon)?S().settings.tr:"BSB";
+  var keys=[];for(var v=d.v1;v<=d.v2;v++)keys.push(A.vkey(d.canon,d.ch,v));
+  function saved(){return keys.every(function(k){return S().hl[k]})}
+  var text=h("a",{class:"t2-vtext",href:"#/bible/"+d.canon+"/"+d.ch+"/"+d.v1,"aria-label":"Open "+refLabel(d)+" in the Bible"},
+    h("span",{class:"t2-vskel","aria-hidden":"true"},h("i"),h("i"),h("i",{class:"s"})));
+  var refEl=h("span",{class:"t2-vref",text:refLabel(d)});
+  var saveBtn=h("button",{class:"t2-vbtn","aria-pressed":String(saved())});
+  function drawSave(){var on=saved();saveBtn.setAttribute("aria-pressed",String(on));saveBtn.innerHTML=svg(on?I.heartF:I.heart)+"<span>"+(on?"Saved":"Save")+"</span>";saveBtn.setAttribute("aria-label",on?"Saved to your highlights. Tap to remove.":"Save to your highlights")}
+  saveBtn.onclick=function(){var on=saved();keys.forEach(function(k){if(on)delete S().hl[k];else if(!S().hl[k])S().hl[k]="gold"});A.save();drawSave();A.toast(on?"Removed from your highlights.":"Saved to your highlights.")};
+  drawSave();
+  var card=h("section",{class:"t2-verse","aria-label":"Verse for today"},
+    h("div",{class:"t2-vtop"},h("span",{class:"t2-veb",html:svg(I.spark)+"<span>Verse for today</span>"})),
+    window.Art?h("span",{class:"t2-vq","aria-hidden":"true",html:Art.ornament("quote")}):null,
+    text,
+    h("div",{class:"t2-vfoot"},refEl,h("span",{class:"t2-vact"},
+      window.Extras&&Extras.shareVerse?h("button",{class:"t2-vbtn","aria-label":"Share as image",onclick:function(){Extras.shareVerse(d.canon,d.ch,d.v1,code,d.v2>d.v1?d.v2:undefined)},html:svg(I.share)+"<span>Share</span>"}):null,
+      saveBtn)),
+    d.enc?h("p",{class:"t2-venc",text:d.enc}):null);
+  function load(c){return A.chapterVerses(c,d.canon,d.ch).then(function(vs){var t=(vs||[]).filter(function(x){return x.n>=d.v1&&x.n<=d.v2}).map(function(x){return tidy(x.t,d.canon,x.n)}).join(" ");if(!t)throw new Error("empty");return {t:t,code:c}})}
+  load(code).catch(function(){return code==="BSB"?Promise.reject():load("BSB")}).then(function(r){
+    text.textContent="";text.appendChild(h("span",{class:"t2-vt",text:r.t}));var tr=(A.TRMAP()[r.code]||{}).short||r.code;refEl.textContent=refLabel(d)+" · "+tr;code=r.code},
+    function(){text.textContent="";text.appendChild(h("span",{class:"t2-vt off",text:"Today's verse is "+refLabel(d)+". Its words appear here once the app has been online and saved the Bible text."}))});
+  return card}
+
 // ---------- The whole Bible, finished ----------
 function finished(p,st,doneToday){
   var days={};(p.log||[]).forEach(function(l){if(l&&l.date)days[l.date]=1});var nd=Object.keys(days).length;
@@ -139,9 +179,11 @@ function render(app,p,c,st){
   add(app,h("div",{class:"t2-greet"},h("div",{},h("div",{class:"t2-hi",text:greeting()}),h("div",{class:"t2-date",text:longToday()})),
     h("button",{class:"t2-new","aria-label":"What's new in the app",title:"What's new",html:svg(I.spark),onclick:function(){open()}})));
   if(doneToday&&S().settings.doneHidden!==lastLog.at&&c)add(app,doneNote(p,lastLog,todayDone));
-  if(!c){add(app,finished(p,st,doneToday));add(app,tiles(p,st,null));add(app,pastCard(p));add(app,hookCards(p,null));A.backupNudge();maybeShow();return}
+  if(!c){add(app,finished(p,st,doneToday));add(app,verseCard());add(app,tiles(p,st,null));add(app,pastCard(p));add(app,hookCards(p,null));A.backupNudge();maybeShow();return}
   var mode=doneToday?"ahead":behind?"behind":"today";
-  add(app,readingCard(c,mode,todayDone));
+  // The reading comes first; once it's done, the verse leads and the get-ahead card follows.
+  if(mode==="ahead"){add(app,verseCard());add(app,readingCard(c,mode,todayDone))}
+  else{add(app,readingCard(c,mode,todayDone));add(app,verseCard())}
   add(app,commentary(c,mode,todayDone));
   add(app,tiles(p,st,c));
   add(app,pastCard(p));
@@ -174,6 +216,8 @@ var CARDS=[
     art:'<div class="wa-hl"><p><i></i><mark class=g></mark><i></i></p><p><i class=s></i><i></i></p><p><mark class=b></mark><i></i></p><p><i></i><mark class=r></mark></p></div>',
     go:function(){goSoon(A.hooks.routes.highlights?"#/highlights":"#/notes")}}];
 
+// Bump TOUR when the cards change: the tour then shows once more after the next update.
+var TOUR="2026-12-pages";
 var W=null;
 function open(){if(W)return;A.closeSheet();
   var ver=window.APP_VERSION||"",p=S().progress,veteran=!!(p&&(p.log||[]).some(function(l){return l&&l.date}));
@@ -198,14 +242,15 @@ function open(){if(W)return;A.closeSheet();
   W={root:root,prev:document.activeElement,key:function(e){if(e.key==="Escape"){e.preventDefault();close()}else if(e.key==="ArrowRight"){e.preventDefault();goTo(Math.min(CARDS.length-1,at+1))}else if(e.key==="ArrowLeft"){e.preventDefault();goTo(Math.max(0,at-1))}}};
   document.addEventListener("keydown",W.key,true);
   document.body.appendChild(root);
-  S().settings.seenVersion=ver;A.save();
+  S().settings.seenVersion=ver;S().settings.seenTour=TOUR;A.save();
   setTimeout(function(){try{panel.focus({preventScroll:true})}catch(e){}},30)}
 function close(){if(!W)return;var w=W;W=null;document.removeEventListener("keydown",w.key,true);
   if(still())w.root.remove();else{w.root.classList.add("out");setTimeout(function(){w.root.remove()},220)}
   if(w.prev&&w.prev.focus&&document.contains(w.prev))try{w.prev.focus({preventScroll:true})}catch(e){}}
-function maybeShow(){var ver=window.APP_VERSION||"";if(!ver||S().settings.seenVersion===ver||W)return;
+function due(){var st=S().settings,ver=window.APP_VERSION||"";return st.seenTour!==TOUR&&st.seenVersion!==ver}
+function maybeShow(){if(W||!due())return;
   setTimeout(function(){var r=(location.hash||"#/today").replace(/^#\/?/,"").split(/[/?]/)[0]||"today";
-    if(r==="today"&&!document.querySelector(".sheet")&&S().settings.seenVersion!==ver)open()},700)}
+    if(r==="today"&&!document.querySelector(".sheet")&&!W&&due())open()},700)}
 window.addEventListener("hashchange",function(){if(W&&!/^#\/?(today)?$/.test(location.hash))close()});
 window.WhatsNew={open:open,close:close};
 })();

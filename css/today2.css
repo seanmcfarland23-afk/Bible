@@ -218,3 +218,30 @@ html.pal.look-light .wn-bg{background:rgba(40,30,15,.35)}
 html.pal.look-light .wn-panel{box-shadow:0 -14px 40px -10px rgba(40,30,15,.3)}
 html.pal .btn.t2-read{color:var(--goldfg,#1a1405)}
 @media (prefers-reduced-motion:reduce){.wa-pg.p2{transform:none}.wa-pg.p1{display:none}.wa-finger{opacity:0}}
+
+/* ---------- Verse for today ---------- */
+.t2-verse{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:16px 18px 12px;border-radius:calc(var(--radius) + 4px);
+  border:1px solid color-mix(in srgb,var(--gold) 32%,var(--rim));box-shadow:var(--lift);
+  background:radial-gradient(110% 90% at 100% 100%,color-mix(in srgb,var(--gold) 12%,transparent),transparent 60%),linear-gradient(180deg,var(--panel-top),var(--panel))}
+.t2-vtop{display:flex;align-items:center;justify-content:space-between}
+.t2-veb{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:var(--pale)}
+.t2-veb svg{width:14px;height:14px;fill:var(--gold);stroke:none}
+.t2-vq{position:absolute;top:10px;right:16px;width:40px;color:var(--gold);opacity:.22;pointer-events:none}
+.t2-vq svg{width:100%;height:auto;display:block}
+.t2-vtext{display:block;color:var(--ivory);text-decoration:none;font-family:var(--r-font,inherit);font-size:19px;line-height:1.5;letter-spacing:.003em;min-height:3em}
+html:not(.app-themed) .t2-vtext{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:19.5px}
+.t2-vtext:active{opacity:.75}
+.t2-vt.off{font-family:Arial,Helvetica,sans-serif;font-size:15px;color:var(--mute)}
+.t2-vskel{display:flex;flex-direction:column;gap:10px;padding:6px 0}
+.t2-vskel i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--line) 0,color-mix(in srgb,var(--line) 55%,var(--pale)) 45%,var(--line) 90%);background-size:250% 100%;animation:shimmer 1.5s linear infinite;opacity:.7}
+.t2-vskel i.s{width:55%}
+.t2-vfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.t2-vref{font-size:13px;font-weight:bold;letter-spacing:.06em;color:var(--gold)}
+html.pal .t2-vref{color:var(--pale)}
+.t2-vact{display:flex;gap:4px;margin-right:-8px}
+.t2-vbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 10px;border:0;border-radius:20px;background:none;color:var(--mute);font-size:14px;cursor:pointer;font-family:inherit}
+.t2-vbtn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.t2-vbtn svg .f{fill:var(--gold);stroke:var(--gold)}
+.t2-vbtn[aria-pressed=true]{color:var(--pale)}
+.t2-vbtn:active{background:color-mix(in srgb,var(--deep) 60%,transparent)}
+.t2-venc{margin:0;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent);font-size:14.5px;line-height:1.45;color:var(--mute)}

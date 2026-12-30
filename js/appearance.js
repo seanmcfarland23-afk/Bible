@@ -81,7 +81,7 @@ function isReadingRoute(){return READING_ROUTES.indexOf(curRoute())>=0}
 try{var raw=JSON.parse(localStorage.getItem(KEY));look=fromSettings(raw&&raw.settings).look}catch(e){look=fromSettings({}).look}
 
 var PAL=["deep","navy","panel","line","gold","pale","ivory","mute","ink","ok","goldfg"];
-function setVar(n,v){root.style.setProperty(n,v)}
+function setVar(n,v){if(v==null)root.style.removeProperty(n);else root.style.setProperty(n,v)}
 function apply(){
   // A restored backup replaces S.settings.look: pick the new object up.
   if(S&&S.settings.look!==look){S.settings.look=look=fromSettings(S.settings).look}
