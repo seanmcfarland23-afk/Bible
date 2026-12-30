@@ -471,5 +471,13 @@ A.hooks.routes.pages=open;
 A.hooks.more.push(function(){return h("section",{class:"card"},h("h3",{text:"Reading style"}),
   h("p",{class:"note",style:"margin:0",text:"Pages is a full-screen reader you swipe through one screen at a time; Scroll is one long page."}),
   h("div",{class:"lbl",text:"The Read button on Today"}),styleSwitch("readMode"),h("div",{class:"lbl",text:"The Bible tab"}),styleSwitch("bibleMode"))});
-window.Pager={open:function(idx){A.go("#/pages/"+idx)},state:function(){return P},relayout:function(){relayout(true)},hooks:HOOKS};
+// "Pages or Scroll" for the Aa panel: applies to where you are now and switches at once.
+function styleRow(){var hs=location.hash,m;
+  var key=/^#\/(read\/|pages\/\d)/.test(hs)?"readMode":"bibleMode";
+  return h("div",{class:"lk-style"},h("div",{class:"lbl",text:key==="readMode"?"Reading style for the daily reading":"Reading style for the Bible tab"}),
+    styleSwitch(key,function(v){var to=null;
+      if(v==="pages"){if((m=hs.match(/^#\/read\/(\d+)/)))to="#/pages/"+m[1];else if((m=hs.match(/^#\/bible\/(\d+)\/(\d+)/)))to="#/pages/b/"+m[1]+"/"+m[2]}
+      else{if((m=hs.match(/^#\/pages\/(\d+)/)))to="#/read/"+m[1];else if((m=hs.match(/^#\/pages\/b\/(\d+)\/(\d+)/)))to="#/bible/"+m[1]+"/"+m[2]}
+      A.closeSheet();if(to)A.go(to)}))}
+window.Pager={open:function(idx){A.go("#/pages/"+idx)},state:function(){return P},relayout:function(){relayout(true)},hooks:HOOKS,styleRow:styleRow};
 })();

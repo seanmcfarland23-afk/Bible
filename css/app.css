@@ -1,5 +1,7 @@
 :root{--deep:#070f21;--navy:#0f1f3d;--panel:#15294d;--line:#2a406c;--gold:#c9a24a;--pale:#f0d996;--ivory:#f6f1e4;--mute:#a9b4cc;--ok:#7fc8a0;--ink:#1d2433;
-  --font:Arial,Helvetica,sans-serif;--fs:18px;color-scheme:dark;--safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px)}
+  --font:Arial,Helvetica,sans-serif;--fs:18px;color-scheme:dark;--safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px);
+  /* iOS blurs a band just under the clock in Home Screen apps; keep text below it. */
+  --clock-gap:min(20px,env(safe-area-inset-top,0px))}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--deep);color:var(--ivory);font-family:var(--font);line-height:1.45;-webkit-text-size-adjust:100%}
 /* App frame: the tab bar is part of the layout and only <main> scrolls. This avoids
@@ -93,7 +95,7 @@ nav.tabs a.on{color:var(--pale)}
 .list .m{font-size:13px;color:var(--mute);margin-top:2px}
 
 /* Reader */
-.rbar{position:sticky;top:calc(-1 * var(--safe-t));z-index:10;margin:0 -16px;padding:8px 12px;padding-top:calc(8px + var(--safe-t));margin-top:calc(-1 * var(--safe-t));background:rgba(7,15,33,.97);border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rbar{position:sticky;top:calc(-1 * var(--safe-t));z-index:10;margin:0 -16px;padding:8px 12px;padding-top:calc(8px + var(--safe-t) + var(--clock-gap,0px));margin-top:calc(-1 * var(--safe-t));background:rgba(7,15,33,.97);border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .rbar select,.rbar button{background:var(--panel);color:var(--ivory);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:15px}
 .rbar .grow{display:none}
 .rbar{flex-wrap:nowrap}

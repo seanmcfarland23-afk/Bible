@@ -41,7 +41,7 @@ html.look-light .vs[data-il].speaking .s2-en{background:rgba(201,162,74,.28)}
 .s2-hl{appearance:none;-webkit-appearance:none;background:none;border:0;padding:8px 2px;margin:-8px 0;font:inherit;font-size:14px;color:var(--mute);cursor:pointer;display:inline-flex;align-items:center}
 .s2-hl{min-width:40px;min-height:40px;justify-content:center}
 .s2-hl .s2-glyph{margin:0;font-size:17px}.s2-hl .s2-glyph i{font-size:15px}
-.s2-tb.on .s2-glyph{text-shadow:0 0 10px color-mix(in srgb,var(--gold) 60%,transparent)}
+.s2-tb.on .s2-glyph{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .s2-miss{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.45;text-align:left;margin:0 0 14px;padding:12px 14px;border-radius:12px;
   background:var(--r-card,#15294d);color:var(--r-fg,#f6f1e4);border:1px solid var(--r-line,#2a406c)}
 .s2-miss p{margin:0 0 8px}

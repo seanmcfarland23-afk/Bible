@@ -197,6 +197,7 @@ function openPanel(onChange){
       toggle("Verse numbers","vnums",null,draw),
       toggle("One verse per line","lines",null,draw),
       toggle("Use this theme for the whole app","app","Today, Notes, Search and More take these colours too",draw)));
+    if(window.Pager&&Pager.styleRow){try{box.appendChild(Pager.styleRow())}catch(e){console.error(e)}}
     box.appendChild(el("button",{class:"linkbtn lk-reset",onclick:function(){var keepApp=look.app;for(var k in DEF)look[k]=DEF[k];look.app=keepApp;commit();draw()},text:"Reset to the original look"}));
     if(box.parentNode)box.parentNode.scrollTop=st;
     changed()}
