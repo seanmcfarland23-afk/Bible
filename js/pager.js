@@ -83,7 +83,7 @@ function build(sp){
   loadUnit(u0).then(function(){if(!P||P.units[0]!==u0)return;
     P.sig=sig();appendUnitPages(u0);P.lastPaginateMs=Math.round(performance.now()-t0);
     var a=getPos(u0.key);P.resumed=!!a&&!/^t:/.test(a);
-    gotoAnchor(u0,a||"",false);showChrome(true);
+    gotoAnchor(u0,a||"",false);if(P.resumed)showChrome(true);
     if(u0.commP)u0.commP.then(function(){if(P&&P.units.indexOf(u0)>=0&&u0.comm&&!u0.commBuilt)rebuildUnit(u0);else if(P&&P.pendingAnchor&&P.pendingAnchor.u===u0)resolvePending()});
     try{root.focus({preventScroll:true})}catch(e){}})}
 var P0origin=null;
@@ -246,7 +246,11 @@ function rebuildUnit(u){var a=curAnchor();var old=u.pages,ref=old.length?old[0].
   if(ref)P.scroller.insertBefore(fr,ref);else P.scroller.appendChild(fr);old.forEach(function(p){p.el.remove()});reindex();
   if(P.pendingAnchor&&P.pendingAnchor.u===u)resolvePending();else if(a)gotoAnchor(a.u,a.a,false,true)}
 // Re-measure everything (text size, theme, rotation), staying on the same verse.
-function relayout(force){if(!P||!P.units[0].pages.length&&!P.units[0].chapters)return;var s=sig();if(!force&&s===P.sig)return;P.sig=s;
+function typing(){var a=document.activeElement;return !!a&&/^(INPUT|TEXTAREA)$/.test(a.tagName)&&a.type!=="range"&&a.type!=="checkbox"}
+function relayout(force){if(!P||!P.units[0].pages.length&&!P.units[0].chapters)return;
+  // The on-screen keyboard resizes the window; wait until typing ends.
+  if(typing()&&!force){if(!P.waitBlur){P.waitBlur=true;document.addEventListener("focusout",function f(){document.removeEventListener("focusout",f);if(P){P.waitBlur=false;setTimeout(function(){relayout()},350)}})}return}
+  var s=sig();if(!force&&s===P.sig)return;P.sig=s;quiet();
   // Repeated re-measures (rotate and back) return to the verse the reader was on, not a drifting page start.
   var a=P.sticky||curAnchor(),t0=performance.now();
   P.units.forEach(function(u){if(u.chapters)u.pages=paginateUnit(u)});
@@ -254,6 +258,7 @@ function relayout(force){if(!P||!P.units[0].pages.length&&!P.units[0].chapters)r
   P.lastPaginateMs=Math.round(performance.now()-t0);
   P.relaying=true;if(a)gotoAnchor(a.u,a.a,false,true);else update();P.relaying=false;P.sticky=a}
 function refresh(){relayout(true)}
+function quiet(){var R=P.root;R.classList.add("noanim");clearTimeout(P.qT);P.qT=setTimeout(function(){R.classList.remove("noanim")},120)}
 
 // Find the page for a saved anchor ("v:40.5.21", "t:5", "end", "cm:4", "next").
 function findAnchor(u,a){var ps=u.pages;if(!ps.length)return null;if(!a)return ps[0];

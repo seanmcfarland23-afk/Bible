@@ -9,7 +9,7 @@ body.pager-open main,body.pager-open nav.tabs{visibility:hidden}
 .pg-scroller::-webkit-scrollbar{display:none}
 
 /* One page = one screen */
-.pg{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex;flex-direction:column;
+.pg{--ink:var(--acc);--ink:color-mix(in srgb,var(--acc) 70%,var(--r-fg,#f6f1e4));position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex;flex-direction:column;
   padding:0 max(var(--pgpad),env(safe-area-inset-right,0px)) 0 max(var(--pgpad),env(safe-area-inset-left,0px));
   -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .pg-measure{position:absolute;left:0;top:0;width:100%;visibility:hidden;pointer-events:none;contain:strict;z-index:-1}
@@ -32,16 +32,17 @@ body.playing .pg-foot{height:calc(var(--safe-b,0px) + 100px);align-items:flex-st
 
 /* A gentle settle as each page arrives */
 .pg .pg-flow,.pg .pg-tc,.pg .pg-cc{transition:opacity .45s ease,transform .45s ease}
-.pg:not(.on):not(.pg-measure) .pg-flow,.pg:not(.on) .pg-tc,.pg:not(.on) .pg-cc{opacity:.6;transform:translateY(10px)}
+.pg:not(.on):not(.pg-measure) .pg-flow,.pg:not(.on) .pg-tc,.pg:not(.on) .pg-cc{opacity:.72;transform:translateY(10px)}
+.pager.noanim .pg *{transition:none!important}
 @media (prefers-reduced-motion:reduce){.pg:not(.on):not(.pg-measure) .pg-flow,.pg:not(.on) .pg-tc,.pg:not(.on) .pg-cc{opacity:1;transform:none}}
 
 /* Chapter title pages */
 .pg-title{justify-content:center;align-items:center;text-align:center;
   background:radial-gradient(120% 70% at 50% 42%,var(--acc-soft,rgba(201,162,74,.14)) 0%,transparent 62%)}
 .pg-tc{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:30em;position:relative}
-.pg-eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:bold;color:var(--acc)}
+.pg-eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:bold;color:var(--ink)}
 .pg-book{font-size:15px;letter-spacing:.34em;text-transform:uppercase;color:var(--r-fg,#f6f1e4);margin-right:-.34em}
-.pg-ornw{line-height:0;color:var(--acc)}
+.pg-ornw{line-height:0;color:var(--ink)}
 .pg-orn{width:150px;height:16px}
 .pg-chn{font-size:clamp(88px,32vw,168px);line-height:.95;font-weight:normal;letter-spacing:-.02em;color:var(--r-fg,#f6f1e4);
   background:linear-gradient(180deg,var(--r-fg,#f6f1e4) 30%,var(--acc) 120%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
@@ -76,15 +77,15 @@ body.playing .pg-foot{height:calc(var(--safe-b,0px) + 100px);align-items:flex-st
 .pg-done svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2.2}
 .pg-hint2{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--r-muted,#a9b4cc)}
 .pg-hint2:empty,.pg-hint2 span:empty{display:none}
-.pg-hint2.big{margin-top:26px;font-size:13px;color:var(--acc);animation:pgBob 2.4s ease-in-out infinite}
-.pg-tag{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:20px;padding:5px 14px;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase}
+.pg-hint2.big{margin-top:26px;font-size:13px;color:var(--ink);animation:pgBob 2.4s ease-in-out infinite}
+.pg-tag{display:inline-block;border:1px solid var(--acc);color:var(--ink);border-radius:20px;padding:5px 14px;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase}
 .pg-next{background:radial-gradient(120% 70% at 50% 45%,var(--acc-soft,rgba(201,162,74,.14)) 0%,transparent 65%)}
 .pg-end .pg-ornw,.pg-next .pg-ornw{margin-bottom:6px}
 
 /* Commentary pages */
 .pg-comm .pg-body{font-size:calc(var(--r-size,var(--fs,18px)) * .94);line-height:calc(var(--r-lh,1.7) - .08)}
-.pg-comm .pg-head{color:var(--acc)}
-.pg-comm h3{font-size:12px;line-height:1.3;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:1.1em 0 .7em;padding-bottom:6px;border-bottom:1px solid var(--acc)}
+.pg-comm .pg-head{color:var(--ink)}
+.pg-comm h3{font-size:12px;line-height:1.3;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:1.1em 0 .7em;padding-bottom:6px;border-bottom:1px solid var(--acc)}
 .pg-comm .pg-flow>:first-child{margin-top:0}
 .pg-comm p,.pg-comm ul,.pg-comm ol,.pg-comm blockquote{margin:0 0 .8em}
 .pg-comm ul,.pg-comm ol{padding-left:1.2em}
