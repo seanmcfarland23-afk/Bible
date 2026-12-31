@@ -1,0 +1,37 @@
+{
+"v": 1,
+"idx": 167,
+"ref": "Exodus 32–34",
+"title": "The golden calf and the glory",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Forty days is a long time to wait at the foot of a mountain with no word from your leader. By the end of it the people have melted their earrings into a young bull and are dancing around it. Up on the summit, the stone tablets are barely finished. What follows is the worst day in Israel’s early history, and out of it comes the fullest description of God in the Old Testament.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>For seven chapters God has been describing a tent where He will live among His people. Chapter 31 ended with the tablets placed in Moses’ hands. The camera now drops to the camp, where the people who swore obedience in chapter 24 are breaking the second commandment before the first copy of it has come down the mountain.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The people demand a god they can see, and Aaron supplies one (32:1–6). He even calls the party a feast to the LORD. They probably meant the calf to represent the God who brought them out, and that is exactly what God had forbidden.</p><p>On the mountain God tells Moses He will destroy them and start again with him (32:7–10). Moses refuses the offer. He appeals to God’s reputation in Egypt and to His oath to Abraham, and God relents (<a href=\"#/bible/2/32/14\">32:11–14</a>). Then Moses goes down, sees the scene for himself, and smashes the tablets. Aaron’s excuse is that the calf simply came out of the fire (32:24). The Levites rally to Moses, and three thousand die (32:25–29).</p><p>The next day Moses goes back up and asks to be blotted out of God’s book if the people cannot be forgiven (32:30–32). God declines the exchange.</p><p>Chapter 33 turns on one question: will God still go with them? At first He says an angel will lead and He will stay away, since His presence might consume them (33:1–3). The people mourn. Moses pleads that without God’s presence there is no point in going at all, and God agrees to go (33:12–17). Then Moses asks for more: to see God’s glory. He is given a cleft in a rock, a covering hand, and a view from behind (33:18–23).</p><p>In chapter 34 Moses cuts new tablets, and God passes by, proclaiming His own name and character (<a href=\"#/bible/2/34/6\">34:6–7</a>). The covenant is renewed, with warnings against idols (34:10–28). Moses comes down with his face shining and has to wear a veil (34:29–35).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The bull was the common image of divine strength in that world. Egypt had the Apis bull. In Canaan, El and Baal were associated with bulls. Centuries later King Jeroboam set up two gold calves and introduced them with nearly the words of 32:4 (1 Kings 12:28). Critical scholars often conclude that this story was shaped as a polemic against him. Others reply that Jeroboam was reviving an old temptation that Israel already knew by name.</p><p>God’s self-description in 34:6 centres on <a href=\"#/word/H2617\">chesed</a>: kindness, goodness, loyal love that keeps its commitments. It is paired with <i>emet</i>, faithfulness. Later Scripture returns to this sentence again and again (Numbers 14:18; Psalm 103:8; Joel 2:13; Jonah 4:2).</p><p>The verb for Moses’ shining face, <i>qaran</i>, is related to the word for horn. The Latin Vulgate rendered it as horned, and that is why Michelangelo’s Moses has horns.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Did Moses change God’s mind (32:14)? Classical theology, Catholic and Reformed alike, says God’s will does not change. <a href=\"#/comm/CALVIN/2/32/11\">Calvin</a> treats the language of repenting as human speech fitted to our weakness. On this view God had planned to spare Israel through Moses’ prayer all along. Wesleyan and Arminian readers stress that God truly responds to prayer and that the threat was conditional. Open theists go further and say God’s intention actually changed. All of them agree with <a href=\"#/comm/MHC/2/32/14\">Matthew Henry on 32:14</a>, who sees here the power of intercession.</p><p>Paul quotes 33:19 in Romans 9:15. Reformed readers take it as God’s freedom in choosing whom to save. Arminian readers take it as His freedom to show mercy on His own terms, namely to those who trust Him.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>John’s prologue is built on these chapters. Moses asked to see glory and saw God’s back. John says we have seen the glory of the Word made flesh, and he describes it with the pair grace and truth (John 1:14). Many scholars hear chesed and emet behind his Greek. No one has seen God, he adds, but the Son has made Him known (John 1:18). Moses offered his life for the guilty and was refused (32:32). Jesus offered His and was accepted. Paul uses the veil to say that in Christ we look on God’s glory with the veil removed and are changed by it (2 Corinthians 3:13–18).</p>"
+}
+],
+"carry": {"quote": "compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness", "ref": "Exodus 34:6 (BSB)", "question": "When God describes Himself, He begins with compassion; is that where my picture of Him begins?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "34:6 chesed (H2617): goodness, kindness, faithfulness; paired with emet (H571), faithfulness, truth", "source": "words 2 34:6; lexicon H2617, H571", "result": "ok"}, {"claim": "34:29 ‘was radiant’ is qaran (H7160): to shine, send out rays; in another stem, to grow horns", "source": "words 2 34:29; lexicon H7160", "result": "ok"}, {"claim": "32:14 ‘relented’ is nacham (H5162): to be sorry, relent", "source": "words 2 32:14; lexicon H5162", "result": "ok"}, {"claim": "Calvin: ‘repent’ is spoken ‘in accordance with common parlance’; the saints address God in ways that do not befit His nature", "source": "CALVIN 2 32:11", "result": "ok"}, {"claim": "Matthew Henry on 32:14: ‘the power of prayer’; God lets Himself be prevailed with by intercessors", "source": "MHC 2 32:7-14", "result": "ok"}, {"claim": "34:6 is echoed in Numbers 14:17–19, Psalm 103:8, Joel 2:13, Jonah 4:2", "source": "xref 2 34:6", "result": "ok"}, {"claim": "John 1:18 is a cross-reference for 33:18; 2 Corinthians 3:13–18 for 34:33; John 1:14 has ‘full of grace and truth’ (charis, alētheia)", "source": "xref 2 33:18, 34:33; words 43 1:14", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 34:6", "result": "ok"}, {"claim": "Apis bull and Canaanite bull imagery; 1 Kings 12:28 and the critical reading; Vulgate ‘horned’ and Michelangelo; Arminian and open-theist readings; Romans 9:15 quoting 33:19 – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
