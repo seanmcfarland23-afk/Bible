@@ -1,0 +1,41 @@
+{
+"v": 1,
+"idx": 170,
+"ref": "Leviticus 1–3",
+"title": "Burnt, grain, and peace offerings",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A farmer walks his best young bull across the camp to the door of the tent. He puts his hand on its head. Then he, not the priest, takes the knife. Leviticus opens there, at an altar, and most modern readers stop reading soon after. Stay with it, sir. The New Testament’s language about the cross was learned here.</p>",
+"sections": [
+{
+"h": "Before you begin: Leviticus",
+"html": "<p>The English title comes from the Greek and Latin for “about the Levites”. The Hebrew title is its first word, <i>Vayikra</i>, “and He called”. The book is almost entirely speech. Over thirty times it says that the LORD spoke to Moses, and tradition accordingly names Moses as author. Critical scholarship assigns it to a Priestly source, with chapters 17–26 as a separate Holiness Code, and has usually dated the finished book to the exile or after. A significant minority of scholars, several of them Jewish specialists in this material, argue from its language and its picture of worship that the priestly laws are older than the exile. The rituals themselves have clear parallels in the second millennium.</p><p>The setting is Sinai, in the single month between the raising of the tabernacle (Exodus 40:17) and the census of Numbers 1:1. Nobody travels anywhere.</p><p>The layout: offerings (1–7), the priesthood begins (8–10), clean and unclean (11–15), the Day of Atonement at the centre (16), and holy living (17–27).</p><p>Exodus ended with a problem. God’s glory filled the tent and even Moses could not go in. Leviticus answers how sinful people can live beside a holy God. The command to love one’s neighbour as oneself comes from this book (19:18), and Hebrews cannot be understood without it.</p>"
+},
+{
+"h": "Where we are",
+"html": "<p>The cloud has just settled on the finished tabernacle (Exodus 40:34–38). The first verse of Leviticus follows without a pause. God calls to Moses from inside the tent and begins to explain how an Israelite may approach.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>These chapters are addressed to ordinary Israelites, and all three offerings are voluntary. They begin “when any of you brings” (1:2).</p><p>The burnt offering comes first (chapter 1). The worshipper brings an unblemished male and lays his hand on its head, and it is accepted on his behalf to make atonement (<a href=\"#/bible/3/1/4\">1:4</a>). He slaughters it himself. The priests handle the blood and the altar. The entire animal is burned. No one eats any of it. The chapter gives three grades: a bull (1:3–9), a sheep or goat (1:10–13), a dove or pigeon (1:14–17). Each ends with the same verdict, a pleasing aroma to the LORD. The poor man’s bird is received in the same words as the rich man’s bull.</p><p>The grain offering follows (chapter 2). It is fine flour with oil and frankincense, raw or baked. The priest burns a handful as a memorial portion and keeps the rest as his food. No leaven and no honey go on the altar (2:11). Salt always does. It is called the salt of the covenant (<a href=\"#/bible/3/2/13\">2:13</a>).</p><p>The peace offering is third (chapter 3). The animal may be male or female. Only the fat and certain organs are burned. Chapter 7 will explain that the rest is eaten by the worshipper with family and friends. This is the one sacrifice that ends in a meal shared with God. The chapter closes with a standing rule that the fat and the blood are His (3:16–17).</p><p>The order seems deliberate: first a life wholly given over, then the work of one’s hands, then a meal together.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The general word for an offering is <a href=\"#/word/H7133A\">qorban</a>, from the verb <i>qarav</i>, to come near. An offering is literally a thing brought near, and the whole system exists so that people can come near. The burnt offering is <a href=\"#/word/H5930A\">olah</a>, a whole burnt offering. The name is usually connected with going up, since all of it rose as smoke.</p><p>Every ancient people sacrificed, and Israel’s neighbours would have recognised the altar, the fat and the smoke. The differences are instructive. In Mesopotamia the gods were said to need feeding; Psalm 50 mocks that idea. Elsewhere priests read omens in the liver. In Leviticus the liver lobe is simply burned. And the layman does much of the work himself.</p><p>Salt preserved food, and it was shared at meals that sealed agreements. A covenant of salt was one meant to last (Numbers 18:19).</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>What does the hand on the animal’s head mean? Many readers, especially in the Reformed tradition, see substitution: the animal stands in the worshipper’s place and bears what he deserves. Others, including some Jewish and Christian specialists in Leviticus, think a single hand marks ownership and identification. On that view it says that this gift is mine and stands for me. The two-handed rite of 16:21, where sins are confessed over the goat, is the clearer case of transfer. <a href=\"#/comm/MHC/3/1/4\">Matthew Henry on 1:4</a> combines the views. He sees the offerer handing over his right to the animal, admitting he deserves to die, and relying on a greater sacrifice to come.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The New Testament takes its vocabulary for the cross from these chapters. Paul says Christ gave Himself for us as an offering whose fragrance pleased God (Ephesians 5:2). That is the language of the burnt offering, the life given over entirely. Peter calls Him an unblemished lamb (1 Peter 1:19). Paul also calls Him our peace, the One who made peace by His blood (Ephesians 2:14; Colossians 1:20), and the peace offering ended in a meal with God. Hebrews adds that these sacrifices were repeated because they could not finish the work, and His was offered once (Hebrews 10:1–10).</p>"
+}
+],
+"carry": {"quote": "a pleasing aroma to the LORD", "ref": "Leviticus 1:9 (BSB)", "question": "The burnt offering held nothing back; what am I keeping off the altar while calling the rest devotion?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "1:2 ‘offering’ is qorban (H7133A): offering, oblation; from qarav (H7126), to come near, bring near", "source": "words 3 1:2; lexicon H7133A, H7126", "result": "ok"}, {"claim": "1:3 ‘burnt offering’ is olah (H5930A): whole burnt offering (the lexicon entry does not give the etymology ‘that which goes up’, so it is stated as the usual explanation)", "source": "words 3 1:3; lexicon H5930A", "result": "ok"}, {"claim": "1:1 opens with vaiyikra, ‘and He called’ (H7121), the Hebrew title of the book", "source": "words 3 1:1; lexicon H7121", "result": "ok"}, {"claim": "Matthew Henry on the hand-laying: transfer of the offerer’s right in the animal to God, acknowledgment that he deserved to die, dependence on the great sacrifice", "source": "MHC 3 1:3-9", "result": "ok"}, {"claim": "Ephesians 5:2 is a cross-reference for 1:9; 1 Peter 1:18–19 and Hebrews 10:8–10 for 1:3; Numbers 18:19 for 2:13", "source": "xref 3 1:9, 1:3, 2:13", "result": "ok"}, {"claim": "‘The LORD said to Moses’ occurs over thirty times in Leviticus (32 in the BSB)", "source": "data/bible/BSB/3", "result": "ok"}, {"claim": "Three grades of burnt offering; memorial handful; no leaven or honey; salt; fat and blood reserved (3:16–17); peace offering male or female", "source": "data/bible/BSB/3 1–3", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 1:9", "result": "ok"}, {"claim": "Priestly source and Holiness Code, and the minority case for a pre-exilic date; Mesopotamian feeding of the gods and liver omens; one-hand versus two-hand rite – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
