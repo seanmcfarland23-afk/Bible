@@ -1,0 +1,37 @@
+{
+"v": 1,
+"idx": 164,
+"ref": "Exodus 25–27",
+"title": "Plans for the tabernacle",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Acacia is a thorny desert tree with hard, dense wood, and it grows in the wadis of Sinai. God asks for it by name, along with gold, goat hair, olive oil and blue yarn. Three chapters of measurements follow. They read like a builder’s specification, and the building is a home for God in the middle of a camp of tents.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The covenant has been sealed with blood, and Moses has walked into the cloud for forty days (24:18). This is what he hears there. Israel has seen God on a mountain they will soon leave. The question these chapters answer is how the God of Sinai can travel with them.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>It begins with a collection (25:1–9). The gifts are to come only from those whose hearts move them. The purpose is stated in one line: a sanctuary, so that God may live among them (<a href=\"#/bible/2/25/8\">25:8</a>). Everything must follow the pattern Moses is shown.</p><p>The instructions start at the centre and work outward. First comes the ark, a gold-covered chest about four feet long, holding the covenant tablets (25:10–16). Its lid is a slab of pure gold with two cherubim facing each other, wings spread. There, between them, God promises to meet Moses and speak (25:17–22). Next is a table for twelve loaves kept before God at all times (25:23–30), and a lampstand hammered from a single talent of gold, shaped like an almond tree in bud and flower (25:31–40).</p><p>Chapter 26 gives the tent itself. Four layers cover it: embroidered linen with cherubim on the inside, then goat hair, then ram skins dyed red, then a tough outer leather. Gold-plated frames stand in silver sockets. A veil woven with cherubim divides the room in two (26:31–35). The ark sits behind it in the Most Holy Place. The table and lamp stand outside it.</p><p>Chapter 27 moves into the open air: a bronze altar with horns at its corners, seven and a half feet square, and a courtyard fenced with linen, about 150 feet by 75. The reading ends with oil for a lamp that must never go out (27:20–21).</p><p>Notice the materials. Gold lies nearest the ark, then silver, then bronze in the yard. Holiness is graded, and the grades can be seen.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The usual Hebrew name for the tent is <a href=\"#/word/H4908\">mishkan</a>, dwelling place. It comes from the verb in 25:8, <a href=\"#/word/H7931\">shakhan</a>, to settle or dwell, used of pitching a tent among neighbours. Later Jewish writers drew from the same root the word Shekinah for God’s resident presence.</p><p>The design carries memories of Eden. Cherubim guard the way in, as in Genesis 3:24. The lampstand is a stylised tree. The entrance faces east. Gold and onyx recall Genesis 2:12. It also repeats Sinai on a small scale, with the people in the court, priests in the holy place, and one man allowed into the cloud. An Israelite would have seen in it a small garden where God and humanity are in the same place again, with guards still at the door.</p><p>The loaves in 25:30 are literally bread of the face, bread set before the face of God.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>In the nineteenth century Julius Wellhausen argued that the tabernacle never existed. On his view priests writing during or after the exile projected Solomon’s temple back into the desert at half scale. Many critical scholars still assign these chapters to a late Priestly source, and they point to the cost: about a ton of gold by the tally in 38:24.</p><p>The reply rests mainly on Egyptian evidence. Portable shrines made of gilded wooden frames and draped with cloth are known from Egypt well before Moses, and the nested shrines in Tutankhamun’s tomb are a famous example. Reliefs of Ramesses II’s war camp at Kadesh show a rectangular court with a two-room tent inside it, the inner room for the king. Acacia is desert wood, where the temple used cedar. A Midianite tent shrine was found at Timna in the southern desert. None of this proves the account. It does show that the design fits the second millennium and Egypt better than Babylon. The quantity of metal remains the hard part. Exodus traces it to what Israel carried out of Egypt (12:35–36).</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>John writes that the Word took flesh and lived among us (John 1:14), and his verb is <a href=\"#/word/G4637\">skēnoō</a>, to pitch a tent. He is saying that God’s dwelling is now a man. Paul calls Jesus the <i>hilastērion</i> (Romans 3:25), the Greek Old Testament’s word for the ark’s golden lid; <a href=\"#/comm/MHC/2/25/17\">Matthew Henry on 25:17</a> draws the same line. Hebrews quotes 25:40 to say the tent copied a heavenly reality that Christ Himself has entered (Hebrews 8:5; 9:24). The table holds bread, the lamp gives light, and a veil guards the way in, and the New Testament ties each of these to Him (John 6:35; 8:12; Hebrews 10:20).</p>"
+}
+],
+"carry": {"quote": "so that I may dwell among them", "ref": "Exodus 25:8 (BSB)", "question": "God asked for a home in the middle of the camp, not at its edge; what part of my day have I kept Him outside of?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "25:9 ‘tabernacle’ is mishkan (H4908), dwelling place; 25:8 ‘dwell’ is shakhan (H7931), to settle down, abide, dwell", "source": "words 2 25:8, 25:9; lexicon H4908, H7931", "result": "ok"}, {"claim": "25:30 ‘Bread of the Presence’ is lechem panim, bread of the face", "source": "words 2 25:30; lexicon H3899, H6440; MHC 2 25:23-30 (‘bread of faces’)", "result": "ok"}, {"claim": "John 1:14 ‘dwelt’ is eskēnōsen, from skēnoō (G4637): to tent or encamp", "source": "words 43 1:14; lexicon G4637", "result": "ok"}, {"claim": "Romans 3:25 hilastērion (G2435): propitiation, or the lid of the ark", "source": "words 45 3:25; lexicon G2435; xref 2 25:17", "result": "ok"}, {"claim": "Matthew Henry: the mercy seat, a ‘propitiatory covering’, was a type of Christ the great propitiation", "source": "MHC 2 25:10-22", "result": "ok"}, {"claim": "Hebrews 8:5 is a cross-reference for 25:40; Hebrews 4:16 and Romans 3:25 for 25:17", "source": "xref 2 25:40, 25:8", "result": "ok"}, {"claim": "Acacia was the desert tree suited to a portable sanctuary", "source": "KD 2 26:36-37", "result": "ok"}, {"claim": "Dimensions in feet converted from cubits at about 18 inches (ark 2.5 cubits; altar 5 cubits square; court 100 by 50 cubits)", "source": "data/bible/BSB/2 25:10, 27:1, 27:18", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 25:8", "result": "ok"}, {"claim": "Wellhausen’s view; Egyptian portable shrines, the Kadesh camp reliefs and the Timna tent shrine; Shekinah as a later Jewish term; Eden parallels – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
