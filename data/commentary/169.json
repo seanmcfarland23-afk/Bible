@@ -1,0 +1,33 @@
+{
+"v": 1,
+"idx": 169,
+"ref": "Exodus 38–40",
+"title": "The glory fills the tabernacle",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>It is New Year’s Day, almost a year since the night Israel left Egypt. Moses sets up frames, hangs curtains, carries in a gold chest, lights seven lamps and burns incense. He finishes, and a cloud comes down on the tent. Exodus began with a people building for Pharaoh under the whip. It ends with the same people having built a house for God, and God moving in.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The people have given more than enough, and Bezalel has made the tent and its inner furniture (chapters 35–37). These last three chapters finish the outdoor pieces and the priests’ clothing, count the metal, and then put everything together. The final five verses are what the whole book has been moving toward.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 38 completes the courtyard: the bronze altar, the basin and the linen fence (38:1–20). The basin is made from the bronze mirrors of the women who served at the tent door (<a href=\"#/bible/2/38/8\">38:8</a>). They gave up the means of looking at themselves, and the metal became the means by which priests were washed.</p><p>An audit follows (38:21–31). Ithamar, Aaron’s son, oversees the count: about a ton of gold, over three tons of silver and more than two of bronze. The silver matches the half shekel paid by each of the 603,550 men counted. The writer wants it known that the gifts were accounted for.</p><p>Chapter 39 makes the priestly garments from chapter 28 (39:1–31). Seven times the text says the work was done as the LORD had commanded Moses. Then everything is brought to Moses for inspection. He sees that it is exactly right, and he blesses the people (39:32–43). The men and women who made a calf have now made every piece to pattern.</p><p>In chapter 40 God sets the date, the first day of the first month (40:1–15). Moses assembles the tent from the inside out: ark behind the veil, table, lampstand, incense altar, outer altar, basin, courtyard (40:16–33). Again the phrase about God’s command sounds seven times. Bread is set out, lamps are lit, incense burns. The house is ready for its owner.</p><p>Then the cloud covers the tent and the glory of the LORD fills it. Moses, who once walked into the cloud on Sinai, cannot go in (40:34–35). The last sentences look ahead. Whenever the cloud lifts, Israel travels, and when it stays, they stay. It is visible to everyone, by day and by night, for the whole journey (40:36–38).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The closing chapters use the vocabulary of Genesis 1–2. The work is finished, and the verb is <a href=\"#/word/H3615\">kalah</a>, to complete, the same verb used when God finished the heavens and the earth (Genesis 2:1–2; Exodus 39:32; 40:33). Moses sees all the work, as God saw all He had made, and blesses (39:43; Genesis 1:31; 2:3). The tent goes up on the first day of a new year. The author is presenting the tabernacle as a new beginning for creation, a small ordered world where God and people share one address again.</p><p>In other ancient temples the last act of dedication was to install the god’s statue. Israel’s tent has no statue. What arrives is cloud and fire, the same presence that led them out of Egypt, and nobody carried it in.</p><p>The women of 38:8 are said to serve with a verb used elsewhere of armies and of Levites on duty. Their role is not explained. They appear once more, in 1 Samuel 2:22.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p><a href=\"#/comm/MHC/2/40/34\">Matthew Henry on 40:34</a> reads the glory entering the tent as the eternal Word coming to dwell with His people before He took flesh, a prelude to John 1:14. John himself makes the link: the Word pitched His tent among us, and His glory was seen. At the end of Exodus even Moses cannot enter. Hebrews says that we now can, through the curtain, by the blood of Jesus (Hebrews 10:19–22). Revelation finishes the thought. In the new creation God’s dwelling is with humanity, and the city needs no temple, because the Lord God and the Lamb are its temple (Revelation 21:3, 22).</p>"
+}
+],
+"carry": {"quote": "the glory of the LORD filled the tabernacle", "ref": "Exodus 40:34 (BSB)", "question": "Israel moved only when the cloud moved; where am I running ahead of God, and where am I staying put after He has gone on?"},
+"book_end": "This reading completes Exodus. Next comes Leviticus, which opens with God calling to Moses from the tent that has just been filled, and explains how a sinful people can live next to that glory.",
+"doorways": [],
+"checks": [{"claim": "39:32 and 40:33 ‘finished’ is kalah (H3615), to complete, finish; the same verb in Genesis 2:1–2", "source": "words 2 39:32, 40:33; words 1 2:1, 2:2; lexicon H3615", "result": "ok"}, {"claim": "39:43 Moses ‘saw all the work … and blessed’ parallels Genesis 1:31 and 2:3 (ra’ah, barakh, melakhah)", "source": "words 2 39:43; words 1 1:31, 2:3; xref 2 39:43", "result": "ok"}, {"claim": "38:8 mirrors (H4759) of the women who ‘served’, tsava (H6633): to wage war, to serve at the sacred tent", "source": "words 2 38:8; lexicon H4759, H6633", "result": "ok"}, {"claim": "‘As the LORD had commanded Moses’ occurs seven times in 39:1–31 (vv. 1, 5, 7, 21, 26, 29, 31) and seven times in 40:19–32", "source": "data/bible/BSB/2 39, 40", "result": "ok"}, {"claim": "Matthew Henry: the Shekinah, the eternal Word not yet made flesh, came and dwelt among them as a prelude to John 1:14", "source": "MHC 2 40:34-38", "result": "ok"}, {"claim": "Revelation 21:3 and 21:23–24 are cross-references for 40:34", "source": "xref 2 40:34", "result": "ok"}, {"claim": "Metal totals: 29 talents 730 shekels of gold, 100 talents 1,775 shekels of silver, 70 talents 2,400 shekels of bronze; 603,550 men; weights in tons assume a talent of about 34 kg", "source": "data/bible/BSB/2 38:24-29", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 40:34", "result": "ok"}, {"claim": "Installation of a divine statue in other ancient temples; the women at the tent door in 1 Samuel 2:22; Hebrews 10:19–22 – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
