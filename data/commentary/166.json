@@ -1,0 +1,37 @@
+{
+"v": 1,
+"idx": 166,
+"ref": "Exodus 30–31",
+"title": "Altar, craftsmen, Sabbath",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Myrrh, cinnamon, fragrant cane, cassia and olive oil: that was the recipe for the anointing oil, and making it for private use was forbidden. The tabernacle had its own scent, and nothing else in Israel was allowed to smell like it. These chapters finish the plans with details like that, and then they name the man who will build it all.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The priests have been clothed and ordained on paper (chapters 28–29). Moses is near the end of his forty days in the cloud. What remains are a few last furnishings, a tax, two recipes, the craftsmen, and one command that outranks the whole project. Then God hands him the tablets.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>A small gold altar is to stand just outside the veil, in front of the ark (30:1–10). Aaron burns incense on it every morning and evening when he tends the lamps. So bread, light and fragrance are always before God. Once a year its horns are touched with atoning blood.</p><p>Next is the census payment (30:11–16). Every man counted gives half a shekel as a ransom for his life. The rich may not give more and the poor may not give less. <a href=\"#/comm/MHC/2/30/15\">Matthew Henry on 30:15</a> takes the flat rate to mean that rich and poor are equally precious to God and equally in need.</p><p>A bronze basin stands between the altar and the tent (30:17–21). Priests wash hands and feet before they serve, on pain of death. Then come the two formulas, the oil that marks people and objects as holy (30:22–33) and the incense (30:34–38). Neither may be copied.</p><p>In chapter 31 God names the builder. Bezalel of Judah is filled with the Spirit of God for metalwork, stonecutting and woodcarving, and Oholiab of Dan assists him (<a href=\"#/bible/2/31/3\">31:1–11</a>). He is the first person in Scripture said to be filled with God’s Spirit, and the purpose is craftsmanship.</p><p>Last comes the Sabbath (31:12–17). Even the building of God’s house must stop on the seventh day. The Sabbath is called a sign between God and Israel, as the rainbow and circumcision were signs of earlier covenants. Then God gives Moses two stone tablets written by His own finger (31:18).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Count the times the text says that the LORD spoke to Moses in chapters 25–31. There are seven (25:1; 30:11, 17, 22, 34; 31:1, 12), and the seventh speech is about the Sabbath. Many readers see a deliberate echo of Genesis 1. The tabernacle is presented as a small new creation, made by the Spirit and finished in rest.</p><p>The Sabbath law ends with a striking verb. On the seventh day God rested and <a href=\"#/word/H5314\">naphash</a>, was refreshed, literally caught His breath (31:17). The word is related to <i>nephesh</i>, life or breath. The same verb describes the slave and the foreigner in 23:12. God speaks of Himself in the terms of a tired labourer, and the effect is to dignify the labourer’s rest.</p><p>Incense was costly. Frankincense came by caravan from southern Arabia. Smoke rising in the dark tent was a natural picture of prayer (Psalm 141:2).</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The Sabbath is called a lasting sign (31:16–17), and Christians apply that in different ways. Seventh-day Adventists and Seventh Day Baptists keep Saturday, reasoning that the command rests on creation and was never revoked. The Reformed tradition of the Westminster Confession holds that the Sabbath is moral law and that its day moved to Sunday with the resurrection. Catholic teaching also treats Sunday as fulfilling the Sabbath command, with rest and worship owed on the Lord’s Day. Lutherans, and many evangelicals with them, read Colossians 2:16–17 to mean that the set day was a shadow. For them the command’s lasting substance is rest in Christ and regular worship. Each side appeals to Hebrews 4.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The half shekel was a ransom, <i>kopher</i>, the price of a life. Jesus described His own death as a ransom paid for many (Mark 10:45). Peter adds that the price was not silver or gold (1 Peter 1:18–19). It is the same for everyone, as the half shekel was. The incense that never stopped points to His unending intercession (Hebrews 7:25). Jesus also claimed to drive out demons by the finger of God (Luke 11:20). The finger that wrote the law was at work in Him.</p>"
+}
+],
+"carry": {"quote": "I am the LORD who sanctifies you", "ref": "Exodus 31:13 (BSB)", "question": "God stopped even the building of His own house for rest; what work do I treat as too important to set down?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "31:17 ‘was refreshed’ is naphash (H5314): to take breath, refresh oneself; also used in 23:12", "source": "words 2 31:17, 23:12; lexicon H5314", "result": "ok"}, {"claim": "30:12 ‘ransom’ is kopher (H3724): price of a life, ransom", "source": "words 2 30:12; lexicon H3724", "result": "ok"}, {"claim": "31:3 ‘filled … with the Spirit of God’: male (H4390) and ruach (H7307)", "source": "words 2 31:3; lexicon H4390, H7307", "result": "ok"}, {"claim": "Matthew Henry: the flat half shekel shows the souls of rich and poor are alike precious and alike in need of Christ", "source": "MHC 2 30:11-16", "result": "ok"}, {"claim": "Seven ‘the LORD said to Moses’ speeches at 25:1; 30:11, 17, 22, 34; 31:1, 12", "source": "data/bible/BSB/2 25–31", "result": "ok"}, {"claim": "Mark 10:45 and 1 Peter 1:18–19 are cross-references for 30:12; Hebrews 7:25 for 30:8; Luke 11:20 for 31:18", "source": "xref 2 30:12, 30:8, 31:18", "result": "ok"}, {"claim": "Oil recipe: myrrh, cinnamon, fragrant cane, cassia, olive oil (30:23–24)", "source": "data/bible/BSB/2 30:23-24", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 31:13", "result": "ok"}, {"claim": "Frankincense trade from southern Arabia; Adventist, Westminster, Catholic and Lutheran positions on the Sabbath – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
