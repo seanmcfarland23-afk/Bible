@@ -1,0 +1,37 @@
+{
+"v": 1,
+"idx": 171,
+"ref": "Leviticus 4–5",
+"title": "Sin and guilt offerings",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>What do you do about a wrong you did not know you had done? An oath blurted out and forgotten. Something owed to God and never paid. A whole nation that has drifted without noticing. Leviticus treats these as real debts, and then it does something generous. It prices the remedy so that nobody is too poor to afford it.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The first three chapters described offerings brought freely: the burnt offering, the grain offering and the peace offering. With a new speech at 4:1 the subject changes to offerings that are required once a person realises he has sinned. Two are covered, the sin offering and the guilt offering.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 4 deals with unintentional sins, and it is arranged by rank. If the anointed priest sins, he brings a bull. Its blood is carried inside the tent, sprinkled seven times before the veil and put on the horns of the incense altar. The carcass is burned outside the camp (4:3–12). The same applies when the whole congregation sins (4:13–21). A tribal leader brings a male goat, and its blood goes only on the outer altar (4:22–26). An ordinary person brings a female goat or lamb (4:27–35).</p><p>The pattern is that greater responsibility means a costlier animal and blood carried further in. A priest’s sin does more damage than a shepherd’s. Each case ends with the same promise, that the priest makes atonement and the sinner will be forgiven (<a href=\"#/bible/3/4/31\">4:20, 26, 31, 35</a>).</p><p>Chapter 5 gives sample cases (5:1–4): keeping silent when called to testify, touching something unclean and forgetting it, swearing a careless oath. The person must first confess what he did (5:5). Then comes a sliding scale. He brings a lamb or goat if he can. If he cannot, two doves or pigeons will do. If even that is too much, about two quarts of flour (5:6–13). <a href=\"#/comm/MHC/3/5/7\">Matthew Henry on 5:7</a> draws the lesson that no one’s poverty will ever bar the way to pardon.</p><p>The guilt offering comes last (5:14–19). It covers holy things withheld or misused, such as tithes or dedicated gifts. The offender brings a ram, repays what he took and adds a fifth. Sin here is treated as a debt, and forgiveness includes putting right what can be put right.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The Hebrew name of the sin offering, <a href=\"#/word/H2403H\">chattat</a>, is also the ordinary word for sin. Its verb means to miss the mark. Because the blood is applied to the altar and the furniture and never to the person, many scholars prefer the translation “purification offering”. On this reading sin pollutes God’s dwelling as well as the sinner, and the blood cleanses it so that He can remain. That explains why the blood goes deeper in for a priest. The traditional rendering stresses the other half of the text, that the sinner is forgiven.</p><p>The key qualifier is <a href=\"#/word/H7684\">shegagah</a>, inadvertence or error. Numbers 15:27–31 sets it against sin committed with a high hand, open defiance, for which no offering is named. Yet the next reading provides for deliberate fraud once it is confessed (6:1–7). Confession appears to move a sin into the category that sacrifice can reach.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Leviticus says plainly that the offerer will be forgiven. Hebrews says just as plainly that animal blood cannot remove sin (Hebrews 10:4). Critics call that a contradiction, with a later author overruling an earlier one.</p><p>Hebrews itself does not think so. It grants that the old sacrifices cleansed outwardly (Hebrews 9:13) and argues that their repetition showed something was unfinished. Paul says God had passed over earlier sins with an eye to the cross (Romans 3:25). Most Christian traditions put the two together in the same way. The forgiveness in Leviticus was real, and its ground was the sacrifice of Christ, to which these offerings pointed. They differ on how. Reformed writers call the sacrifices sacraments of the old covenant, received by faith in the promise. Catholic and Orthodox writers speak of figures that drew their power from the reality to come. One detail supports Hebrews. A poor man’s flour, which has no blood in it, is accepted for atonement (5:11–13), so the animal was never the real source of pardon.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Isaiah says the Servant’s life is made an <i>asham</i>, the guilt offering of this chapter (Isaiah 53:10). He is the ram, and He is also the repayment with more added. Paul says the sinless One was made sin for our sake (2 Corinthians 5:21). Many interpreters hear “sin offering” there, since the Greek Old Testament uses the one word for both. Hebrews notices where the carcass of the sin offering was burned, outside the camp, and says Jesus suffered outside the gate for that reason (Hebrews 13:11–12).</p>"
+}
+],
+"carry": {"quote": "the priest will make atonement for him, and he will be forgiven", "ref": "Leviticus 4:31 (BSB)", "question": "Forgiveness here came after confessing the specific thing; what am I asking God to forgive in general that I have not yet named?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "4:3 chattat (H2403): sin, sin offering, purification; verb chata (H2398): to miss, sin", "source": "words 3 4:2, 4:3; lexicon H2403H, H2398", "result": "ok"}, {"claim": "4:2 shegagah (H7684): sin of error or inadvertence", "source": "words 3 4:2; lexicon H7684", "result": "ok"}, {"claim": "5:15 asham (H817): guilt, compensation, guilt offering; the same word in Isaiah 53:10", "source": "words 3 5:15; words 23 53:10; lexicon H817", "result": "ok"}, {"claim": "Matthew Henry: provision is made for the poor; no man’s poverty shall be a bar in the way of pardon", "source": "MHC 3 5:7-13", "result": "ok"}, {"claim": "Matthew Henry also applies the burning outside the camp to Christ via Hebrews 13:11–13", "source": "MHC 3 4:1-12", "result": "ok"}, {"claim": "Hebrews 13:11 is a cross-reference for 4:12; Numbers 15:22–29 for 4:2; Hebrews 10:10–12 and Romans 5:11 for 4:20", "source": "xref 3 4:12, 4:2, 4:20", "result": "ok"}, {"claim": "A tenth of an ephah of flour is about two quarts (roughly two litres)", "source": "data/bible/BSB/3 5:11", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 4:31", "result": "ok"}, {"claim": "‘Purification offering’ as a scholarly rendering; Septuagint use of hamartia for sin offering; Reformed, Catholic and Orthodox accounts of Old Testament sacrifice; Romans 3:25 and Hebrews 9:13; 10:4 – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
