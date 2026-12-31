@@ -1,0 +1,37 @@
+{
+"v": 1,
+"idx": 165,
+"ref": "Exodus 28–29",
+"title": "The priests",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Picture a man walking into a tent. He wears gold, blue and scarlet. Small bells ring at his hem with each step. On his shoulders and over his heart are the names of twelve tribes, cut into gemstones the way a seal is cut. He goes in for a whole people, and these two chapters dress him and ordain him.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Moses is still on the mountain. He has been shown the tent, its furniture and its courtyard (chapters 25–27). A house needs a household. Now God names the men who will serve in it, describes what they will wear, and lays out the week-long rite that will make them priests.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Aaron and his four sons are chosen (28:1). The clothes come first, and they are made for glory and beauty by craftsmen God has filled with skill (28:2–5).</p><p>The ephod is a kind of apron or vest in the same fabrics as the tabernacle’s inner curtains, with gold thread added (28:6–14). Two onyx stones sit on its shoulders, six tribal names on each. Fastened to it is the breastpiece, a pouch set with twelve different stones in four rows, one for each tribe (28:15–28). The point is stated twice. Aaron carries Israel on his shoulders and over his heart whenever he goes in (<a href=\"#/bible/2/28/29\">28:12, 29</a>). Inside the pouch go the Urim and Thummim, used for seeking God’s decision (28:30).</p><p>Under the ephod is a blue robe with gold bells and woven pomegranates at the hem (28:31–35). On his turban is a gold plate engraved with two Hebrew words: holy to the LORD (28:36–38). The plate has a job. Even Israel’s gifts are flawed, and he bears that fault so the gifts can be accepted. Ordinary priests get simpler linen (28:40–43).</p><p>Chapter 29 is the ordination. The men are washed, clothed and anointed with oil (29:1–9). Three animals follow: a bull for sin, a ram wholly burned, and a second ram whose blood is touched to the right ear, thumb and big toe (29:19–21). Their hearing, work and walk now belong to God. They eat the ordination meal at the tent door. The rite runs seven days (29:35–37).</p><p>The reading closes with the daily offering, one lamb each morning and one each evening (29:38–42), and then the purpose of the whole system: God will meet them there, dwell among them and be their God (29:43–46).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The Hebrew idiom for ordaining is to fill the hand, from <a href=\"#/word/H4390\">male</a>, to fill (28:41; 29:9). It probably pictures the offering portions placed in the new priest’s open palms (29:24). A priest is a man whose hands have been filled with something to give God.</p><p>Engraved stones were familiar. A seal carried its owner’s name and stood for him in his absence. The tribes are present before God in the same way, by name, on a man’s body.</p><p>Nobody knows exactly what the Urim and Thummim were. The names seem to mean lights and perfections. Most scholars think they were sacred lots that gave a yes or a no, which fits their use in 1 Samuel 14:41. <a href=\"#/comm/MHC/2/28/30\">Matthew Henry on 28:30</a> admits that the learned have only conjectures. They fade from the record after David’s time.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Does a priesthood like Aaron’s continue in the church? Catholic and Orthodox Christians answer that Christ’s one priesthood is shared in two ways: by all the baptised, and in a distinct ordained priesthood that offers the Eucharist. They see vestments, anointing and ordination as fitting heirs of this chapter. Lutherans and Anglicans keep ordained ministry and often the vestments. Most of them describe the office as one of word and sacrament and deny that the minister offers a new sacrifice. Reformed and Baptist Christians stress that Hebrews presents Christ as the last sacrificing priest and that every believer has direct access to God (1 Peter 2:9). Their ministers are elders and teachers. All sides agree that Aaron’s office pointed beyond itself.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Hebrews reads Aaron as a sketch of Jesus. A high priest is chosen from among his brothers and does not take the honour for himself (Hebrews 5:1–5). Jesus is such a priest, with two differences. He needs no sacrifice for His own sin, and He never dies in office, so He always lives to intercede (Hebrews 7:23–27). Aaron carried names cut in stone into a tent. Jesus carries His people into heaven itself. John sees Him there in a long robe with a golden sash (Revelation 1:13). The plate on Aaron’s forehead said what only Jesus has fully been.</p>"
+}
+],
+"carry": {"quote": "bear the names of the sons of Israel over his heart", "ref": "Exodus 28:29 (BSB)", "question": "If my name is carried before God on Someone else’s heart, what am I still trying to earn by my own effort today?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "28:41 and 29:9 ‘ordain’ is literally ‘fill the hand’: male (H4390), to fill, with yad (H3027), hand", "source": "words 2 28:41, 29:9; lexicon H4390, H3027", "result": "ok"}, {"claim": "Urim (H224) = lights; Thummim (H8550) = perfection; used to learn God’s decision", "source": "words 2 28:30; lexicon H224, H8550", "result": "ok"}, {"claim": "Matthew Henry: ‘many conjectures there are among the learned what they were’ (he glosses the names as light and integrity)", "source": "MHC 2 28:15-30", "result": "ok"}, {"claim": "28:36 the plate is tsits (H6731), a shining thing or flower, engraved qodesh la-YHWH, ‘holy to the LORD’; the draft said three Hebrew words, the verse has two", "source": "words 2 28:36; lexicon H6731", "result": "corrected"}, {"claim": "Hebrews 5:1–5 is a cross-reference for 28:1", "source": "xref 2 28:1", "result": "ok"}, {"claim": "Blood on right ear, thumb and big toe (29:20); seven days (29:35); daily lambs (29:38–39); wave offering in the palms (29:24)", "source": "data/bible/BSB/2 29", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 28:29", "result": "ok"}, {"claim": "Seals in the ancient Near East; Urim and Thummim as lots and 1 Samuel 14:41; Catholic, Orthodox, Lutheran, Anglican, Reformed and Baptist views of priesthood – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
