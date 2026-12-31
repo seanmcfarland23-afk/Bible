@@ -1,0 +1,37 @@
+{
+"v": 1,
+"idx": 168,
+"ref": "Exodus 35–37",
+"title": "Building the tabernacle",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The last time this camp took off its gold earrings, the result was a calf. Now the earrings come off again, along with brooches, rings and necklaces, and this time the craftsmen have to ask Moses to make the people stop giving. If these chapters sound like ones you have already read, that is intended.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The covenant has been broken and renewed. Moses has come down with new tablets and a shining face (34:29–35). The open question is whether the tabernacle plans of chapters 25–31 still stand after the calf. These chapters answer by carrying them out, item by item.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Moses gathers everyone and begins with the Sabbath (35:1–3). The instructions on the mountain ended with it, and the building begins with it. The work for God’s house will stop one day in seven.</p><p>Then he asks for materials (35:4–19). The condition is the same as in 25:2. Only those whose hearts are willing should bring anything. The response fills the rest of the chapter (<a href=\"#/bible/2/35/21\">35:20–29</a>). Men and women bring jewellery, yarn, skins, silver, bronze and wood. Women with the skill spin linen and goat hair. Leaders bring the gemstones and spices. The phrase about willing or stirred hearts comes up again and again.</p><p>Moses presents Bezalel and Oholiab (35:30–36:1). One detail is new since chapter 31: God has also given them the ability to teach others. The work will be shared.</p><p>Then comes a remarkable scene. The people keep bringing gifts every morning until the craftsmen leave their benches to tell Moses there is too much. He has to issue an order to stop the giving (36:2–7). The contrast with chapter 32 is deliberate. These are the same people with the same gold, and this time it goes to the house God asked for.</p><p>The construction follows. The instructions began with the ark and moved outward. The builders start with the tent, since furniture needs a room: curtains, coverings, frames, veil and screen (36:8–38). Bezalel himself makes the ark and its lid with the cherubim (37:1–9), the table (37:10–16), the lampstand (37:17–24), the incense altar, the oil and the incense (37:25–29). Nearly every verse repeats chapter 25, 26 or 30, changed from “you shall make” to “he made”.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Two descriptions of the heart run through chapter 35. The giver is <a href=\"#/word/H5081\">nadiv</a> of heart: willing, generous, and by extension noble. The word also means a prince. The gift is a <a href=\"#/word/H5071\">nedavah</a>, a freewill offering, from the same root. The maker is <a href=\"#/word/H2450\">chakham</a> of heart, wise, the ordinary Hebrew word for wisdom applied to spinning and metalwork. Hebrew does not separate skill of hand from wisdom.</p><p>Spinning with a hand spindle was women’s work across the ancient world, and it was slow. The linen for the curtains alone represents months of labour. <a href=\"#/comm/MHC/2/35/25\">Matthew Henry on 35:25</a> observes that the text takes as much notice of the women’s spinning as of Bezalel’s gold. Much of this wealth had come out of Egypt as the wages of slavery (12:35–36).</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Why does Exodus say everything twice? Critical scholars have often seen the repetition as a sign of separate Priestly layers, with the construction account added later. They also point out that the ancient Greek translation of chapters 35–40 is shorter and arranged in a different order from the Hebrew, which may mean the text was still fluid.</p><p>There are two replies. First, ancient Near Eastern writing liked this pattern. Building accounts and epics from Mesopotamia and Ugarit give a command in full and then report its fulfilment in the same words. Exact repetition was how a writer showed exact obedience. Second, the repetition has a point in this story. After the calf, a reader expects the plans to be withdrawn or reduced. Every repeated cubit says that nothing was withdrawn. The differences in the Greek are real, and their cause is still debated. It may be a different Hebrew original or a translator’s rearrangement.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>When Paul asks the Corinthians for money, he works from this pattern. A gift counts if the willingness is there, and God loves a giver who is not forced (2 Corinthians 8:12; 9:7). He roots that willingness in Christ, who was rich and made Himself poor for our sake (2 Corinthians 8:9). The New Testament also carries on the picture of a dwelling for God built by Spirit-given skills. Now the building is a people (1 Corinthians 12:4–11; Ephesians 2:21–22), and Jesus is both its foundation and the One who lives in it.</p>"
+}
+],
+"carry": {"quote": "The people are bringing more than enough", "ref": "Exodus 36:5 (BSB)", "question": "A forgiven people gave until they had to be stopped; what would it look like for gratitude, not duty, to set the size of what I give?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "35:5 nadiv (H5081): willing, generous, noble, also a noble or prince", "source": "words 2 35:5; lexicon H5081", "result": "ok"}, {"claim": "35:29 nedavah (H5071): voluntariness, freewill offering", "source": "words 2 35:29; lexicon H5071", "result": "ok"}, {"claim": "35:10, 25 chakham (H2450): wise, skilful in technical work", "source": "words 2 35:10, 35:25; lexicon H2450", "result": "ok"}, {"claim": "Matthew Henry: notice is taken of the women’s work for God as well as of Bezalel’s and Oholiab’s", "source": "MHC 2 35:20-29", "result": "ok"}, {"claim": "2 Corinthians 8:12 and 9:7 are cross-references for 35:21 and 35:5; 2 Corinthians 8:2–3 for 36:5; 1 Corinthians 12:4–11 for 31:3", "source": "xref 2 35:21, 35:5, 36:5, 31:3", "result": "ok"}, {"claim": "35:34 adds the ability to teach; 36:3–7 gifts brought every morning until restrained; construction order tent, ark, table, lampstand, incense altar", "source": "data/bible/BSB/2 35–37", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 36:5", "result": "ok"}, {"claim": "Command-and-fulfilment repetition in Mesopotamian and Ugaritic texts; the Septuagint’s different order in Exodus 35–40; hand spinning as women’s work – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
