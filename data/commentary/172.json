@@ -1,0 +1,37 @@
+{
+"v": 1,
+"idx": 172,
+"ref": "Leviticus 6–7",
+"title": "Instructions for the priests",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Someone had to get up before dawn, change into linen, and carry yesterday’s ashes outside the camp. Someone had to add wood so the altar fire never died. These two chapters are the priests’ handbook. They cover who eats what, where, and by when. In the middle of the detail is a rule that will matter in a Jerusalem council fifteen centuries later.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 1–5 told the worshipper what to bring. One case remains from the guilt offering, and then the same five offerings are covered again from the other side of the altar. Chapters 1–5 are addressed to all Israel. From 6:8 the words are for Aaron and his sons.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The reading opens with the last guilt-offering case (6:1–7). A man cheats his neighbour over a deposit, a theft or lost property, and lies under oath. The text calls this unfaithfulness against the LORD. The order of the remedy matters. He repays the neighbour in full with a fifth added on the day he admits it, and only then brings his ram (<a href=\"#/bible/3/6/5\">6:5–6</a>).</p><p>Then come the priests’ instructions. Each begins with the phrase “this is the law of”.</p><p>The burnt offering stays on the hearth all night, and the fire must never go out (6:8–13). The priests eat the grain offering, unleavened, in the courtyard (6:14–18). The priest’s own daily grain offering is wholly burned, and he may not eat his own gift (6:19–23). The priest eats the sin offering unless its blood was carried inside the tent (6:24–30). The guilt offering follows the same rule (7:1–10).</p><p>The peace offering gets the most space, because laypeople eat it (7:11–21). It comes in three kinds. A thanksgiving offering must be eaten the same day. A vow or freewill offering may last into a second day. Nothing may be eaten on the third. Anyone who eats it while unclean is cut off.</p><p>Two bans apply to everyone: no fat of sacrificial animals, and no blood at all (7:22–27). The priest’s share of each peace offering is fixed as the breast and the right thigh (7:28–36). A summary closes the whole section on offerings (7:37–38).</p><p>The effect is a kitchen run with great care. Holiness is treated as almost physical. It passes on by touch (6:18, 27), and a clay pot that has held the sin offering must be broken.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The repeated word is <a href=\"#/word/H8451\">torah</a>. Here it means instruction or procedure, the priest’s working directions. The sense of Law as a name for the five books grew from this.</p><p>The thanksgiving sacrifice is the <a href=\"#/word/H8426\">todah</a>, a word that means both praise and confession. Someone rescued from illness or danger brought it, told the story, and fed the guests. Many psalms were written for the occasion (Psalm 107:22; 116:17). The same-day rule had a practical effect. No family can eat a whole animal in a day, so the offerer had to invite others.</p><p>Priests had no land. These portions were their income, and Paul appeals to the arrangement when he argues that gospel workers should be supported (1 Corinthians 9:13–14).</p><p>The penalty of being cut off is not defined. Proposals include banishment, early death at God’s hand, and the ending of a family line.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The ban on eating blood (7:26–27) reappears in the apostles’ letter to Gentile believers (Acts 15:20, 29). Is it still binding? The Christian East long held that it is, and a seventh-century council in Constantinople forbade eating blood. In the West, Augustine already treated the rule as a temporary measure for peace between Jewish and Gentile Christians, and Catholic and most Protestant teaching has followed him, citing Mark 7:19 and 1 Corinthians 10:25. Some Protestants still abstain on the strength of Acts 15 and Genesis 9:4, which is older than Moses. The traditions agree on what the blood signified. It stood for life, and life belongs to God.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus keeps the order of 6:5–6. He tells the worshipper to leave the altar, make peace with the person he has wronged, and then come back with the gift (Matthew 5:23–24). Zacchaeus shows he has understood by promising fourfold repayment (Luke 19:8). Against the background of 7:26, the words of Jesus in John 6:53–56 about drinking His blood are meant to shock. The life that no Israelite could take into himself is the life He gives. The church’s name for its meal, Eucharist, is Greek for thanksgiving. Hebrews 13:15 says praise is the sacrifice that continues through Him.</p>"
+}
+],
+"carry": {"quote": "The fire shall be kept burning on the altar continually", "ref": "Leviticus 6:13 (BSB)", "question": "The priest added wood every morning; what is the daily, unglamorous habit that keeps my devotion from going out?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "6:9 ‘law’ is torah (H8451): instruction, direction, law; the word list glosses it here as legal procedure", "source": "words 3 6:9; lexicon H8451", "result": "ok"}, {"claim": "7:12 todah (H8426): confession, praise, thanksgiving", "source": "words 3 7:12; lexicon H8426", "result": "ok"}, {"claim": "6:2 ‘acts unfaithfully’ is maal (H4603, H4604): unfaithful or treacherous act against man or God", "source": "words 3 6:2; lexicon H4603, H4604", "result": "ok"}, {"claim": "Matthew 5:23–24 and Luke 19:8 are cross-references for 6:5; Hebrews 13:15 and Psalm 107:21–22; 116:17 for 7:12", "source": "xref 3 6:5, 7:12", "result": "ok"}, {"claim": "Matthew Henry on 6:8–13 was read (the first altar fire came from heaven, 9:24); not cited in the text", "source": "MHC 3 6:8-13", "result": "ok"}, {"claim": "Eating times for the peace offering (7:15–18); holiness by touch (6:18, 27); broken clay pot (6:28); breast and right thigh (7:30–34)", "source": "data/bible/BSB/3 6–7", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 6:13", "result": "ok"}, {"claim": "The Council in Trullo (692) on blood; Augustine on Acts 15; meanings proposed for being cut off; 1 Corinthians 9:13–14; Eucharist as ‘thanksgiving’ – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
