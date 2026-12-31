@@ -1,0 +1,37 @@
+{
+"v": 1,
+"idx": 163,
+"ref": "Exodus 24",
+"title": "The covenant confirmed",
+"date": "2026-12-31",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Twelve standing stones at the foot of a mountain. Bowls of blood. A scroll read aloud to a crowd that answers with one voice. Then seventy-four men climb the slope, see the God of Israel, and sit down to eat.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Since chapter 19 everything has been moving toward this hour. God offered Israel a covenant, spoke the ten words, and gave Moses the case laws of chapters 21–23. Now Moses comes down with those words, and the people must say yes or no. This short chapter is the wedding itself.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The chapter opens with an invitation that has three levels (24:1–2). The people stay at the foot of the mountain. Aaron, his two eldest sons and seventy elders may come partway and worship at a distance. Moses alone may come near. The tabernacle will soon repeat that pattern in cloth and gold: courtyard, holy place, most holy place.</p><p>Before anyone climbs, the covenant is ratified (24:3–8). Moses reports God’s words, and the people agree. He writes the words down. Early next morning he builds an altar and sets up twelve pillars, one for each tribe. Young men offer the sacrifices, since no priesthood exists yet. Moses splashes half the blood on the altar. Then he reads the Book of the Covenant aloud, and the people pledge obedience a second time. Only then does he sprinkle the other half on them (<a href=\"#/bible/2/24/8\">24:8</a>). One blood now marks both parties. Nobody is bound to terms they have not heard twice.</p><p>Then comes the climb (24:9–11). The text says plainly that they saw the God of Israel. Notice how little it describes. Their eyes get as far as what lies under His feet, a pavement like sapphire, clear as the sky. God does not strike them. They eat and drink in His presence. A covenant in that world ended with a shared meal, and this is it.</p><p>Finally Moses is called higher to receive tablets of stone (24:12–18). He takes Joshua and leaves Aaron and Hur in charge, a detail that matters in chapter 32. The cloud covers the mountain for six days. On the seventh God calls. From below, the glory looks like a fire eating the summit. Moses walks into it and stays forty days and forty nights.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Ancient treaties between a great king and a lesser people followed a known form: the king’s deeds recited, his terms laid out, a written copy made, a public reading, an oath, a sacrifice and a meal. Readers have long noticed that Exodus 19–24 has all of these. Israel would have recognised what kind of event this was. The difference is that the great king here is God Himself.</p><p>The word is <a href=\"#/word/H1285\">berit</a>, covenant: a binding pledge that creates a relationship, closer to a marriage or a treaty than to a contract. Why blood? Scholars give two answers. It may enact the oath, with the slain animal showing what the oath-breaker deserves. It may consecrate, setting the people apart as priests would later be set apart with blood (29:20–21). The two readings do not exclude each other. The stone under God’s feet, <a href=\"#/word/H5601\">sappir</a>, was probably lapis lazuli, the deep blue stone that the ancient Near East prized.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>The objection is simple. Here the elders see God. Nine chapters later God tells Moses that no one can see His face and live (33:20), and John says no one has ever seen God (John 1:18). Is Scripture contradicting itself?</p><p>The text itself is careful. It reports the pavement and nothing above it. The ancient Greek translation softened the line to say they saw the place where God stood, which shows that early Jewish readers felt the tension. Christians have resolved it in three main ways. Many early fathers, and much Orthodox teaching after them, held that the One seen in Old Testament appearances was the Son before His incarnation. Augustine argued that God showed Himself through created forms, so that what the eyes met was a sign of His presence. <a href=\"#/comm/CALVIN/2/24/5\">Calvin</a> says they saw God as He chose to accommodate Himself to human capacity, not in His full reality. On any of these, 33:20 speaks of God’s unveiled being, and 24:10 of a real but veiled meeting. What exactly the elders saw remains unknown. The author seems content to leave it so.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>On the night before He died, Jesus took a cup and used Moses’ words, adding one of His own: this is <i>My</i> blood of the covenant (Matthew 26:28). <a href=\"#/comm/MHC/2/24/8\">Matthew Henry on 24:8</a> thinks He was alluding to this very ceremony. Hebrews 9:18–22 makes the link explicit: the first covenant was not inaugurated without blood, and the new one is sealed by Christ’s own. At Sinai the people promised to obey, and the blood bound them to it. In the upper room the blood belongs to the One who obeyed, and it is poured out for forgiveness. In both cases a meal with God follows.</p>"
+}
+],
+"carry": {"quote": "This is the blood of the covenant", "ref": "Exodus 24:8 (BSB)", "question": "The elders ate and drank in God’s presence and were not harmed; do I come to Him expecting welcome or bracing for a blow?"},
+"book_end": null,
+"doorways": [],
+"checks": [{"claim": "24:8 ‘covenant’ is berit (H1285): covenant, alliance, pledge", "source": "words 2 24:8; lexicon H1285", "result": "ok"}, {"claim": "24:10 sappir (H5601): sapphire, lapis lazuli; ‘pavement’ is livnat (H3843), brick or tile work", "source": "words 2 24:10; lexicon H5601, H3843", "result": "ok"}, {"claim": "Matthew Henry: Jesus ‘seemed to allude to this solemnity’ when instituting the Lord’s Supper", "source": "MHC 2 24:1-8", "result": "ok"}, {"claim": "Calvin: they saw God ‘not in all His reality and greatness’ but as accommodated to human capacity", "source": "CALVIN 2 24:5", "result": "ok"}, {"claim": "Matthew 26:28 and Hebrews 9:18–21 are cross-references for 24:8", "source": "xref 2 24:8", "result": "ok"}, {"claim": "Priests are consecrated with blood in 29:20–21", "source": "data/bible/BSB/2 29:20-21", "result": "ok"}, {"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/2 24:8", "result": "ok"}, {"claim": "Ancient treaty form; the Septuagint’s softened wording of 24:10; Augustine and the early fathers on Old Testament appearances of God – not in app data", "source": "none", "result": "kept – outside app sources"}]
+}
