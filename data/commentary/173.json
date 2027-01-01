@@ -1,0 +1,48 @@
+{
+"v": 1,
+"idx": 173,
+"ref": "Leviticus 8–10",
+"title": "Ordination, and Nadab and Abihu",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The day began with fire from the LORD on the altar and a whole nation shouting for joy. Before it ended, two men were carried out of the camp still wearing their new priestly tunics. These three chapters are the first story in Leviticus, and they show why all the careful rules before them were needed.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 6–7 finished the manual of offerings. Now the narrative starts again. Back in Exodus 29 God told Moses how to ordain Aaron and his sons, and the tabernacle has stood since Exodus 40 without a working priesthood. Here the instructions are carried out, and the sacrifices of chapters 1–7 are offered for the first time.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 8 is the ordination. Moses gathers the whole congregation at the tent (8:1–5). He washes Aaron and his sons, dresses Aaron piece by piece, and anoints the tabernacle, the altar and Aaron’s head with oil (8:6–13). Three animals follow: a bull as a sin offering, a ram as a burnt offering, and a second ram for the ordination itself (8:14–29). Blood from that ram goes on the right ear, the right thumb and the right big toe of each man (<a href=\"#/bible/3/8/23\">8:23–24</a>). What a priest hears, does and where he walks now belong to God. Then they wait at the tent for seven days (8:33–36). Seven times the chapter says that it was done as the LORD had commanded.</p><p>Chapter 9 is the eighth day. Aaron takes over. He offers first for himself and then for the people (9:7–21). He lifts his hands and blesses them (9:22). He and Moses go into the tent, and when they come out the glory of the LORD appears. Fire comes out and consumes what is on the altar, and the people shout and fall on their faces (<a href=\"#/bible/3/9/24\">9:23–24</a>).</p><p>Chapter 10 follows at once. Nadab and Abihu, Aaron’s two eldest, bring incense with fire that God had not commanded. These men had climbed Sinai and eaten in God’s presence (Exodus 24:9–11). The refrain of chapter 8 is broken for the first time. The Hebrew of 10:2 repeats 9:24 word for word, and the same fire that accepted the offering now consumes the priests. Moses quotes God’s word about His holiness, and Aaron says nothing (10:3). Cousins carry the bodies out. Aaron and his surviving sons may not mourn or leave their post (10:4–7).</p><p>Then God speaks to Aaron directly, the only time in the book He addresses him alone (10:8–11). Priests must not drink before they serve. Their work is to tell holy from common and clean from unclean, and to teach Israel. The story ends quietly. Moses is angry that a sin offering was burned and not eaten, Aaron explains that he could not eat it on such a day, and Moses accepts the answer (10:16–20).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The word for ordination is <a href=\"#/word/H4394\">millu</a>, an installation or setting, from the verb to fill. The Hebrew idiom in 8:33 is that God will fill their hands. A priest is a man whose hands have been filled with a task.</p><p>The fire is called <a href=\"#/word/H2114\">zarah</a>, from a verb meaning to be a stranger. It is outsider’s fire. The text does not say exactly what was wrong with it, and careful readers have differed. <a href=\"#/comm/MHC/3/10/1\">Matthew Henry on 10:1–2</a> thinks the two acted out of turn on a day when Aaron alone was to serve, and took ordinary fire and not coals from the altar. <a href=\"#/comm/KD/3/10/1\">Keil and Delitzsch</a> admit the offence is not clear. The ban on wine that follows (10:9) has led many, including ancient rabbis, to suspect drink was involved. That is an inference and no more.</p><p>The refusal of mourning seems harsh. A priest on duty stood for God to the people, and the oil on him marked him as belonging to the sanctuary (10:7). The rest of Israel mourns on the family’s behalf.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The phrase about what God had not commanded (10:1) has shaped arguments over worship. Reformed and Presbyterian churches draw from it the rule that worship should contain only what Scripture commands. <a href=\"#/comm/CALVIN/3/10/1\">Calvin on 10:1</a> reads the story as God guarding His worship from human invention. Lutheran, Anglican, Catholic and Orthodox readers take the warning against presumption and carelessness just as seriously. They note that Nadab and Abihu broke rules God had actually given for the tabernacle, and they hold that the church may order its worship in ways Scripture does not forbid. Both sides agree that the God who is approached sets the terms of approach.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Aaron had to offer for his own sin before he could offer for anyone else (9:7–8). Hebrews fastens on this. It says every high priest taken from among men must do so (Hebrews 5:1–3), and that Jesus, holy and unstained, had no need to (Hebrews 7:26–28). The verb for anointing Aaron, <a href=\"#/word/H4886\">mashach</a>, is the root of the title Messiah. Luke ends his Gospel with Jesus lifting His hands and blessing His disciples (Luke 24:50), as Aaron did in 9:22. Hebrews 12:28–29 still asks for reverence and awe in worship, and gives the fire of God as the reason.</p>"
+}
+],
+"carry": {"quote": "To those who come near Me I will show My holiness", "ref": "Leviticus 10:3 (BSB)", "question": "Where have I grown casual about coming near to God, and what would reverence look like there today?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "8:33 ‘ordination’ is millu (H4394): setting, installation; the verse uses male (H4390, to fill) with yad (hand)", "source": "words 3 8:33; lexicon H4394, H4390", "result": "ok"},
+{"claim": "10:1 ‘unauthorized’ is zarah, from zur (H2114): to be a stranger", "source": "words 3 10:1; lexicon H2114", "result": "ok"},
+{"claim": "8:12 ‘anointed’ is mashach (H4886): to smear, anoint", "source": "words 3 8:12; lexicon H4886", "result": "ok"},
+{"claim": "Matthew Henry: the sons acted without orders on Aaron’s day and used common fire", "source": "MHC 3 10:1-2", "result": "ok"},
+{"claim": "Keil and Delitzsch: the exact offence is not very clear", "source": "KD 3 10:1-3", "result": "ok"},
+{"claim": "Calvin: God punishes the corruption of His worship by strange inventions", "source": "CALVIN 3 10:1", "result": "ok"},
+{"claim": "Hebrews 5:3 and 7:27–28 are cross-references for 9:7; Luke 24:50 for 9:22; Hebrews 12:28–29 for 10:3", "source": "xref 3 9:7, 9:22, 10:3", "result": "ok"},
+{"claim": "‘As the LORD had commanded’ occurs seven times in chapter 8 (verses 4, 9, 13, 17, 21, 29, 36); 10:2 repeats the fire clause of 9:24", "source": "data/bible/BSB/3 8–10; words 3 9:24, 10:2", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 10:3", "result": "ok"},
+{"claim": "Rabbinic suggestion that Nadab and Abihu were drunk; 10:8 as the only speech to Aaron alone in Leviticus; the regulative and normative views of worship – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
