@@ -1,0 +1,47 @@
+{
+"v": 1,
+"idx": 178,
+"ref": "Leviticus 19–20",
+"title": "Be holy, for I am holy",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Asked to name the greatest commandment, Jesus gave two. The first comes from Deuteronomy. The second He took from the middle of Leviticus 19, where it sits between a law about grudges and a law about mixed cloth. Today you read the chapter He was quoting, and it is probably the richest page of ethics in the Law.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 18 told Israel what not to copy from Egypt and Canaan. Chapter 19 now gives the positive picture, a holy people seen in its fields, courts and shops. Chapter 20 returns to the offences of chapter 18 and attaches penalties.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The opening line governs everything that follows (<a href=\"#/bible/3/19/2\">19:2</a>). It is addressed to the whole congregation and not only to priests. Israel is to be holy because God is holy. What follows looks like a jumble, and the jumble is deliberate. Worship, farming, wages, courts and sex are all brought under one Lord. The refrain “I am the LORD” comes fifteen times.</p><p>The Ten Commandments are echoed throughout: parents and Sabbath (19:3), idols (19:4), theft and lying (19:11), God’s name (19:12). They are then pressed into places the Ten do not reach. A farmer leaves the edges of his field and the fallen grapes for the poor and the foreigner (19:9–10). A day labourer is paid before nightfall (19:13). No one curses a deaf man who cannot hear it or trips a blind man who cannot see who did it. God hears and sees (19:14). A judge favours neither poor nor rich (19:15).</p><p>Verses 17–18 move inside the heart. Hatred is forbidden, and so are revenge and grudges. The remedy for hidden resentment is honest rebuke. Then comes the command to love your neighbour as yourself (<a href=\"#/bible/3/19/18\">19:18</a>). It is stated again for the foreigner living in the land, with a reason from Israel’s own history in Egypt (19:33–34).</p><p>The rest mixes lasting and local concerns. No mixing of breeds, seeds or fabrics (19:19). No fruit from a young tree for its first years (19:23–25). No occult practice, no mourning gashes or tattoos (19:26–31). Respect for the old (19:32) and honest weights (19:35–36).</p><p>Chapter 20 is harder reading. Child sacrifice to Molech, consulting mediums, cursing parents, adultery and the sexual offences of chapter 18 carry death or being cut off (20:1–21). The chapter ends on the purpose behind them. God has separated Israel from the peoples to be His own (20:22–26).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The neighbour of 19:18 is a <a href=\"#/word/H7453\">rea</a>, meaning a friend, companion or fellow citizen. Verse 34 uses the same verb, <a href=\"#/word/H157\">ahav</a>, for the <a href=\"#/word/H1616\">ger</a>, the resident foreigner who had no inherited rights. The question of who counts as a neighbour is already being answered inside the chapter.</p><p>The rule about field edges created a right and not a charity. Ruth’s gleaning in the fields of Boaz depends on it (Ruth 2:2). The banned fabric of 19:19 is wool woven with linen. That blend was used in the tabernacle curtains and the high priest’s garments, which may explain why it was kept from ordinary use.</p><p>The penalties of chapter 20 show how grave the offences were. The text says nothing about how often they were carried out. Later Jewish courts hedged capital cases with so many requirements that executions became rare.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>A fair challenge is put to Christians. They quote 19:18 and ignore 19:19. On what principle? Catholic teaching since Aquinas, and the Reformed confessions after him, divide the Law into moral, ceremonial and civil parts. Only the moral part binds. Critics reply that Leviticus itself marks no such division. Luther said that Moses was given to Israel and binds Christians only where he agrees with the natural law written on every heart. Many recent interpreters say the whole Law is fulfilled in Christ and is now read as wisdom through Him, with the New Testament showing which commands carry over. In practice the three approaches reach similar conclusions. <a href=\"#/comm/CALVIN/3/19/18\">Calvin on 19:18</a> treats the verse as the heart of the command against murder.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Jesus called 19:18 the second great commandment and said the Law and the Prophets hang on it together with love for God (Matthew 22:37–40). When a lawyer asked who his neighbour was, He answered with a Samaritan, which is the logic of 19:34 (Luke 10:27–37). His call to be perfect as the Father is perfect has the shape of 19:2 (Matthew 5:48). Paul says the whole Law is summed up in this one sentence (Romans 13:9; Galatians 5:14). James calls it the royal law and builds on this chapter when he writes about favouritism and unpaid wages (James 2:8–9; 5:4).</p>"
+}
+],
+"carry": {"quote": "love your neighbor as yourself", "ref": "Leviticus 19:18 (BSB)", "question": "Is there a grudge I am nursing in silence that love would have me either drop or raise honestly with the person?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "19:18 rea (H7453): friend, companion, fellow, fellow-citizen; ahav (H157): to love", "source": "words 3 19:18; lexicon H7453, H157", "result": "ok"},
+{"claim": "19:34 ger (H1616): sojourner, a newcomer lacking inherited rights; the verse uses ahav again", "source": "words 3 19:34; lexicon H1616", "result": "ok"},
+{"claim": "19:19 shaatnez (H8162): cloth of linen and wool woven together", "source": "words 3 19:19; lexicon H8162", "result": "ok"},
+{"claim": "‘I am the LORD’ occurs fifteen times in chapter 19", "source": "data/bible/BSB/3 19 (counted)", "result": "ok"},
+{"claim": "Calvin places 19:18 under the commandment against killing and says it embraces the sum of the Second Table", "source": "CALVIN 3 19:18", "result": "ok"},
+{"claim": "Matthew Henry on 19:11–18 was read (rebuke as an act of love, 19:17); not cited by name", "source": "MHC 3 19:11-18", "result": "ok"},
+{"claim": "Matthew 22:39–40, Luke 10:27–37, Romans 13:9, Galatians 5:14 and James 2:8 are cross-references for 19:18; Matthew 5:48 for 19:2; James 5:4 for 19:13; James 2:6–9 for 19:15; Ruth 2:2 for 19:9", "source": "xref 3 19:18, 19:2, 19:13, 19:15, 19:9", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 19:18", "result": "ok"},
+{"claim": "Wool and linen in the tabernacle and priestly garments; rarity of executions in later Jewish courts; Aquinas, the Reformed confessions and Luther on the Law – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
