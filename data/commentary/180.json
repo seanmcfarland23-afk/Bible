@@ -1,0 +1,49 @@
+{
+"v": 1,
+"idx": 180,
+"ref": "Leviticus 23–24",
+"title": "The appointed feasts",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Most of the Gospel of John takes place at festivals. Jesus dies at Passover, the Spirit comes at the Feast of Weeks, and Paul calls the risen Christ the firstfruits. Each of those terms is defined in the chapter you read today. Leviticus 23 is Israel’s calendar, and the New Testament writers assume their readers know it.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 21–22 dealt with holy people and holy offerings. Now comes holy time. Chapter 23 sets out the year, and chapter 24 turns to what goes on inside the tent every day and every week. A short and grim story about blasphemy closes the reading.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The list begins with the weekly Sabbath, which is the pattern for all the rest (23:3). The year then has two clusters of feasts.</p><p>The spring cluster comes first. Passover falls on the fourteenth day of the first month and leads into seven days of Unleavened Bread (23:5–8). When the barley is ripe, the first sheaf is waved before God on the day after the Sabbath, and no one eats the new crop until this has been done (<a href=\"#/bible/3/23/10\">23:9–14</a>). Seven weeks are counted from that day. On the fiftieth, two leavened loaves from the wheat harvest are offered (23:15–21). This is the Feast of Weeks, later called Pentecost from the Greek word for fifty. A line about leaving the field edges for the poor is placed here (23:22). The harvest festival is not to forget them.</p><p>The autumn cluster is all in the seventh month. Trumpets sound on the first day (23:23–25). The tenth is the Day of Atonement, a day of fasting and not a feast (23:26–32). From the fifteenth the people live for a week in shelters made of branches and are told to rejoice (<a href=\"#/bible/3/23/40\">23:33–43</a>). The booths recall the years in the wilderness.</p><p>So the year tells a story. It begins with rescue from Egypt, moves through the harvests God gives, and passes through repentance into joy.</p><p>Chapter 24 adds the daily lamp and the weekly bread, twelve loaves set out before God for the twelve tribes (24:1–9). Then a man with an Israelite mother and an Egyptian father curses God’s name during a fight (24:10–12). Moses waits for instruction. The sentence is death. The same passage lays down the rule of equal retaliation and says that one law applies to the foreigner and the native alike (24:13–23).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The word for feast is <a href=\"#/word/H4150\">moed</a>, an appointed time or meeting. It is the word in the name of the Tent of Meeting. The tent was the appointed place, and these are the appointed times.</p><p>The phrase about the day after the Sabbath (23:11) divided Jews in the time of Jesus. Sadducees took it to mean the Sunday after Passover. Pharisees took the Sabbath here to be the first festival day, so the sheaf was waved on the sixteenth of the month whatever the weekday. The date of Pentecost depended on the answer.</p><p>The rule of an eye for an eye (24:20) was a limit and not a licence. It capped punishment at the level of the injury and applied the same scale to rich and poor. Most interpreters think it was normally settled by payment, except in cases of murder.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>The Sabbath command (23:3) has been read in three main ways. Seventh-day Adventists and some others keep Saturday, since the command is in the Ten Commandments and Scripture never moves the day. The Reformed tradition, in the Westminster Confession, holds that the Sabbath continues as a moral duty and was moved to Sunday by the resurrection. Lutherans and many evangelicals hold with Colossians 2:16–17 that the Sabbath was a shadow fulfilled in Christ. On this view Sunday worship is a free and fitting custom. Catholic teaching says Sunday fulfils the Sabbath and is kept by attending Mass and resting.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Critical scholars have long argued that Israel’s feasts began as farming festivals, perhaps shared with Canaan, and were only later tied to the exodus. They note that the festival lists differ. Exodus 23 names three harvest feasts without dates. Leviticus 23 adds fixed days, Trumpets and the Day of Atonement.</p><p>Traditional scholars reply that a short list and a detailed list can come from the same period and serve different purposes. Passover is tied to the exodus in every source that mentions it. A farming people would naturally mark both harvest and history. Most of this evidence can be read either way, and the order in which the lists were written remains disputed.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Paul calls Christ the Passover lamb who has been sacrificed (1 Corinthians 5:7) and the firstfruits of those who have died (1 Corinthians 15:20–23). <a href=\"#/comm/MHC/3/23/4\">Matthew Henry on 23:4–14</a> observes that Jesus rose on the day the first sheaf was offered. The Spirit was given on the fiftieth day (Acts 2:1). At the Feast of Booths Jesus stood up and offered living water (John 7:2, 37–38). John says the Word made His dwelling among us, and the Greek verb he uses means to pitch a tent (John 1:14). Paul calls the festivals a shadow of things to come and says the substance belongs to Christ (Colossians 2:16–17).</p>"
+}
+],
+"carry": {"quote": "rejoice before the LORD your God for seven days", "ref": "Leviticus 23:40 (BSB)", "question": "God commanded His people to stop and rejoice; when did I last set time aside simply to be glad before Him?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "23:2 moed (H4150): appointed place, appointed time, meeting; the same word in ‘Tent of Meeting’ (1:1)", "source": "words 3 23:2, 1:1; lexicon H4150", "result": "ok"},
+{"claim": "23:10 the sheaf is omer (H6016), the first is reshit (H7225); 23:42 booths are sukkah (H5521) – read, not cited by name", "source": "words 3 23:10, 23:42; lexicon H6016, H7225, H5521", "result": "ok"},
+{"claim": "Matthew Henry: Jesus rose on the very day the firstfruits were offered (1 Corinthians 15:20)", "source": "MHC 3 23:4-14", "result": "ok"},
+{"claim": "1 Corinthians 5:7–8 is a cross-reference for 23:5; 1 Corinthians 15:20–23 for 23:10; Acts 2:1 for 23:16; John 7:2 and John 1:14 for 23:34; Matthew 5:38 for 24:20", "source": "xref 3 23:5, 23:10, 23:16, 23:34, 24:20", "result": "ok"},
+{"claim": "Dates and order of the feasts, the two leavened loaves, twelve loaves, the blasphemer and 24:22", "source": "data/bible/BSB/3 23–24", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 23:40", "result": "ok"},
+{"claim": "Sadducean and Pharisaic reckoning of 23:11; the positions on the Sabbath (Westminster Confession, Adventist, Lutheran, Catholic); critical and traditional views of the festival calendars; Colossians 2:16–17; John 7:37–38 – not in app data for these verses", "source": "none", "result": "kept – outside app sources"}
+]
+}
