@@ -1,0 +1,47 @@
+{
+"v": 1,
+"idx": 181,
+"ref": "Leviticus 25",
+"title": "Sabbath year and Jubilee",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>The bell that hangs in Philadelphia has a line from this chapter cast around its crown. The chapter describes a year, arriving once in a lifetime, when debts end, slaves go home and every family gets its land back. Jesus chose this language for His first recorded sermon in Nazareth.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 23 set out the weekly Sabbath and the yearly feasts. Chapter 25 extends the same rhythm of sevens to years and to the land itself. The heading places the speech on Mount Sinai (25:1). These laws are part of the covenant and could not be kept until Israel had fields to rest.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The land is to have a Sabbath. Every seventh year there is no sowing and no pruning. Whatever grows by itself is food for owner, servant, foreigner and animal alike (25:2–7).</p><p>Then come seven sevens of years. On the Day of Atonement in the forty-ninth year a ram’s horn is blown through the land and the fiftieth year is declared holy (<a href=\"#/bible/3/25/10\">25:8–12</a>). Liberty is proclaimed. Everyone returns to the family land and to the clan. The timing matters. Release among the people is announced on the day God releases them from their sins.</p><p>The rest of the chapter works out what this means. A sale of land is really a lease. The price is set by the number of harvests left before the Jubilee (25:13–17). The obvious question about food is answered with a promise that the sixth year will provide enough (25:18–22).</p><p>The principle beneath everything is in <a href=\"#/bible/3/25/23\">25:23</a>. The land belongs to God, and Israel lives on it as His tenants. So land can always be bought back. A relative may do it, or the seller himself, and at the Jubilee it returns in any case (25:24–28). Town houses inside walls are an exception, and Levite property has its own protection (25:29–34).</p><p>Three stages of poverty follow, each beginning with a brother who becomes poor. If he struggles, lend to him without interest (25:35–38). If he must sell his labour, treat him as a hired man and not as a slave, and free him at the Jubilee (25:39–43). If he sells himself to a foreigner, his family should buy him out (25:47–54). The reason given is that Israelites are God’s servants, brought out of Egypt, and cannot become anyone else’s property (25:42, 55).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The word Jubilee comes from <a href=\"#/word/H3104\">yovel</a>, a ram’s horn. The word for liberty is <a href=\"#/word/H1865\">deror</a>, a free flowing. It has a close relative in Akkadian. Mesopotamian kings issued occasional decrees, often at the start of a reign, that cancelled debts and freed debt-slaves. Israel’s version is different in one respect. It depends on a fixed calendar and not on a king’s goodwill.</p><p>The relative who buys back land or kin is the <a href=\"#/word/H1350\">gaal</a>, the kinsman-redeemer. Boaz acts in this role for Naomi’s family (Ruth 4:4–6), and Jeremiah does so for his cousin’s field (Jeremiah 32:7–8). The prophets use the same word for God as Israel’s Redeemer.</p><p>The social aim was to prevent permanent poverty. A family could fall on hard times for a generation but could not lose its land for good.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Two questions are fair. First, was the Jubilee ever kept? No narrative in the Old Testament describes one. Chronicles says the land was owed its missed Sabbaths during the exile (2 Chronicles 36:21), which implies long neglect. Some scholars conclude that the law is a late ideal. Others answer that the Mesopotamian release decrees show such practice was ancient and workable, and that a law can be authentic and still be ignored.</p><p>Second, 25:44–46 allows Israelites to hold foreigners as permanent slaves. This is a real difficulty. <a href=\"#/comm/CALVIN/3/25/44\">Calvin on 25:44</a> reads it as God permitting what was customary among the nations. Many interpreters place it with divorce, as a concession and not an ideal (Matthew 19:8). They point to protections elsewhere in the Law (Exodus 21:26–27; Deuteronomy 23:15–16). The direction of the chapter is that those whom God has redeemed cannot be owned. The New Testament extends that redemption to every nation, and Christians came to see that this undermines slavery. It took them far too long.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>In the synagogue at Nazareth Jesus read from Isaiah 61, which speaks of liberty for captives and the year of the LORD’s favour. Isaiah’s word for liberty is the deror of this chapter. Jesus then said the Scripture was fulfilled that day (Luke 4:16–21). He presented His own ministry as the Jubilee. <a href=\"#/comm/MHC/3/25/8\">Matthew Henry on 25:8–22</a> makes the same connection. The kinsman-redeemer had to be a relative. Hebrews says the Son shared our flesh and blood so that He could free us (Hebrews 2:14–15). Paul tells believers that they were bought at a price and should not become slaves of men (1 Corinthians 7:23).</p>"
+}
+],
+"carry": {"quote": "proclaim liberty in the land for all its inhabitants", "ref": "Leviticus 25:10 (BSB)", "question": "If everything I hold is on lease from God, what debt or grievance is He asking me to release?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "25:10 yovel (H3104): ram, ram’s horn; jubilee year", "source": "words 3 25:10; lexicon H3104", "result": "ok"},
+{"claim": "25:10 deror (H1865): a flowing, free run, liberty", "source": "words 3 25:10; lexicon H1865", "result": "ok"},
+{"claim": "25:25 gaal (H1350): to redeem, act as kinsman-redeemer", "source": "words 3 25:25; lexicon H1350", "result": "ok"},
+{"claim": "Matthew Henry links the Jubilee proclamation with Isaiah 61:2 and the preaching of Jesus", "source": "MHC 3 25:8-22", "result": "ok"},
+{"claim": "Calvin: what God here permits regarding strangers was customary among the Gentiles", "source": "CALVIN 3 25:44", "result": "ok"},
+{"claim": "Luke 4:16–21 and Isaiah 61:1–3 are cross-references for 25:10; Ruth 4:4–6, Jeremiah 32:7–8 and Hebrews 2:13–14 for 25:25; 2 Chronicles 36:21 for 25:4; 1 Corinthians 7:21–23 for 25:42 and 25:55", "source": "xref 3 25:10, 25:25, 25:4, 25:42, 25:55", "result": "ok"},
+{"claim": "The order of the chapter, the lease principle, the three stages of poverty, 25:44–46", "source": "data/bible/BSB/3 25", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 25:10", "result": "ok"},
+{"claim": "The Liberty Bell inscription; Akkadian cognate and Mesopotamian release decrees; Isaiah 61:1 uses deror; Exodus 21:26–27, Deuteronomy 23:15–16 and Matthew 19:8 – not in app data for these verses", "source": "none", "result": "kept – outside app sources"}
+]
+}
