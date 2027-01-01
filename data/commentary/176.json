@@ -1,0 +1,47 @@
+{
+"v": 1,
+"idx": 176,
+"ref": "Leviticus 15–16",
+"title": "Purity and the Day of Atonement",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Once a year one man took off his gold and jewels, put on plain linen, and walked behind the curtain with a bowl of blood and a pan of smoking incense. Nobody else was allowed in the tent while he was there. Leviticus 16 is the centre of the book and arguably of the whole Law. The letter to the Hebrews cannot be understood without it.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 11–14 have dealt with unclean food, childbirth and skin disease. Chapter 15 finishes the list with bodily discharges. Chapter 16 then answers the question all of these raise. If uncleanness and sin build up in the camp all year, how can a holy God go on living in the middle of it?</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 15 is arranged as a mirror. It covers a man’s long-term discharge (15:2–15), a man’s ordinary emission (15:16–18), a woman’s ordinary period (15:19–24) and a woman’s long-term bleeding (15:25–30). The ordinary cases need only washing and the passing of time. None of them is called sin. The purpose is stated in <a href=\"#/bible/3/15/31\">15:31</a>. The tabernacle stands among the people, and their uncleanness must not be carried into it.</p><p>Chapter 16 opens by recalling the deaths of Nadab and Abihu (16:1). Aaron may not come behind the veil whenever he likes (16:2). He comes once a year, washed and dressed in plain linen like a servant (16:4).</p><p>The ritual has three movements. First he offers a bull for himself and his house, and carries incense and the bull’s blood behind the veil. The smoke screens the cover of the ark while he sprinkles the blood (16:11–14). Then he does the same with the blood of a goat for the people. This cleanses the inner room, the tent and the altar of a year’s defilement (16:15–19). Then he takes a second goat, which is alive. He lays both hands on its head, confesses over it all the sins of Israel, and has it led into the wilderness (<a href=\"#/bible/3/16/21\">16:20–22</a>). One goat dies and the other carries the sins away. The two together make one picture.</p><p>Afterwards Aaron changes back into his regular garments and offers the burnt offerings, and the carcasses of the sin offerings are burned outside the camp (16:23–28). The chapter closes by fixing the date, the tenth day of the seventh month. On that day the people fast and do no work (16:29–34).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The verb for making atonement is <a href=\"#/word/H3722\">kipher</a>, which means to cover, purge or atone. The lid of the ark takes its name from it, <a href=\"#/word/H3727\">kapporet</a>, the place of atonement. Jews still keep this day as Yom Kippur.</p><p>In Hebrew the second goat is “for <a href=\"#/word/H5799\">Azazel</a>” (16:8), and no one is sure what that means. One old reading takes it as the goat that goes away. The Vulgate reads it this way, and so did Tyndale, who coined the word scapegoat. Some rabbis took it as the name of a rocky place. Others, including <a href=\"#/comm/KD/3/16/6\">Keil and Delitzsch on 16:6–10</a>, think it names a personal being of the desert, since it stands parallel to “for the LORD”. On that view the goat is not a sacrifice to anyone. Sin is being sent back where it belongs. <a href=\"#/comm/MHC/3/16/20\">Matthew Henry on 16:20–28</a> reads the lost goat as a sign that Israel’s sins would be looked for and not found.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Critical scholars since Wellhausen have often dated this chapter after the exile. Their chief argument is silence. The histories and prophets never describe the day, and when Nehemiah 8–9 narrates the seventh month in detail it is not mentioned. Many also see several layers of editing in the chapter.</p><p>Defenders of an early date reply that silence proves little, since the histories pass over most of the ritual calendar. They add that rites of this type are very old. Hittite texts send off animals loaded with a community’s evil, and the Babylonian new year included a purging of the temple. The form of the chapter therefore fits the second millennium well enough. What cannot be shown from outside the Bible is how regularly the day was kept before the exile.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Hebrews 9–10 is a commentary on this chapter. The high priest went in once a year with blood that was not his own. Christ entered the true holy place once for all with His own blood (Hebrews 9:7, 11–12, 24–26). The yearly repetition showed that the problem was not yet solved (Hebrews 10:1–4). The sin offerings were burned outside the camp, and Jesus suffered outside the gate (Hebrews 13:11–12). When He died the temple veil tore (Matthew 27:51), and believers are now told to go in with confidence (Hebrews 10:19–22). The bleeding woman of Mark 5:25–34 lived under 15:25–27 for twelve years. She touched Him and was healed, and He was not defiled.</p>"
+}
+],
+"carry": {"quote": "you will be clean from all your sins before the LORD", "ref": "Leviticus 16:30 (BSB)", "question": "Is there a sin I keep carrying back into the camp that Christ has already carried away?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "16:30 ‘make atonement’ is kipher (H3722): to cover, purge, make atonement", "source": "words 3 16:30; lexicon H3722", "result": "ok"},
+{"claim": "16:2 kapporet (H3727): mercy seat, place of atonement", "source": "words 3 16:2; lexicon H3727", "result": "ok"},
+{"claim": "16:8 azazel (H5799): entire removal, scapegoat; meaning uncertain", "source": "words 3 16:8; lexicon H5799", "result": "ok"},
+{"claim": "Keil and Delitzsch: Azazel must be a personal being set opposite the LORD; they reject the ‘place’ and ‘departing goat’ readings and name the Vulgate for the latter", "source": "KD 3 16:6-10", "result": "ok"},
+{"claim": "Matthew Henry: the losing of the goat signified that Israel’s sins should be sought for and not found (Jeremiah 50:20)", "source": "MHC 3 16:20-28", "result": "ok"},
+{"claim": "Hebrews 9:7, 9:25 and 10:19–20 and Matthew 27:51 are cross-references for 16:2; Hebrews 13:11–14 for 16:27; Hebrews 10:1–2 for 16:30; Mark 5:25 for 15:25", "source": "xref 3 16:2, 16:27, 16:30, 15:25", "result": "ok"},
+{"claim": "Structure of chapter 15, order of the rites in chapter 16, the date and fast (16:29–31)", "source": "data/bible/BSB/3 15–16", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 16:30", "result": "ok"},
+{"claim": "Wellhausen’s late dating and the silence of Nehemiah 8–9; Hittite elimination rites and the Babylonian new-year temple purging; Tyndale’s coinage of ‘scapegoat’ – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
