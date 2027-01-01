@@ -1,0 +1,49 @@
+{
+"v": 1,
+"idx": 182,
+"ref": "Leviticus 26–27",
+"title": "Blessings, curses, vows",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Ancient treaties ended with a list of what would happen if the vassal kept faith and what would happen if he did not. Leviticus ends in the same way, with one difference that no treaty of the time can match. After the worst has been threatened, the great King promises that He will still not let His people go.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapter 25 gave the land its Sabbaths and Israel its Jubilee. The covenant made at Sinai is now sealed with its consequences in chapter 26. Chapter 27 is an appendix on vows and gifts. With it the speech that began at the tent in 1:1 comes to an end.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Two commands, against idols and for the Sabbath, stand for the whole Law (26:1–2). Then come the blessings (26:3–13). They include rain in season, harvests that overlap, peace, and a few putting many to flight. The climax is God’s presence. He will make His dwelling among them and walk among them (<a href=\"#/bible/3/26/12\">26:11–12</a>). The language recalls Eden.</p><p>The curses are three times as long (26:14–39). They come in five waves, and each opens with some form of “if you still will not listen”: disease and defeat, drought, wild animals, siege and famine, and at last ruin and exile. The repetition shows the purpose. Each wave is discipline meant to turn the people back (26:23), and God moves to the next only when the last has failed. In exile the land finally gets the Sabbath years it was denied (26:34–35).</p><p>Then the turn (26:40–45). If they confess, and if their hearts are humbled, God will remember His covenant. The fathers are named in reverse order as Jacob, Isaac and Abraham, which takes the reader back to the first promise. Even in the enemy’s land He will not reject them completely (<a href=\"#/bible/3/26/44\">26:44</a>).</p><p>Chapter 27 deals with things people promise to God. A person vowed to Him is redeemed at a set price by age and sex, and the price is reduced for the poor (27:1–8). Vowed animals, houses and fields follow, with land priced by the years left to the Jubilee (27:9–25). Firstborn animals cannot be vowed, because they are already His (27:26). The tithe belongs to Him as well (27:30–33). The book that opened with offerings ends with them.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>One Hebrew word runs through the curses. It is <a href=\"#/word/H7147\">qeri</a>, which means hostility or contrariness, and it is found in the Old Testament only in this chapter. If Israel walks contrary to God, He will walk contrary to them (26:23–24). The verb answers the promise in 26:12 that He would walk among them.</p><p>The prices in chapter 27 do not measure human worth. They reflect the market value of labour in a farming economy. That explains why a man in his working years is set highest and why the old and the very young are set low.</p><p>Chronicles reads the exile through this chapter. It says the land kept Sabbath for seventy years (2 Chronicles 36:21). <a href=\"#/comm/MHC/3/26/40\">Matthew Henry on 26:40–46</a> notes that the word covenant is said three times in 26:42, as a sign that God does not forget it.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Is the tithe of 27:30 binding on Christians? Many Baptist, Pentecostal and Reformed teachers say a tenth remains the baseline. They note that it is older than Moses (Genesis 14:20) and that Jesus did not set it aside (Matthew 23:23). Lutheran teaching, Catholic teaching and that of many evangelicals is that the New Testament sets no percentage. It asks for generous and willing giving (2 Corinthians 9:7).</p><p>The promise of 26:44–45 is also read in two ways. Some see it fulfilled in the return from Babylon and then in the church. Others, following Romans 11:28–29, expect a future turning of the Jewish people as well.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>The curses describe siege, deportation and an empty land so exactly that many critical scholars date the chapter to the exile itself, as history written in the form of a warning. They also point to its close links with Ezekiel.</p><p>Against this, treaties from the second and first millennia before Christ, both Hittite and Assyrian, end with similar curses. Famine, siege, cannibalism and deportation are the standard threats, and empires had been deporting peoples for centuries before 586. On this view Ezekiel is quoting an older text. The treaty evidence shows that the form is ancient. It cannot settle when this chapter was written.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Paul quotes the promise of 26:12 and applies it to the church as God’s temple (2 Corinthians 6:16). John hears it again at the end of all things, when God’s dwelling is with His people (Revelation 21:3). Between the two stands the incarnation, when the Word came to dwell among us (John 1:14). The curses are addressed too. Paul says Christ redeemed us from the curse of the Law by becoming a curse for us (Galatians 3:13). Leviticus asks how a holy God can live with a sinful people, and the New Testament gives its answer in Him.</p>"
+}
+],
+"carry": {"quote": "I will walk among you and be your God", "ref": "Leviticus 26:12 (BSB)", "question": "When God has been resisting me, have I taken it as rejection or as His way of calling me back?"},
+"book_end": "This reading completes Leviticus. Next comes Numbers, where the people are counted, the camp is arranged around the tabernacle, and Israel finally leaves Sinai for the promised land.",
+"doorways": [],
+"checks": [
+{"claim": "26:21 qeri (H7147): opposition, contrariness, hostile encounter", "source": "words 3 26:21; lexicon H7147", "result": "ok"},
+{"claim": "26:12 ‘walk among you’ uses halakh (H1980), glossed ‘walk about’; 26:11 ‘dwelling’ is mishkan (H4908)", "source": "words 3 26:11–12; lexicon H1980, H4908", "result": "ok"},
+{"claim": "Matthew Henry: the word covenant is thrice repeated in 26:42 to show God is ever mindful of it; the fathers are named in ascending order", "source": "MHC 3 26:40-46", "result": "ok"},
+{"claim": "2 Corinthians 6:16 is a cross-reference for 26:12; Revelation 21:3 for 26:11; 2 Chronicles 36:21 for 26:34; Matthew 23:23 and Genesis 14:20 for 27:30; Romans 11:2 and 11:26 for 26:44", "source": "xref 3 26:12, 26:11, 26:34, 27:30, 26:44", "result": "ok"},
+{"claim": "Five waves of curses (26:16, 18, 21, 23–24, 27–28); the turn at 26:40; valuations and the reduction for the poor (27:8); 27:26, 27:30", "source": "data/bible/BSB/3 26–27", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 26:12", "result": "ok"},
+{"claim": "qeri occurs only in Leviticus 26; Hittite and Assyrian treaty curses; critical dating and links with Ezekiel; positions on the tithe; Galatians 3:13, John 1:14, Romans 11:28–29 and 2 Corinthians 9:7 – not in app data for these verses", "source": "none", "result": "kept – outside app sources"}
+]
+}
