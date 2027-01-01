@@ -1,0 +1,46 @@
+{
+"v": 1,
+"idx": 177,
+"ref": "Leviticus 17–18",
+"title": "Blood and sexual ethics",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A hunter in the hills brings down a gazelle. Before he carries it home he must drain the blood on the ground and cover it with earth. That small act opens one of the most contested readings in Leviticus. These chapters claim God’s authority over the butcher’s knife and over the bedroom, and they give a reason for both.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>The Day of Atonement in chapter 16 cleansed the sanctuary at the centre of the camp. From chapter 17 the book turns outward, from the priests’ work to the daily life of the whole people. Scholars call chapters 17–26 the Holiness Code, after the refrain that Israel is to be holy because God is holy.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 17 is about blood. In the wilderness, any ox, sheep or goat that is killed must be brought to the tent as a peace offering (17:3–7). The stated reason is that people had been sacrificing in the open fields to goat demons. Private slaughter was being used for rival worship. All sacrifice therefore belongs at one altar (17:8–9).</p><p>Next comes the ban on eating blood, with its explanation (<a href=\"#/bible/3/17/11\">17:10–12</a>). The life of a creature is in its blood, and God has assigned blood to the altar to make atonement. Blood is set apart because it has this one use. Even game that cannot be offered must have its blood poured out and covered (17:13–14). The direction of the gift is important. God says He has given the blood to Israel. Atonement is something He provides.</p><p>Chapter 18 is framed like a treaty. It opens and closes with “I am the LORD your God” (18:2, 30). Israel is to copy neither Egypt behind them nor Canaan ahead (18:3), and is promised life in God’s statutes (<a href=\"#/bible/3/18/5\">18:5</a>). Then come the prohibitions. Sexual relations are forbidden with close relatives by blood and by marriage (18:6–18), during menstruation (18:19), and with a neighbour’s wife (18:20). Children are not to be given to Molech (18:21). Intercourse between men and with animals is forbidden (18:22–23).</p><p>The closing warning is severe (18:24–30). These practices defiled the land, and it is vomiting out its inhabitants. Israel is told it will be expelled in the same way if it follows them. The standard is applied to the nations and to Israel alike.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The word for life in 17:11 is <a href=\"#/word/H5315\">nephesh</a>: soul, self, life, a living being. The blood makes atonement by means of the life in it. One life is given for another.</p><p>The incest list protects the household. An Israelite home held three or four generations with in-laws and servants, and the list names the women a man lived near. Egypt’s royal house practised brother–sister marriage. The texts from Ugarit show Canaanite gods behaving in ways this chapter forbids.</p><p>The laws reach back into Genesis. Abraham married his half-sister and Jacob married two sisters, and both are now ruled out (18:9, 18). Critical scholars take this as a sign that the laws are later than the stories. Traditional readers take it as a sign that the stories were not rewritten to fit the law.</p><p>Henry VIII’s case for annulling his marriage rested on 18:16, and the Pope’s theologians answered him from Deuteronomy 25:5.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Christians read three verses differently.</p><p>On 18:5, Paul quotes the promise of life in Romans 10:5 and Galatians 3:12. Lutheran and many Reformed readers hear in it the principle of law: do, and live. They contrast this with faith, as <a href=\"#/comm/MHC/3/18/1\">Matthew Henry on 18:1–5</a> does. Catholic, Wesleyan and other readers stress that in Leviticus the words are spoken to a people already redeemed from Egypt. On their reading Paul opposes a misuse of the Law and not the Law.</p><p>On 18:22, Catholic, Orthodox and most Protestant churches teach that the verse states a lasting moral norm. They point out that the chapter holds the nations to it as well (18:24–27) and that the New Testament repeats it (Romans 1:26–27; 1 Corinthians 6:9). Some churches and scholars in recent decades argue that the verse addresses cultic or exploitative acts, or that it belongs with purity rules such as 18:19 that Christians no longer keep.</p><p>On blood, <a href=\"#/comm/MHC/3/17/10\">Matthew Henry on 17:10–16</a> holds the ban ended when Christ’s blood replaced the sacrifices. Eastern churches long kept it, on the strength of Acts 15:20.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Hebrews draws the principle from this chapter that without shed blood there is no forgiveness (Hebrews 9:22). At the Last Supper Jesus took a cup and called it His blood of the covenant, poured out for many (Matthew 26:28). For disciples raised on Leviticus 17 this was startling. The life that belonged only on the altar was His own, and He was giving it. The apostles speak of redemption through His blood (Ephesians 1:7). When a lawyer asked Him about eternal life, Jesus answered with an echo of 18:5 (Luke 10:28), and then told the story of the Good Samaritan.</p>"
+}
+],
+"carry": {"quote": "For the life of the flesh is in the blood", "ref": "Leviticus 17:11 (BSB)", "question": "God says He gave the blood for atonement; do I live today as someone who earned his place or as someone who was given it?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "17:11 ‘life’ is nephesh (H5315): soul, self, life, living being", "source": "words 3 17:11; lexicon H5315", "result": "ok"},
+{"claim": "17:7 ‘goat demons’ is sair (H8163), glossed goat idols; lexicon: satyr", "source": "words 3 17:7; lexicon H8163", "result": "ok"},
+{"claim": "Matthew Henry: Paul quotes 18:5 twice as opposite to the faith of the gospel (Romans 10:5; Galatians 3:12)", "source": "MHC 3 18:1-5", "result": "ok"},
+{"claim": "Matthew Henry: the reason for abstaining from blood is superseded now that Christ’s blood makes atonement", "source": "MHC 3 17:10-16", "result": "ok"},
+{"claim": "Hebrews 9:22, Matthew 26:28 and Ephesians 1:7 are cross-references for 17:11; Romans 10:5, Galatians 3:12 and Luke 10:28 for 18:5; Romans 1:26–27 and 1 Corinthians 6:9 for 18:22; Deuteronomy 25:5 for 18:16; Acts 15:20 for 17:10", "source": "xref 3 17:11, 18:5, 18:22, 18:16, 17:10", "result": "ok"},
+{"claim": "Order and content of the prohibitions; the framing formula in 18:2 and 18:30; the land vomiting out its inhabitants", "source": "data/bible/BSB/3 17–18", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 17:11", "result": "ok"},
+{"claim": "The term Holiness Code; Egyptian royal sibling marriage; Ugaritic texts; Henry VIII and 18:16; Abraham and Jacob (Genesis 20:12; 29); summaries of the traditions’ positions – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
