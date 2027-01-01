@@ -1,0 +1,42 @@
+{
+"v": 1,
+"idx": 175,
+"ref": "Leviticus 13–14",
+"title": "Skin disease and cleansing",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>When a man with a skin disease knelt in front of Jesus, Jesus touched him, healed him, and sent him to a priest with the offering Moses commanded. These are the chapters He meant. They are long and clinical, and they are easier to read once you see the man at the centre of them, living outside the camp and waiting to come home.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 11–12 began the priests’ teaching on clean and unclean with food and childbirth. Now it reaches the most feared case, a condition that could put a person out of the community for years. Chapter 13 is diagnosis, and chapter 14 is the way back.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>Chapter 13 works through case after case: a swelling, a rash, a boil, a burn, a sore on the scalp, a bald patch (13:1–44). The priest is an inspector here and does not heal anyone. He looks for a few signs. Is the mark deeper than the skin? Has the hair in it turned white? Is there raw flesh? Is it spreading? When he cannot tell, he isolates the person for seven days and looks again. The process is slow on purpose, and many verdicts are “clean”. Ordinary rashes and baldness are named so that no one is put out needlessly (13:38–41).</p><p>Two verses describe what the verdict meant (<a href=\"#/bible/3/13/45\">13:45–46</a>). The sufferer tears his clothes, lets his hair hang loose, covers his mouth, and calls out a warning to anyone who comes near. He lives alone outside the camp. Torn clothes and loose hair are mourning customs. He mourns for himself.</p><p>The same word is then applied to cloth and leather with green or red marks, which are tested in the same way (13:47–59).</p><p>Chapter 14 assumes the person has recovered. The ritual does not cure him. It brings him back, in three stages. First the priest goes out to him (<a href=\"#/bible/3/14/3\">14:3</a>). Two birds are brought. One is killed over fresh water, and the other is dipped in the blood and set free over the open field (14:4–7). Then he washes, shaves, and waits seven days inside the camp but outside his tent (14:8–9). On the eighth day he brings offerings, and the priest puts blood and then oil on his right ear, thumb and big toe (14:14–18). Only priests were marked this way, at their ordination (8:23–24). A cheaper set of offerings is allowed for the poor (14:21–32).</p><p>Houses come last (14:33–53). Before the priest inspects a suspect wall he orders the house emptied, so that the family’s belongings are not condemned with it (14:36). A cleared house gets the same rite of two birds.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The Hebrew word is <a href=\"#/word/H6883\">tsaraat</a>. Older English Bibles say leprosy, following the Greek translation, but this is not the modern disease of that name. The symptoms do not match Hansen’s disease. No single illness affects skin, wool, leather and plaster. The word covers a family of scaly or spreading conditions, and in cloth and walls it means mould or mildew. The concern is ritual, not contagion. <a href=\"#/comm/MHC/3/13/38\">Matthew Henry on 13:45–46</a> already noted that the cry of “unclean” warned of ceremonial defilement, not infection.</p><p>Why was it treated so gravely? When Miriam was struck, Aaron begged that she not be left like someone dead (Numbers 12:12). Flaking skin looked like a body decaying, and death could not come near the place where God lived.</p><p>Cedar, scarlet yarn and hyssop appear again in the rite for contact with a corpse (Numbers 19:6). The fresh water of 14:5 is literally living water, <a href=\"#/word/H2416\">chay</a>, drawn from a spring. David has this ritual in mind when he asks to be cleansed with hyssop (Psalm 51:7).</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>The law could identify this condition and shut it out. It could certify a recovery, but it had no power to heal. In the Old Testament only God removes it, as with Miriam and Naaman. So when Jesus touches a man with the disease and he is clean at once, and Jesus then sends him to the priest as a testimony (Mark 1:40–44), the priests are being handed evidence. Under chapter 13 the touch should have made Jesus unclean, and the opposite happened. He lists the cleansing of such people among the signs of who He is (Matthew 11:5). The priest went outside the camp to meet the outcast, and Hebrews says Jesus suffered there (Hebrews 13:12–13).</p>"
+}
+],
+"carry": {"quote": "The priest is to go outside the camp to examine him", "ref": "Leviticus 14:3 (BSB)", "question": "Who around me is living outside the camp, and what would it cost me to go out to them as Jesus did?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "13:2 tsaraat (H6883): malignant skin disease in people; mildew or mould in clothing and buildings", "source": "words 3 13:2; lexicon H6883", "result": "ok"},
+{"claim": "14:5 ‘fresh’ water is chay (H2416): living; flowing, fresh (of water)", "source": "words 3 14:5; lexicon H2416", "result": "ok"},
+{"claim": "Matthew Henry: the leprosy was not catching; the touch brought ceremonial uncleanness", "source": "MHC 3 13:38-46", "result": "ok"},
+{"claim": "Matthew Henry on 14:1–9 was read (the priest goes out to the leper; the birds and John 19:34); not cited in the text", "source": "MHC 3 14:1-9", "result": "ok"},
+{"claim": "Mark 1:40–44 is a cross-reference for 14:2; Matthew 11:5 for 14:3; Numbers 19:6 and Psalm 51:7 for 14:4; Leviticus 8:23–24 for 14:14", "source": "xref 3 14:2, 14:3, 14:4, 14:14", "result": "ok"},
+{"claim": "Diagnostic signs, seven-day isolation, 13:45–46, the three stages of cleansing and the emptied house (14:36)", "source": "data/bible/BSB/3 13–14", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 14:3", "result": "ok"},
+{"claim": "tsaraat is not Hansen’s disease; Numbers 12:12; Hebrews 13:12–13; Naaman – not in app data for these verses", "source": "none", "result": "kept – outside app sources"}
+]
+}
