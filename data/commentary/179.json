@@ -1,0 +1,46 @@
+{
+"v": 1,
+"idx": 179,
+"ref": "Leviticus 21–22",
+"title": "Holy priests",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>A priest whose father-in-law had died could not help carry the body. The high priest could not attend even his own mother’s burial. These chapters ask more of those who stand nearest the altar than of anyone else in Israel. They end with rules about the animals that were brought there, and the New Testament writers had those rules in mind when they described Jesus.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Chapters 19–20 called the whole nation to be holy in ordinary life. The camera now moves back toward the centre of the camp. If the people are held to a standard, the priests are held to a higher one, and the high priest to the highest. The offerings themselves are dealt with last.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The chapters climb in steps, and each step ends with God’s statement that He is the LORD who sanctifies.</p><p>Ordinary priests come first (21:1–9). Contact with the dead made a person unclean, so a priest may attend burials only for his closest family. He may not adopt pagan mourning customs. He may not marry a prostitute or a divorced woman. The reason is given twice. He presents the food of his God (21:6, 8).</p><p>The high priest comes next (<a href=\"#/bible/3/21/10\">21:10–15</a>). He may not mourn at all, not even for a parent, and he may not leave the sanctuary to do so. He must marry a virgin from his own people. The anointing oil on his head outranks every family tie.</p><p>Then come the priests with physical defects (21:16–23). A blind, lame or injured descendant of Aaron may not serve at the altar or approach the veil. He remains a priest. He eats the holy food, even the most holy (21:22). His place and his living are protected, and only the public office at the altar is withheld.</p><p>Chapter 22 guards the holy food. A priest who is unclean must wait until evening and wash before he eats it (22:1–9). Only his household may share it. A slave he owns is included, and a hired worker or a guest is not (22:10–16).</p><p>Finally the animals (22:17–30). An offering must be whole, with no blindness, injury or sores. The list of animal defects matches the list for priests almost item by item. Two short rules show restraint. A newborn stays seven days with its mother, and a mother and her young are not killed on the same day (22:27–28).</p><p>The section closes with its purpose. God’s name is not to be profaned, and He is to be shown as holy among His people (22:31–33).</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>Two words run through both chapters. A defect is a <a href=\"#/word/H3971\">mum</a>, a blemish or spot. The acceptable animal is <a href=\"#/word/H8549\">tamim</a>, meaning complete, whole and sound. The logic is symbolic. The sanctuary was a picture of life with God as it was meant to be, and the priest and the offering both had to represent that wholeness. The rule is not a verdict on anyone’s worth. <a href=\"#/comm/MHC/3/21/16\">Matthew Henry on 21:16–24</a> notes that such priests were still fed from the altar, and draws the lesson that no one should be mistreated for a natural infirmity.</p><p>The modern reader may still find the passage hard, and it is fair to say so. The prophets expected a day when the excluded would be gathered in (Isaiah 56:3–7).</p><p>Malachi shows how the animal rules were broken. He accuses the priests of accepting blind and lame animals that no governor would take as a gift (Malachi 1:8).</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Do these chapters describe a pattern for Christian ministry? Catholic and Orthodox teaching sees continuity. There is an ordained priesthood set apart for the altar, and a stricter discipline goes with it. The Latin church requires celibacy of most priests. The Orthodox ordain married men and choose bishops from among monks. Both note that Israel’s priests married, so that celibacy is a discipline and not a doctrine. Protestant churches generally hold that the Aaronic priesthood was fulfilled in Christ and passed to no clergy. All believers are priests (1 Peter 2:9). Ministers are held to a high standard on other grounds, such as 1 Timothy 3:2.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Hebrews describes Jesus as the high priest these chapters look for. He is holy, innocent, unstained and set apart (Hebrews 7:26). Peter describes Him as the offering they require, a lamb without blemish or spot (1 Peter 1:19). He is both the priest and the sacrifice. The high priest could not go near a dead body. Jesus took a dead girl by the hand and touched a young man’s bier, and both lived. After He cleared the temple, the blind and the lame came to Him there and He healed them (Matthew 21:14). Paul says Christ will present the church to Himself without blemish (Ephesians 5:27).</p>"
+}
+],
+"carry": {"quote": "I am the LORD who sanctifies you", "ref": "Leviticus 22:32 (BSB)", "question": "Do I give God what is whole and costly, or what I would not miss?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "21:17 and 22:21 mum (H3971): blemish, spot, defect", "source": "words 3 21:17, 22:21; lexicon H3971", "result": "ok"},
+{"claim": "22:21 tamim (H8549): complete, whole, entire, sound", "source": "words 3 22:21; lexicon H8549", "result": "ok"},
+{"claim": "Matthew Henry: blemished priests still ate of the altar; none must be abused for natural infirmities", "source": "MHC 3 21:16-24", "result": "ok"},
+{"claim": "Hebrews 7:26 is a cross-reference for 21:17; 1 Peter 1:19 and Malachi 1:8 for 22:20; 1 Timothy 3:2 for 21:17–18", "source": "xref 3 21:17, 21:18, 22:20", "result": "ok"},
+{"claim": "Matthew 21:14, Isaiah 56:3–7, Ephesians 5:27 and 1 Peter 2:9 are not listed for these verses in the cross-reference data", "source": "xref 3 21–22", "result": "kept – standard connections outside the xref lists"},
+{"claim": "Mourning limits, marriage rules, 21:22, household eating rules, animal defects, 22:27–28", "source": "data/bible/BSB/3 21–22", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 22:32", "result": "ok"},
+{"claim": "Catholic, Orthodox and Protestant positions on priesthood and celibacy; Jesus raising Jairus’s daughter and the widow’s son (Mark 5:41; Luke 7:14) – not in app data for these verses", "source": "none", "result": "kept – outside app sources"}
+]
+}
