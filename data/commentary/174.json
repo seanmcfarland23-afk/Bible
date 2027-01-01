@@ -1,0 +1,51 @@
+{
+"v": 1,
+"idx": 174,
+"ref": "Leviticus 11–12",
+"title": "Clean and unclean",
+"date": "2027-01-01",
+"kind": "new",
+"finished_book": null,
+"greeting": "Good morning, sir.",
+"hook": "<p>Camel, rock badger, pig, vulture, gecko. Leviticus 11 reads like a naturalist’s field list with a verdict beside each entry. Every Israelite kitchen ran by it, and it turned each meal into a reminder of who the family belonged to. Then comes a short chapter that explains the two birds Mary carried to the temple.</p>",
+"sections": [
+{
+"h": "Where we are",
+"html": "<p>Nadab and Abihu have just died, and God has told Aaron that a priest’s work is to distinguish clean from unclean and to teach Israel the difference (10:10–11). Chapters 11–15 are that teaching. They begin with food and move on to birth, skin, houses and the body.</p>"
+},
+{
+"h": "Walking through the passage",
+"html": "<p>The chapter sorts animals by where they live. On land, an animal is clean if it has a fully split hoof and chews the cud (11:2–8). Four borderline cases are named because each passes only one test: camel, rock badger, hare and pig. In water, fins and scales are required (11:9–12). For birds there is no rule, only a list of about twenty to avoid, mostly hunters and scavengers (11:13–19). Winged insects are out, except the locust family with jointed legs for hopping (11:20–23).</p><p>The second half turns from eating to touching (11:24–40). A carcass makes a person unclean until evening. If a dead lizard or mouse falls into a clay pot, the pot is broken. A spring or a cistern stays clean, and so does dry seed. The rules are practical and limited. Uncleanness here lasts a day and is removed by washing and waiting.</p><p>The reason comes at the end (<a href=\"#/bible/3/11/44\">11:44–45</a>). God is holy, He brought Israel out of Egypt to be their God, and so they are to be holy. The closing verse names the skill being taught, which is to distinguish (11:47).</p><p>Chapter 12 is brief. After bearing a son a woman is unclean for seven days, the boy is circumcised on the eighth, and she waits thirty-three more days before touching holy things (12:2–4). For a daughter both periods are doubled (12:5). Then she brings a lamb and a bird, or two birds if she cannot afford a lamb (<a href=\"#/bible/3/12/8\">12:6–8</a>). No reason is given for the doubling, and none of the proposed explanations is secure.</p>"
+},
+{
+"h": "Behind the text",
+"html": "<p>The word for unclean is <a href=\"#/word/H2931\">tame</a>. It describes a ritual state, and it is not a word for sin. Burying a parent made a person unclean, and so did giving birth, which God had commanded and blessed. The likely link in chapter 12 is the loss of blood, which Leviticus treats as life itself.</p><p>Why these animals? The text never says. <a href=\"#/comm/MHC/3/11/1\">Matthew Henry on 11:1–8</a> gives the older answers: the forbidden meats were unwholesome, and a separate diet kept Israel from easy fellowship with idolaters. The anthropologist Mary Douglas argued that clean animals are those that fit their class neatly, so that the menu itself pictured wholeness. Jacob Milgrom thought the system taught reverence for life by narrowing what could be killed for food. Archaeology adds one detail. Pig bones are scarce in the early Israelite hill villages and common in Philistine towns nearby.</p>"
+},
+{
+"h": "How Christians have read it",
+"html": "<p>Most traditions hold that the food laws ended with Christ, on the strength of Mark 7:19, Acts 10 and Romans 14. Seventh-day Adventists keep the clean and unclean distinction, noting that it is older than Sinai (Genesis 7:2). Ethiopian Orthodox Christians have long abstained from pork. Chapter 12 left its mark in the rite once called the churching of women, which Catholic, Orthodox and Anglican churches recast as a thanksgiving after childbirth.</p>"
+},
+{
+"h": "Can this be trusted?",
+"html": "<p>Sceptics point to three errors. Hares and rock badgers do not chew the cud (11:5–6). The bat is listed with birds (11:19). Insects are said to walk on four legs (11:20). Taken as modern zoology, all three are wrong.</p><p>The reply is that the chapter classifies by what a herdsman sees. Hares and hyraxes work their jaws constantly, and hares do re-eat partly digested food. The category in 11:13 is <a href=\"#/word/H5775\">oph</a>, which means flying creatures and includes insects. The phrase about all fours is an idiom for creeping, and 11:21 counts the locust’s jumping legs separately. What does remain uncertain is the identity of several birds in the list. Translations differ, and the app’s own lexicon doubts that the animal in 11:6 is a hare.</p>"
+},
+{
+"h": "Seeing Jesus",
+"html": "<p>Luke says that Mary and Joseph brought a pair of birds when her days of purification were complete (Luke 2:22–24). That is the offering of 12:8, the one for a family that could not afford a lamb. Jesus grew up in a poor and observant home. Later He taught that defilement comes from the heart, and Mark adds that this made all foods clean (Mark 7:19). Peter’s vision of the animals in Acts 10 opened the church to Gentiles. Peter still quotes the heart of this chapter to Christians (1 Peter 1:15–16). The menu changed, and the call to holiness did not.</p>"
+}
+],
+"carry": {"quote": "consecrate yourselves, therefore, and be holy, because I am holy", "ref": "Leviticus 11:44 (BSB)", "question": "Israel was reminded of God at every meal; what ordinary, daily act could remind me today that I belong to Him?"},
+"book_end": null,
+"doorways": [],
+"checks": [
+{"claim": "11:4 ‘unclean’ is tame (H2931): unclean, impure, ritually", "source": "words 3 11:4; lexicon H2931", "result": "ok"},
+{"claim": "11:13 ‘birds’ is oph (H5775): flying creatures, fowl, insects", "source": "words 3 11:13; lexicon H5775", "result": "ok"},
+{"claim": "11:6 arnevet (H768): the word list glosses it ‘hare’; the lexicon says the exact meaning is unknown because no hare chews the cud", "source": "words 3 11:6; lexicon H768", "result": "kept – ‘hare’ kept as the usual rendering, and the lexicon’s doubt is reported in the text"},
+{"claim": "Matthew Henry: forbidden meats were unwholesome, and the diet kept Israel apart from idolatrous neighbours", "source": "MHC 3 11:1-8", "result": "ok"},
+{"claim": "Matthew Henry on 12:6–8 connects the two birds with Luke 2:22–24 and the poverty of Jesus’ parents (read; not cited by name)", "source": "MHC 3 12:6-8", "result": "ok"},
+{"claim": "Luke 2:22–24 is a cross-reference for 12:8; 1 Peter 1:15–16 for 11:44; Mark 7:15–19 and Acts 10:12–14 for 11:2", "source": "xref 3 12:8, 11:44, 11:2", "result": "ok"},
+{"claim": "Animal lists, carcass rules, clay pot, spring and seed, and the periods of 7+33 and 14+66 days", "source": "data/bible/BSB/3 11–12", "result": "ok"},
+{"claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)", "source": "data/bible/BSB/3 11:44", "result": "ok"},
+{"claim": "Mary Douglas and Jacob Milgrom on the food laws; pig bones in Israelite and Philistine sites; hares re-eating food; Adventist and Ethiopian practice; churching of women – not in app data", "source": "none", "result": "kept – outside app sources"}
+]
+}
