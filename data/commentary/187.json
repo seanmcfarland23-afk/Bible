@@ -1,0 +1,92 @@
+{
+ "v": 1,
+ "idx": 187,
+ "ref": "Numbers 8–10",
+ "title": "Levites, Passover, departure",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>Israel has been camped at the foot of Sinai for almost a year. The Law has been given, the tent built and the army counted. In this reading two silver trumpets sound, the cloud lifts, and a whole nation gets up and walks.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>Chapter 7 recorded the leaders’ gifts for the new altar and ended with God speaking to Moses from above the ark. These three chapters finish the preparations at Sinai. At <a href=\"#/bible/4/10/11\">10:11</a> the first great section of the book closes and the march begins.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>The reading opens inside the tent, where Aaron sets the seven lamps to throw their light forward (8:1–4). Then the Levites are set apart for their work (8:5–22). They are washed and shaved. The people lay hands on them, and Aaron presents them to God as a wave offering, a living gift from the whole nation (8:10–11). God repeats the reason from chapter 3. They stand in place of Israel’s firstborn (8:16–18).</p><p>Chapter 9 looks back a few weeks to Israel’s second Passover, the first one kept in freedom (9:1–5). A problem comes up. Some men have handled a corpse and are unclean, yet they do not want to be left out (9:6–7). Moses does not guess. He asks God, and the answer is generous. Anyone who is unclean or away on a journey may keep the feast a month later, by the same rules (9:10–12). A foreigner living among them may keep it too (9:14). Only the person who could come and will not is judged (9:13).</p><p>Next comes the cloud (9:15–23). It covers the tent by day and looks like fire by night. When it lifts, Israel moves. When it settles, Israel camps, whether for a night or a month or longer. The passage says the same thing again and again on purpose. It is teaching the habit of waiting on God.</p><p>Two silver trumpets give the signals for assembly, for the march, for war and for feast days (10:1–10). Then, on the twentieth day of the second month, the cloud lifts (10:11). The tribes move out in the order of chapter 2, with Judah in front (10:14). Moses asks his Midianite relative Hobab to come as a guide and to share in the good that God has promised (10:29–32). The ark leads the way. Each day’s march begins and ends with a short prayer from Moses (<a href=\"#/bible/4/10/35\">10:35–36</a>).</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>In 9:18–23 the BSB says seven times that Israel camped and marched at the Lord’s command. The Hebrew is more physical. It says they moved at the <a href=\"#/word/H6310I\">peh</a> of the Lord, His mouth. The cloud was a form of speech, and Israel obeyed it as such. <a href=\"#/comm/MHC/4/9/15\">Matthew Henry on 9:15–23</a> observes that the people never knew how long they would stay, so they had to be ready at short notice.</p><p>The trumpets were straight metal horns. They were a different instrument from the ram’s horn. Two trumpets of this kind, one of silver, were found in the tomb of Tutankhamun, so the instrument was known in Egypt in the fourteenth century before Christ.</p><p>Moses’ two prayers in 10:35–36 are marked off in Hebrew manuscripts by a pair of inverted letters, a scribal sign found almost nowhere else. Psalm 68 opens with the first of them.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>There are two small tensions. Levites begin work at twenty-five in 8:24 but at thirty in 4:3. Matthew Henry gives the usual answer. Chapter 4 concerns carrying the tabernacle, and other service began five years earlier. Jewish tradition speaks of a five-year apprenticeship. Critical scholars see two rules from different periods, and 1 Chronicles 23 later lowers the age to twenty.</p><p>The second concerns Hobab. Here he appears to be the son of Moses’ father-in-law, and in Judges 4:11 he appears to be the father-in-law. The Hebrew term is broad, and the lexicon gives it as a relative by marriage. Readers also ask why Moses wanted a guide when he had the cloud. The text sees no conflict. The cloud showed when and where to move. A man who knew the desert could find water and pasture when they arrived.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>The Passover lamb was to have no bone broken (9:12). John saw that rule kept at the cross. The soldiers broke the legs of the other two men and left those of Jesus alone (John 19:36). He is the Lamb, and the terms of His feast are the same as in this chapter. The unclean and the far-off are given a way in, and the foreigner is welcome (Ephesians 2:19). Israel learned to move when the cloud moved. Jesus says His sheep know His voice and follow where He goes ahead of them (John 10:3–4).</p>"
+  }
+ ],
+ "carry": {
+  "quote": "At the LORD’s command the Israelites set out",
+  "ref": "Numbers 9:18 (BSB)",
+  "question": "Where is God asking me to stay put a while longer, and where am I staying only because it is comfortable?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "peh (H6310I): mouth; word, command; ‘the mouth of the LORD’ occurs seven times in 9:18–23 (twice in 9:18, twice in 9:20, three times in 9:23)",
+   "source": "words 4 9:18, 9:20, 9:23; lexicon H6310I",
+   "result": "ok"
+  },
+  {
+   "claim": "choten (H2859A) covers several relations by marriage (father-in-law, son-in-law and others)",
+   "source": "words 4 10:29; lexicon H2859A",
+   "result": "ok"
+  },
+  {
+   "claim": "chatsotserah (H2689): trumpet, distinct word from the ram’s horn",
+   "source": "words 4 10:2; lexicon H2689",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: the people were kept at a constant uncertainty and had to be ready to march on very short warning",
+   "source": "MHC 4 9:15-23",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: carrying the tabernacle began at thirty (4:3), other service at twenty-five",
+   "source": "MHC 4 8:5-26",
+   "result": "ok"
+  },
+  {
+   "claim": "Keil and Delitzsch on 8:23–26 read (distinguish ‘work’ from ‘charge’); not attributed",
+   "source": "KD 4 8:23-26",
+   "result": "ok"
+  },
+  {
+   "claim": "John 19:36 is a cross-reference for 9:12; Ephesians 2:19–22 for 9:14; John 10:3–5 for 9:17; Psalm 68:1–2 for 10:35; Judges 4:11 for 10:29; 1 Chronicles 23:3 and 23:24–27 for 8:24",
+   "source": "xref 4 9:12, 9:14, 9:17, 10:35, 10:29, 8:24",
+   "result": "ok"
+  },
+  {
+   "claim": "Lamps (8:1–4); Levites washed, shaved, hands laid on, wave offering (8:6–11); second Passover and the later date (9:1–14); cloud (9:15–23); trumpets (10:1–10); departure on the twentieth of the second month, Judah first (10:11–14); Hobab (10:29–32); Moses’ prayers (10:35–36)",
+   "source": "data/bible/BSB/4 8–10",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 9:18",
+   "result": "ok"
+  },
+  {
+   "claim": "Tutankhamun’s trumpets; inverted nuns around 10:35–36; rabbinic five-year apprenticeship; critical view of the two ages – not in app data",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
