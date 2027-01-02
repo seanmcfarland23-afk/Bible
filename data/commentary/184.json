@@ -1,0 +1,92 @@
+{
+ "v": 1,
+ "idx": 184,
+ "ref": "Numbers 3–4",
+ "title": "The Levites",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>On the night of the Passover every firstborn son in Egypt died, and every firstborn son in Israel lived. God never forgot which sons those were. In this reading He claims them, and then accepts a whole tribe in their place.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>Chapters 1–2 counted the fighting men and set the twelve tribes around the tabernacle. The Levites were left out of that count. These two chapters explain why, and they fill in the inner ring of the camp, between the tribes and the tent.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>The chapter begins with Aaron’s family and a warning. Two of his four sons are already dead for offering unauthorized fire (<a href=\"#/bible/4/3/4\">3:4</a>; Leviticus 10). Work near God is dangerous, and that explains the care that follows.</p><p>The Levites are given to Aaron as assistants (3:5–10). Then God gives the reason. At the exodus He set apart every firstborn in Israel as His own. Now He takes the Levites in their place (<a href=\"#/bible/4/3/12\">3:12–13</a>). The tribe stands in for the nation’s eldest sons.</p><p>So the Levites are counted, and differently from the other tribes. Every male from a month old is included (3:15), because this count concerns belonging. It has nothing to do with fitness for war. The three clans camp on three sides of the tent, and each has its load. Gershon is on the west with the curtains and coverings. Kohath is on the south with the ark, table, lampstand and altars. Merari is on the north with the frames, posts and bases (3:21–37). Moses and the priests camp on the east, at the entrance (3:38).</p><p>Then comes the exchange. There are 22,000 Levites and 22,273 firstborn Israelites. The 273 left over are redeemed at five shekels each, and the silver goes to the priests (3:39–51).</p><p>Chapter 4 counts again. This time only men from thirty to fifty are counted, the working years (4:3). The Kohathites carry the holiest things, but they may not touch or even see them. The priests go in first, wrap each piece in cloth and leather and fit the poles. Only then do the Kohathites lift (4:5–20). God’s concern is stated plainly. He does not want this clan to die (4:18–19). The working force comes to 8,580 (4:48), and every man is told exactly what to carry.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>The key word is small. The Levites are taken <a href=\"#/word/H8478H\">tachat</a> the firstborn, which means in place of them or in exchange for them (3:12). It is the ordinary Hebrew word for substitution. The same word is used when Abraham offers the ram in place of his son (Genesis 22:13).</p><p>Five shekels was also the valuation of a child between a month and five years old in Leviticus 27:6. A shekel here is a weight of silver, about eleven grams. Coins did not exist yet.</p><p>The outer wrapping for the holy things is a leather called tachash (4:6). Nobody is sure what it was. Older translations guessed badger. Others suggest the dugong of the Red Sea, or a kind of fine dyed leather known from Egypt. The order of wrapping is clearer. Most pieces have the leather outermost. Only the ark has the blue cloth on the outside (4:6), so it could be picked out on the march.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>There are two arithmetic problems here, and they are old ones. The three clan totals of 7,500, 8,600 and 6,200 add up to 22,300, but the text gives 22,000 (3:39). The Jewish explanation, which <a href=\"#/comm/MHC/4/3/14\">Matthew Henry on 3:14–39</a> follows, is that 300 Levites were themselves firstborn and could not stand in for anyone else. <a href=\"#/comm/KD/4/3/39\">Keil and Delitzsch on 3:39</a> find that forced and prefer a copyist’s slip. In Hebrew the words for three and six differ by one letter, so 8,600 may once have read 8,300.</p><p>The second problem is harder. Only 22,273 firstborn among some 600,000 men would mean enormous families. One answer is that only sons born since the exodus were counted. Another is that the figures belong with the wider question of the large numbers in chapter 1. No one has settled it.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>Luke reports that Mary and Joseph presented Jesus in the temple because every firstborn male belongs to the Lord (Luke 2:23). He is the Firstborn in a deeper sense as well. Here a tribe stands in the place of the firstborn. In the gospel the Firstborn stands in the place of everyone else. Peter says we were redeemed with the blood of Christ, and he contrasts it with silver (1 Peter 1:18–19). Hebrews calls His people the assembly of the firstborn (Hebrews 12:23). Luke also notes that He began His work at about thirty (Luke 3:23), the age at which a Levite took up his load.</p>"
+  }
+ ],
+ "carry": {
+  "quote": "The Levites belong to Me, for all the firstborn are Mine",
+  "ref": "Numbers 3:12–13 (BSB)",
+  "question": "What changes in how I hold my life if I was bought and already belong to Him?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "tachat (H8478H): in place of, instead, in exchange; used in 3:12",
+   "source": "words 4 3:12; lexicon H8478H",
+   "result": "ok"
+  },
+  {
+   "claim": "tachash (H8476): a kind of leather of uncertain identity, perhaps badger or dugong; used in 4:6",
+   "source": "words 4 4:6; lexicon H8476",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: the 300 extra Levites are supposed to be the Levites’ own firstborn, left out of the exchange",
+   "source": "MHC 4 3:14-39",
+   "result": "ok"
+  },
+  {
+   "claim": "Keil and Delitzsch: the firstborn-Levite explanation is forced; a copyist’s error in 3:28 (8,300 for 8,600, shalosh for shesh) is more likely",
+   "source": "KD 4 3:39",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry contrasts the silver redemption with the church of the firstborn ransomed by the blood of the Son of God (read for agreement with Seeing Jesus; not attributed)",
+   "source": "MHC 4 3:40-51",
+   "result": "ok"
+  },
+  {
+   "claim": "Luke 2:23 and Hebrews 12:23 are cross-references for 3:13; Luke 3:23 for 4:3; Leviticus 10:1–2 for 3:4; Leviticus 27:6 for 3:47",
+   "source": "xref 4 3:13, 4:3, 3:4, 3:47",
+   "result": "ok"
+  },
+  {
+   "claim": "Clan positions, duties and totals (3:21–38); 22,000 and 22,273 and 273 at five shekels (3:39–51); age thirty to fifty (4:3); priests wrap, Kohathites carry without touching or looking (4:5–20); 8,580 (4:48)",
+   "source": "data/bible/BSB/4 3–4",
+   "result": "ok"
+  },
+  {
+   "claim": "The quoted phrase runs across the verse break of 3:12–13 and is continuous in the BSB",
+   "source": "data/bible/BSB/4 3:12–13",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 3:12",
+   "result": "ok"
+  },
+  {
+   "claim": "tachat in Genesis 22:13; shekel of about eleven grams and no coinage; blue cloth outermost on the ark only; explanations of the low firstborn figure; 1 Peter 1:18–19 – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
