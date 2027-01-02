@@ -1,0 +1,78 @@
+{
+ "v": 1,
+ "idx": 186,
+ "ref": "Numbers 7",
+ "title": "Offerings of the tribal leaders",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>This is the longest chapter in the five books of Moses, and most of it is one paragraph written out twelve times. A modern editor would have cut it to three lines. The writer would not, and the reason is worth finding. The last verse is the reward for reading to the end.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>Chapters 5 and 6 dealt with the purity of the camp and closed with the priestly blessing. Chapter 7 steps back a month, to the day the tabernacle was finished and anointed (<a href=\"#/bible/4/7/1\">7:1</a>; Exodus 40:17). God has blessed His people. Here the people bring their gifts to Him.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>The givers are the twelve tribal leaders who helped with the census (7:2). Their first gift is practical. They bring six covered carts and twelve oxen for moving the tabernacle (7:3). God tells Moses to accept them and to share them out by need. The Gershonites carry curtains and get two carts. The Merarites carry the heavy frames and bases and get four. The Kohathites get none, because the holy objects must go on their shoulders (<a href=\"#/bible/4/7/9\">7:9</a>). That detail returns centuries later, when David moves the ark on a cart and a man dies (2 Samuel 6:6–7).</p><p>Then come the gifts for the dedication of the altar. God sets the pace at one leader a day (7:11). Nahshon of Judah comes first (7:12). He brings a silver platter and a silver bowl filled with flour and oil, a gold dish of incense, and animals for the burnt offering, the sin offering and the peace offering (7:13–17). Every main kind of sacrifice in Leviticus is covered.</p><p>On the second day Nethanel of Issachar brings exactly the same. So do the other ten, in the marching order of chapter 2. The text writes out each gift in full, with each man’s name at the start and the end. No tribe gives more, and none is summed up as “the same again”. Small Manasseh and large Judah stand level before the altar. Each leader has his own day and his own record.</p><p>The totals follow (7:84–88). Then comes a single verse that answers all the giving. Moses goes into the tent to speak with God, and he hears the Voice speaking to him from above the cover of the ark, between the cherubim (<a href=\"#/bible/4/7/89\">7:89</a>). The tent has been furnished, supplied and dedicated. Now God speaks from it.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>The form of the chapter would have been familiar in the ancient world. Temples kept records of gifts, with the donor, the item and the weight listed line by line. Numbers 7 reads like such a ledger, set inside a narrative. The silver comes to 2,400 shekels, roughly twenty-seven kilograms, and the gold to 120 shekels (7:85–86).</p><p>The word for the dedication of the altar is <a href=\"#/word/H2598\">chanukkah</a>, meaning dedication or consecration (7:10). The same word later named the festival that marks the rededication of the temple in the time of the Maccabees. Jewish communities still read this chapter during the eight days of Hanukkah.</p><p><a href=\"#/comm/MHC/4/7/10\">Matthew Henry on 7:10–89</a> takes the last verse as God’s sign that He accepted the gifts. He spoke to Moses from the mercy seat as a man speaks to his friend. <a href=\"#/comm/KD/4/7/89\">Keil and Delitzsch on 7:89</a> read it the same way. The leaders dedicated the sanctuary with their offerings, and God acknowledged it as His by speaking there.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>The Voice comes from above the <a href=\"#/word/H3727\">kapporet</a>, the mercy seat, where blood was sprinkled on the Day of Atonement. The Greek Old Testament translates that word as hilasterion. Paul uses the same word of Jesus in Romans 3:25. He is the place where atonement is made and where God meets us. Hebrews calls it the throne of grace and tells us to come near with confidence (Hebrews 4:16). John notes that Jesus walked in the temple at the Feast of Dedication (John 10:22–23). And He once sat opposite the treasury and noticed what each giver put in, down to a widow’s two coins (Mark 12:41–44).</p>"
+  }
+ ],
+ "carry": {
+  "quote": "he heard the voice speaking to him from between the two cherubim",
+  "ref": "Numbers 7:89 (BSB)",
+  "question": "When I come to God, do I come only to speak, or do I stay long enough to listen?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "chanukkah (H2598): dedication, consecration; used in 7:10",
+   "source": "words 4 7:10; lexicon H2598",
+   "result": "ok"
+  },
+  {
+   "claim": "kapporet (H3727): mercy seat, place of atonement; used in 7:89",
+   "source": "words 4 7:89; lexicon H3727",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: God signified His acceptance of the gifts by speaking to Moses from the mercy seat, as a man speaks to his friend",
+   "source": "MHC 4 7:10-89",
+   "result": "ok"
+  },
+  {
+   "claim": "Keil and Delitzsch: the leaders consecrated the sanctuary by their gifts and the Lord acknowledged it as His sanctuary by letting Moses hear the voice from between the cherubim",
+   "source": "KD 4 7:89",
+   "result": "ok"
+  },
+  {
+   "claim": "Hebrews 4:16 is a cross-reference for 7:89; 2 Samuel 6:6 and 6:13 for 7:9; Exodus 40:17–19 for 7:1",
+   "source": "xref 4 7:89, 7:9, 7:1",
+   "result": "ok"
+  },
+  {
+   "claim": "Six carts and twelve oxen, two to Gershon, four to Merari, none to Kohath (7:3–9); one leader a day (7:11); Nahshon’s gift (7:12–17); totals of 2,400 shekels of silver and 120 of gold (7:84–88); the voice (7:89)",
+   "source": "data/bible/BSB/4 7",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 7:89",
+   "result": "ok"
+  },
+  {
+   "claim": "Longest chapter in the Pentateuch; resemblance to ancient temple records; about 27 kg of silver; Hanukkah synagogue readings from Numbers 7; hilasterion in the Septuagint and Romans 3:25; John 10:22–23; Mark 12:41–44 – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
