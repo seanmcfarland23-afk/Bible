@@ -1,0 +1,91 @@
+{
+ "v": 1,
+ "idx": 183,
+ "ref": "Numbers 1–2",
+ "title": "The census and the camp",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>A general who wants to know what he can do begins by counting his men. A month after the tabernacle goes up, God orders a muster roll of Israel. The surprise is what He does with the army once it is counted. He arranges it around a tent.</p>",
+ "sections": [
+  {
+   "h": "Before you begin: Numbers",
+   "html": "<p>The English title comes from the two censuses, in chapters 1 and 26. The Hebrew title is better. It is <a href=\"#/word/H4057B\">bemidbar</a>, “in the wilderness”, from the first verse. The book covers about thirty-eight years in three stages: at Sinai (1:1–10:10), on the road and around Kadesh (10:11–21:35), and on the plains of Moab across from Jericho (22–36). The first census counts the generation that left Egypt. The second counts their children, because the first generation refused to enter the land and died in the desert.</p><p>Jewish and Christian tradition names Moses as the author, and the book itself says he kept a written record of the stages (33:2). Most critical scholars see several sources, a large Priestly one among them, brought together during or after the exile in the sixth and fifth centuries before Christ. They point to the third-person telling, the changes of style and the interest in priestly matters. Conservative scholars answer that much of the material fits the second millennium and allow for later editing. The New Testament reads Numbers as a warning and a promise for the church (1 Corinthians 10:1–11; Hebrews 3–4).</p>"
+  },
+  {
+   "h": "Where we are",
+   "html": "<p>Leviticus ended with the covenant’s blessings and curses and a chapter on vows. All of it was spoken at Sinai. Numbers opens at the same mountain exactly one month after the tabernacle was set up (<a href=\"#/bible/4/1/1\">1:1</a>; Exodus 40:17). God now lives in the middle of His people. The next question is how that people will travel.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>The command comes from God, and it is specific. Moses and Aaron are to count every man of twenty and over who can go to war, name by name, clan by clan (1:2–3). One leader from each tribe assists them, and the text names all twelve (1:5–16). This is a military register. Israel is being organized to take a land.</p><p>The results follow in a fixed formula, tribe after tribe (1:20–43). The repetition is deliberate. Every tribe is reported in the same words, and none is passed over. Judah is the largest at 74,600. The total is 603,550 (1:46), the figure already given in Exodus 38:26.</p><p>One tribe is left out. The Levites are not counted for war, because they have another charge (1:47–53). They carry the tabernacle, take it down and set it up, and camp in a ring around it. The reason given is protective. Their camp stands between the holy tent and the people so that wrath does not break out on the congregation (<a href=\"#/bible/4/1/53\">1:53</a>).</p><p>Chapter 2 turns the list into a map. The tribes camp in four groups of three, one group on each side of the tent and at a distance from it (2:2). Judah holds the east, in front of the entrance, with Issachar and Zebulun, and marches first (2:3–9). Reuben is on the south, Ephraim on the west and Dan on the north. When the camp moves, the tent and the Levites travel in the middle of the column (<a href=\"#/bible/4/2/17\">2:17</a>). Both chapters close on the same note. Israel did everything as the Lord commanded (1:54; 2:34). Remember that sentence. The book will not be able to say it for long.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>Each group of tribes camps under a <a href=\"#/word/H1714\">degel</a>, a standard or banner (2:2). The text does not describe the banners. The lion, man, ox and eagle of later Jewish tradition are not in Numbers.</p><p>The layout had a parallel that an Israelite raised in Egypt could have seen. Egyptian reliefs of the war camp of Ramesses II at Kadesh show a rectangular camp with the king’s tent in the centre. Israel’s camp has the same plan, and the tent at the centre belongs to God. He is the King who travels with this army.</p><p>The order carries a message too. Reuben is the firstborn, yet Judah has the place of honour on the east and leads the march. That matches Jacob’s blessing, which gave the rule to Judah (Genesis 49:8–10). <a href=\"#/comm/CALVIN/4/2/1\">Calvin on 2:1</a> adds a practical note. Because God assigned every tribe its place, no tribe could fight over precedence.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>The numbers are the hardest question in the book. Some 600,000 fighting men implies two million people or more. Critics ask how the Sinai desert could hold them, and why Deuteronomy 7:7 calls Israel the fewest of all peoples. They also note that no trace of such a host has been found.</p><p>There are three main answers. The first takes the figures as they stand and points out that the narrative itself says Israel lived on miraculous food and water. The second notes that the Hebrew word for thousand, <a href=\"#/word/H505G\">eleph</a>, can also mean a clan or a company under one leader. Reuben’s 46,500 might then once have meant forty-six units with five hundred men, and the whole army would be in the tens of thousands. The weakness is that the totals in the text add the figures as plain thousands. The third answer treats the numbers as a deliberate convention of scale, which is known from other ancient records. None of these has won general agreement, and honest scholars on every side say so.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>The camp is built around the presence of God. John uses that picture for the incarnation. The Word became flesh and, in the Greek, pitched His tent among us (John 1:14). The leader of Judah named here is Nahshon son of Amminadab (1:7), and Matthew lists him among the ancestors of Jesus (Matthew 1:4). The tribe that camps at the entrance and marches first is the tribe He comes from. Revelation calls Him the Lion of the tribe of Judah (Revelation 5:5). It also shows the tribes numbered again and gathered around the throne (Revelation 7:4–9).</p>"
+  }
+ ],
+ "carry": {
+  "quote": "The Israelites are to camp around the Tent of Meeting",
+  "ref": "Numbers 2:2 (BSB)",
+  "question": "If someone drew a map of my week, what would they find at the centre of it?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "Hebrew title bemidbar, ‘in the wilderness’, from 1:1; midbar means wilderness",
+   "source": "words 4 1:1; lexicon H4057B",
+   "result": "ok"
+  },
+  {
+   "claim": "degel (H1714): standard, banner, used in 2:2 and 1:52",
+   "source": "words 4 2:2, 1:52; lexicon H1714",
+   "result": "ok"
+  },
+  {
+   "claim": "eleph (H505G): a thousand; also a company of men under one leader",
+   "source": "words 4 1:21; lexicon H505G",
+   "result": "ok"
+  },
+  {
+   "claim": "Calvin: God’s assignment of positions prevented quarrels among the tribes over the place of honour",
+   "source": "CALVIN 4 2:1",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry on 1:47–54 and 2:1–2 read for agreement (Levites as guard around the tabernacle; each tribe with its standard); no attribution made",
+   "source": "MHC 4 1:47-54, 2:1-2",
+   "result": "ok"
+  },
+  {
+   "claim": "Exodus 40:17 is a cross-reference for 1:1; Exodus 38:26 and Revelation 7:4–9 for 1:46; Genesis 49:8–10 and Matthew 1:4 for 2:3",
+   "source": "xref 4 1:1, 1:46, 2:3",
+   "result": "ok"
+  },
+  {
+   "claim": "Date in 1:1; age twenty and fit for war (1:3); twelve named leaders (1:5–16); total 603,550 (1:46; 2:32); Levites excluded and camped around the tabernacle (1:47–53); Judah east and first (2:3–9), Reuben south, Ephraim west, Dan north; tent in the middle on the march (2:17); obedience formula (1:54; 2:34)",
+   "source": "data/bible/BSB/4 1–2",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 2:2",
+   "result": "ok"
+  },
+  {
+   "claim": "Judah’s 74,600 as the largest tribal figure; Ramesses II camp reliefs at Kadesh; the three approaches to the large numbers; critical and traditional views of authorship; John 1:14, Revelation 5:5, Deuteronomy 7:7, 1 Corinthians 10, Hebrews 3–4 – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
