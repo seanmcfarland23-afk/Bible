@@ -1,0 +1,91 @@
+{
+ "v": 1,
+ "idx": 185,
+ "ref": "Numbers 5–6",
+ "title": "Purity, the Nazirite, the blessing",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>In 1979 an archaeologist’s team opened a burial cave on a hillside just outside Jerusalem’s old walls. Among the finds were two tiny rolls of silver. When they were unrolled, they carried words that are still said over congregations every week. Those words are at the end of today’s reading.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>The first four chapters arranged the camp, with the tribes on the outside, the Levites within and the tent at the centre. Chapters 5 and 6 turn from the layout to the people. If God lives in the middle of the camp, the camp has to be clean, honest and faithful. The section ends with His blessing on it.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>Three kinds of people are sent outside the camp: those with skin disease, those with a bodily discharge and those who have touched a corpse (5:1–4). This is the purity law of Leviticus applied to the camp. The reason is given in <a href=\"#/bible/4/5/3\">5:3</a>. God dwells there.</p><p>Next comes wrong done to a neighbour (5:5–10). The text calls it unfaithfulness against the Lord. The offender must confess, repay in full and add a fifth. If there is no one left to repay, the money goes to the priest. Sin against a person is treated as sin against God.</p><p>The long middle section deals with a husband who suspects his wife of adultery but has no witness (5:11–31). He may not act on his own suspicion. He must bring her to the priest. She stands before the Lord, takes an oath and drinks water mixed with dust from the tabernacle floor. The written curse has been washed into it. If she is guilty, God Himself will bring the curse on her. If she is innocent, nothing happens, and she is cleared (5:28).</p><p>Chapter 6 turns to something voluntary. Any man or woman may take the vow of a Nazirite for a time (<a href=\"#/bible/4/6/2\">6:2</a>). There are three marks. The Nazirite takes nothing from the vine, leaves the hair uncut and goes near no dead body, not even a parent’s (6:3–8). The last rule is the one that bound the high priest (Leviticus 21:11). For a season an ordinary Israelite lives with that degree of holiness. The vow ends with sacrifices, and the hair goes on the altar fire (6:13–20).</p><p>Then comes the blessing (<a href=\"#/bible/4/6/24\">6:24–26</a>). It has three lines, each longer than the one before, and each names the Lord. He blesses and keeps. His face shines and He is gracious. He lifts His face and gives peace. Verse 27 says what the words do. They put His name on the people.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>The <a href=\"#/word/H5139\">nazir</a> is a consecrated or devoted person. The related verb means to separate. The separation is to the Lord (6:2), which matters more than what is given up. Samson, Samuel and John the Baptist were set apart in this way from birth. Numbers assumes a vow with an end.</p><p>The silver rolls from Ketef Hinnom are usually dated to about 600 years before Christ. That is some four centuries older than the Dead Sea Scrolls. They carry a short form of this blessing, and they are the oldest copies of any biblical text yet found. They do not prove when Numbers was written. They show that these words were already treasured before the exile.</p><p><a href=\"#/comm/MHC/4/6/22\">Matthew Henry on 6:22–27</a> notes that the divine name comes three times. He connects it with the blessing of Father, Son and Spirit in 2 Corinthians 13:14. Many older Christian writers did the same. Jewish readers do not draw that conclusion, and the text does not require it.</p>"
+  },
+  {
+   "h": "How Christians have read it",
+   "html": "<p>The Nazirite vow has been read in two ways. Catholic and Orthodox teaching finds here a biblical pattern for religious vows. A layperson freely takes on a stricter life for God, as monks and nuns do. The Reformers generally answered that the Nazirite vow was commanded in Scripture and temporary, and that it gives no warrant for lifelong vows of human devising. Most Protestants still honour the principle of a season set apart, as in fasting.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>The objection to 5:11–31 is moral. The rite applies only to wives, it is humiliating, and it looks like trial by ordeal.</p><p>Several things can be said in reply. Ordeals elsewhere in the ancient Near East, such as the river ordeal in Hammurabi’s laws, put the accused in physical danger. Here the woman drinks water and dust. As Matthew Henry observes, that has no natural power to do harm. Only God can convict her. The rite also takes the matter out of the hands of a jealous husband and gives an innocent wife a public acquittal. The Bible records no case of it being used. The one-sidedness remains, and it belongs to a patriarchal society that the Law regulated but did not remake.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>The three kinds of people put outside the camp in 5:2 are the ones Jesus touches. He touches a leper (Mark 1:41). A woman with a discharge touches Him (Mark 5:27). He takes a dead girl by the hand (Mark 5:41). In each case the uncleanness does not pass to Him. Cleansing passes from Him. Hebrews adds that He suffered outside the gate (Hebrews 13:12). The blessing asks for God’s face to shine. Paul says that light is seen in the face of Christ (2 Corinthians 4:6).</p>"
+  }
+ ],
+ "carry": {
+  "quote": "may the LORD lift up His countenance toward you",
+  "ref": "Numbers 6:26 (BSB)",
+  "question": "Do I live today as someone God has turned His face toward, or as someone hoping to be noticed?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "nazir (H5139): consecrated or devoted one, Nazirite; related verb nazar (H5144B)",
+   "source": "words 4 6:2; lexicon H5139, H5144B",
+   "result": "ok"
+  },
+  {
+   "claim": "The related verb means to separate",
+   "source": "lexicon H5144B",
+   "result": "kept – the lexicon entry for this sense (H5144B) reads ‘be a Nazirite’; ‘separate’ is the sense of the root and of the BSB rendering of 6:2"
+  },
+  {
+   "claim": "Matthew Henry: the name is repeated three times and the New Testament explains it by 2 Corinthians 13:14",
+   "source": "MHC 4 6:22-27",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: the water with dust and ink had no natural tendency to do good or hurt; God Himself would clear the innocent and find out the guilty",
+   "source": "MHC 4 5:11-31",
+   "result": "ok"
+  },
+  {
+   "claim": "Keil and Delitzsch on 5:11–31 and Calvin on 6:22 looked up; Calvin’s entry is empty in the app data, so no second classic commentary is cited on the blessing",
+   "source": "KD 4 5:11-31; CALVIN 4 6:22",
+   "result": "ok"
+  },
+  {
+   "claim": "Luke 1:15 is a cross-reference for 6:2–3 (John the Baptist); Judges 13:5 and 1 Samuel 1:28 for 6:2 (Samson, Samuel); Leviticus 13:46 for 5:2",
+   "source": "xref 4 6:2, 6:3, 5:2",
+   "result": "ok"
+  },
+  {
+   "claim": "Three excluded groups (5:2–3); confession, restitution plus a fifth (5:6–8); oath, dust, curse washed into water, innocent unaffected (5:16–28); Nazirite marks and closing sacrifices (6:3–20); the blessing and the Name (6:24–27)",
+   "source": "data/bible/BSB/4 5–6",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 6:26",
+   "result": "ok"
+  },
+  {
+   "claim": "Ketef Hinnom silver scrolls (found 1979, dated about 600 BC); Leviticus 21:11; river ordeal in Hammurabi’s laws; no instance of the rite recorded in Scripture; Catholic, Orthodox and Reformation views of vows; Mark 1:41, 5:27, 5:41, Hebrews 13:12, 2 Corinthians 4:6 – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
