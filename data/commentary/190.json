@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "idx": 190,
+ "ref": "Numbers 15–16",
+ "title": "Laws, and Korah's revolt",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>A priest in his eighties runs into a dying crowd with a pan of burning incense. The people he runs toward accused him the day before of seizing power. That picture comes at the end of this reading. A blue thread comes earlier, and it is the key to the argument.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>In chapters 13 and 14 Israel refused the land and was sentenced to forty years in the wilderness. Chapter 15 answers that sentence quietly, with laws that begin “after you enter the land”. Chapter 16 shows that the unbelief has not gone. It now takes the form of revolt against the leaders God appointed.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>The laws of chapter 15 are a promise in themselves. They set out the grain and wine that go with each sacrifice once Israel is settled (15:1–13). The children will get there. The resident foreigner is to worship by the same rule as the Israelite (<a href=\"#/bible/4/15/15\">15:15–16</a>).</p><p>Then comes a distinction that governs what follows. Sin done in error can be atoned for, whether by the nation or by one person (15:22–29). Sin done defiantly cannot. Such a person despises God’s word and is cut off (15:30–31). The man gathering wood on the Sabbath is given as a case of this kind (15:32–36). The chapter ends with a remedy for forgetfulness. Every Israelite is to wear tassels with a blue cord as a reminder to obey and be holy (15:37–41).</p><p>Chapter 16 is the defiant sin on a national scale. Korah, a Levite of the clan that carries the holy things, joins Dathan and Abiram of Reuben and 250 leading men. Their slogan sounds devout. They say that all the congregation is holy, and they ask why Moses and Aaron set themselves above it (<a href=\"#/bible/4/16/3\">16:3</a>). Moses names the real aim. Korah wants the priesthood (16:10). Dathan and Abiram will not even come. They call Egypt the land of milk and honey (16:13).</p><p>God settles it in two ways. The ground opens under the tents of the rebels (16:31–33), and fire takes the 250 who are offering incense (16:35). Their bronze censers are beaten into a covering for the altar as a warning (16:38–40).</p><p>The people do not accept it. The next day they blame Moses and Aaron for the deaths, and a plague breaks out (16:41–46). Aaron takes his censer and runs into the crowd. He stands between the living and the dead, and the plague stops (<a href=\"#/bible/4/16/48\">16:48</a>).</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>The tassel is a <a href=\"#/word/H6734\">tsitsit</a>, a fringe or tassel (15:38). Its blue cord was dyed with a costly dye taken from sea snails, and the same blue was used in the tabernacle curtains and the high priest’s robe. Every Israelite carried a thread of priestly colour. That is the true part of Korah’s claim. But 15:40 says the people are to become holy by obeying. Korah says they already are, and he uses it as a reason to disobey.</p><p>The camp plan helps explain the alliance. Korah’s clan of Kohath and the tribe of Reuben both camped on the south side (2:10; 3:29), so they were neighbours. Reuben was the firstborn who had lost first place.</p><p><a href=\"#/comm/MHC/4/16/41\">Matthew Henry on 16:41–50</a> observes that Aaron forgot his age and ran, and that he burned the incense to make peace with God. It was not meant to cleanse the air. Korah’s line survived (26:11). Eleven psalms carry the name of his sons.</p>"
+  },
+  {
+   "h": "How Christians have read it",
+   "html": "<p>Jude 11 warns the church against Korah’s rebellion, and Christians apply the warning differently. Catholic and Orthodox writers have long cited Korah against those who reject an ordained priesthood. On their reading God still sets some apart to serve at the altar, and no one may take that office for himself. Protestant readers stress that Aaron’s priesthood is fulfilled in Christ alone and that all believers are now priests (1 Peter 2:9). For them Korah warns against rejecting Christ’s unique mediation, and against despising the leaders a church has rightly called. Both sides appeal to Hebrews 5:4, which says no one takes this honour on himself.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>A sick woman once reached through a crowd and touched the fringe of Jesus’ garment (Matthew 9:20). The Greek word there is the one the Greek Old Testament uses for these tassels. He wore the reminder of the commandments, and He alone kept them. Aaron with his censer is a picture of a greater priest. Paul says there is one mediator between God and men (1 Timothy 2:5). Hebrews says He always lives to intercede (Hebrews 7:25). Aaron stood between the living and the dead. Jesus went into death Himself to bring the living out.</p>"
+  }
+ ],
+ "carry": {
+  "quote": "He stood between the living and the dead",
+  "ref": "Numbers 16:48 (BSB)",
+  "question": "Where am I using a true thing about God as cover for getting my own way?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "tsitsit (H6734): fringe, tassel; used in 15:38",
+   "source": "words 4 15:38; lexicon H6734",
+   "result": "ok"
+  },
+  {
+   "claim": "‘Holy’ in 16:3 is qadosh (H6918G); ‘stood between’ in 16:48 is amad (H5975G) with bayin (H996G)",
+   "source": "words 4 16:3, 16:48; lexicon H6918G, H5975G, H996G",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: Aaron, forgetting his age and gravity, ran; he burned incense not to purify the infected air but to pacify an offended God",
+   "source": "MHC 4 16:41-50",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry on 15:37–41 and Keil and Delitzsch on 16:1–2 looked up for the tassels and the make-up of the revolt; not attributed",
+   "source": "MHC 4 15:37-41; KD 4 16:1-2",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew 9:20 is a cross-reference for 15:38; 1 Timothy 2:5–6 and Hebrews 7:24–25 for 16:48; Jude 11 for 16:1; Numbers 26:11 and Psalms 84, 85, 88 (sons of Korah) for 16:32",
+   "source": "xref 4 15:38, 16:48, 16:1, 16:32",
+   "result": "ok"
+  },
+  {
+   "claim": "Reuben camps on the south (2:10) and Kohath on the south (3:29)",
+   "source": "data/bible/BSB/4 2:10, 3:29",
+   "result": "ok"
+  },
+  {
+   "claim": "Same statute for the foreigner (15:15–16); error and defiance (15:22–31); wood gatherer (15:32–36); tassels (15:37–41); Korah’s claim and aim (16:3, 16:10); earth and fire (16:31–35); censers (16:38–40); plague and Aaron (16:41–48)",
+   "source": "data/bible/BSB/4 15–16",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 16:48",
+   "result": "ok"
+  },
+  {
+   "claim": "Aaron’s age (eighty-three at the exodus, Exodus 7:7); blue dye from sea snails and its use in the tabernacle; kraspedon in the Septuagint and Matthew 9:20; eleven psalms of the sons of Korah; Catholic, Orthodox and Protestant uses of Korah; Hebrews 5:4; 1 Peter 2:9 – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
