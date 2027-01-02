@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "idx": 192,
+ "ref": "Numbers 19–20",
+ "title": "The red heifer and Meribah",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>Between the last reading and the end of this one, some thirty-eight years go by, and Numbers passes over them nearly in silence. When the story resumes, the generation of the exodus is nearly gone. Then, in a single chapter, Miriam dies, Moses loses the promised land and Aaron climbs a mountain he will not come down from.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>Chapters 17 and 18 confirmed Aaron’s priesthood and set the priests and Levites as a guard around the sanctuary. Two matters remain. One is a camp full of death, which chapter 19 addresses. The other is the end of the old leadership, which chapter 20 records as Israel returns to Kadesh.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>Chapter 19 provides for a people who are burying their dead daily. A red heifer that is without defect and has never been yoked is taken outside the camp and slaughtered. It is burned whole, with cedar wood, hyssop and scarlet wool (<a href=\"#/bible/4/19/2\">19:2–6</a>). The ashes are stored. When someone touches a corpse, a bone or a grave, a little ash is mixed with fresh water. The person is sprinkled on the third and seventh days and is clean (19:11–19). There is an oddity in the rite. Everyone who prepares the ashes becomes unclean until evening (19:7–10). The thing that cleanses the defiled defiles the clean.</p><p>Chapter 20 begins with a death told in one sentence. Miriam dies at Kadesh (20:1). Then the water fails, and the new generation sounds like the old one (20:2–5). Moses and Aaron fall on their faces, and God gives precise instructions. They are to take the staff, gather the people and speak to the rock (<a href=\"#/bible/4/20/8\">20:8</a>).</p><p>Moses does the first two. Then he calls the people rebels, asks whether “we” must bring them water, and strikes the rock twice (20:10–11). Water pours out all the same. God provides for the people even when His servant fails. But the verdict is immediate. Moses and Aaron did not trust Him or treat Him as holy before the people, and they will not lead Israel into the land (<a href=\"#/bible/4/20/12\">20:12</a>).</p><p>The rest of the chapter continues the theme of loss. Moses asks Edom for passage along the King’s Highway, appealing to kinship and promising to pay for water. Edom twice refuses and comes out in force (20:14–21). Israel turns away. At Mount Hor Aaron’s garments are put on his son Eleazar, and Aaron dies on the summit (20:25–28). The office continues, and the people mourn for thirty days.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>There is wordplay in the place name. Kadesh means holy, and the verb in 20:12–13 is from the same root. It is <a href=\"#/word/H6942G\">qadash</a>, to treat as holy or to sanctify. At the place called Holy, Moses failed to treat God as holy, and God showed Himself holy all the same. Meribah means strife or contention.</p><p>What exactly was Moses’ sin? <a href=\"#/comm/MHC/4/20/1\">Matthew Henry on 20:1–13</a> admits that it is uncertain and calls the fault complicated. He struck when he was told to speak, and his “must we” took glory that was God’s. Psalm 106:33 adds that he spoke rashly.</p><p>The King’s Highway was a real road. It was the main route running north from the Gulf of Aqaba through the highlands east of the Jordan. Edom is called a brother because the Edomites descend from Esau. The water of chapter 19 is literally water of <a href=\"#/word/H5079\">niddah</a>, meaning impurity.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>Exodus 17 also tells of water from a rock at a place named Meribah. Many critical scholars conclude that one event has been told twice from different sources. The traditional reading finds two events, and it has evidence in the text. The places differ, with Rephidim near Sinai in one and Kadesh in the other. Nearly forty years lie between them. In Exodus Moses is told to strike, and here he is told to speak. Only this account ends in judgment on Moses, which is hard to explain as an invention. Later texts name the two sites separately (Deuteronomy 33:8). The shared name is the strongest point for a single tradition. The differences favour two events.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>Hebrews names the ashes of a heifer directly. If they made people outwardly clean, the blood of Christ does far more, and it cleanses the conscience (Hebrews 9:13–14). The heifer died outside the camp, and so did He (Hebrews 13:11–12). The oddity of the rite is fulfilled in Him as well. The clean One took our defilement so that the defiled could be made clean. Paul says of the rock that gave Israel water that the rock was Christ (1 Corinthians 10:4). Moses and Aaron both fell short and died outside the land. Hebrews contrasts such priests with Jesus, who holds His priesthood permanently (Hebrews 7:23–24).</p>"
+  }
+ ],
+ "carry": {
+  "quote": "speak to the rock while they watch",
+  "ref": "Numbers 20:8 (BSB)",
+  "question": "When I am tired and provoked, whose reputation am I protecting: God’s or my own?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "qadash (H6942G): to consecrate, sanctify, treat as holy; used in 20:12 and 20:13; Kadesh (H6946G) = ‘holy’",
+   "source": "words 4 20:12, 20:13, 20:1; lexicon H6942G, H6946G",
+   "result": "ok"
+  },
+  {
+   "claim": "Meribah (H4809H) = ‘strife’ or ‘contention’, from riv (H7378), to contend",
+   "source": "words 4 20:13; lexicon H4809H, H7378",
+   "result": "ok"
+  },
+  {
+   "claim": "niddah (H5079): impurity; the ‘water of purification’ in 19:9 is literally water of impurity",
+   "source": "words 4 19:9; lexicon H5079",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: it is uncertain what in Moses’ conduct was so provoking; the fault was complicated; they struck the rock when told to speak, and ‘must we’ assumed too much of the glory",
+   "source": "MHC 4 20:1-13",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry on 19:1–10 sees the heifer burned outside the camp as typical of Christ’s death (read for agreement with Seeing Jesus; not attributed)",
+   "source": "MHC 4 19:1-10",
+   "result": "ok"
+  },
+  {
+   "claim": "Hebrews 9:13 is a cross-reference for 19:9; Hebrews 13:11–13 for 19:3; 1 Corinthians 10:4 and Exodus 17:6 for 20:11; Hebrews 7:24–25 and Numbers 33:38 for 20:28",
+   "source": "xref 4 19:9, 19:3, 20:11, 20:28",
+   "result": "ok"
+  },
+  {
+   "claim": "Heifer and ashes (19:2–10); third and seventh days (19:11–19); Miriam (20:1); instructions and what Moses did (20:8–11); verdict (20:12); Edom (20:14–21); Aaron and Eleazar, thirty days (20:25–29)",
+   "source": "data/bible/BSB/4 19–20",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 20:8",
+   "result": "ok"
+  },
+  {
+   "claim": "The gap of some thirty-eight years (from 33:38, Aaron’s death in the fortieth year); Psalm 106:33; route of the King’s Highway; Edom from Esau; the doublet question and Deuteronomy 33:8 – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
