@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "idx": 189,
+ "ref": "Numbers 13–14",
+ "title": "The spies and the rebellion",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>Two men walk into camp with one cluster of grapes hung on a pole between them. The land is everything God said it was. By nightfall the whole nation is weeping and planning to elect a captain for the road back to Egypt. Everything in Numbers turns on this reading.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>Chapters 11 and 12 traced the complaints from the edge of the camp to Moses’ own brother and sister. Israel has now reached the wilderness of Paran, on the southern border of Canaan. The promise made to Abraham is a short march away.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>Twelve men, one leader from each tribe, are sent to look at the land (13:1–16). Moses’ questions are practical. He asks about the people, the towns and the soil (13:17–20). The men travel the length of the country for forty days and come back with grapes, pomegranates and figs (13:21–25).</p><p>Their report has two halves. The land flows with milk and honey. But the cities are walled and the people are large (13:27–29). Caleb speaks up at once and says they can take it (13:30). The other ten harden their account, and the narrator calls what they say a bad report (<a href=\"#/bible/4/13/32\">13:32</a>). Now the land devours its people, everyone is a giant, and the spies felt like grasshoppers. Nothing has changed in the land since their first report. What has changed is their fear.</p><p>The people believe the ten. They weep all night, wish they had died, and propose going back to Egypt (14:1–4). Joshua and Caleb plead that the Lord is with them, and the crowd reaches for stones (14:6–10).</p><p>Then the glory appears. God offers to destroy the nation and begin again with Moses (14:12). Moses refuses the offer. He argues from God’s reputation among the nations, and then from God’s own words at Sinai about His patience and steadfast love (<a href=\"#/bible/4/14/18\">14:18</a>; Exodus 34:6–7). God pardons them. The pardon does not cancel the consequence. The people said they would rather die in the wilderness, and that is what will happen (14:28–29). They said their children would be plunder. Those children will have the land (14:31). The sentence is forty years, one for each day of the mission.</p><p>The epilogue is bitter. The people are told to turn back, and they decide instead to attack. They go up without Moses and without the ark, and they are routed (14:40–45). They disobeyed first out of fear and then out of presumption.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>One line in the list of names is easy to miss. Moses renames Hoshea son of Nun as <a href=\"#/word/H3091G\">Yehoshua</a>, Joshua (<a href=\"#/bible/4/13/16\">13:16</a>). Hoshea means salvation. The new name adds the divine name to it and means “the Lord saves”. <a href=\"#/comm/MHC/4/13/1\">Matthew Henry on 13:1–20</a> notes that Jesus is the same name as Joshua.</p><p>Hebron, where the spies saw the sons of Anak, is where Abraham, Isaac and Jacob lie buried. The spies stood at the family tomb and saw only the giants. The Nephilim of 13:33 are mentioned elsewhere only in Genesis 6:4. Here the word is spoken by frightened men, in a speech the narrator has already labelled slander. He does not confirm it.</p><p>Kadesh is usually placed at a group of springs in the northern Sinai. It would be Israel’s base for a generation.</p>"
+  },
+  {
+   "h": "How Christians have read it",
+   "html": "<p>The New Testament uses this chapter as a warning to the church (1 Corinthians 10:5; Hebrews 3:16–19). Christians differ on what kind of warning it is. Reformed readers hold that those who fell never had true faith, and that warnings like this are a means God uses to keep His own. Wesleyan and Arminian readers, and Catholic and Orthodox teaching in their own terms, hold that people who truly belonged to God’s people can fall away, so the danger is real for believers. Lutherans also affirm that faith can be lost. All agree that the passage calls for faith today.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>Numbers says God told Moses to send the spies. Deuteronomy 1:22 says the people asked for them. Older commentators, Matthew Henry among them, combine the two. The people proposed it out of unbelief, and God allowed it. Critical scholars go further and find two accounts woven together here. In one the spies reach only Hebron and Caleb alone stands firm. In the other they cover the whole land and Joshua stands with him. The differences in the text are real. Whether they point to two sources or to one writer with more than one focus is a judgment on which scholars divide.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>Hebrews says that Joshua did not give the people their final rest, and that a rest still remains for the people of God (Hebrews 4:8–9). The greater Joshua has the same name, and the angel explains it. He will save His people from their sins (Matthew 1:21). Moses is offered a future of his own at the people’s expense, and he chooses to stand between them and judgment. Jesus does more. He bears the judgment Himself. He also spent forty days in the wilderness and did not fail.</p>"
+  }
+ ],
+ "carry": {
+  "quote": "Caleb has a different spirit and has followed Me wholeheartedly",
+  "ref": "Numbers 14:24 (BSB)",
+  "question": "Which report am I believing about what lies ahead: the ten’s or the two’s?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "Hoshea (H1954K) renamed Yehoshua (H3091G), Joshua, in 13:16",
+   "source": "words 4 13:16; lexicon H1954K, H3091G",
+   "result": "ok"
+  },
+  {
+   "claim": "Hoshea means salvation; Yehoshua means ‘the Lord saves’",
+   "source": "lexicon H3091G, H1954K",
+   "result": "kept – the lexicon entries identify the man and do not give the meaning of the name; the meanings are standard"
+  },
+  {
+   "claim": "‘Bad report’ in 13:32 is dibbah (H1681): defamation, evil report, slander",
+   "source": "words 4 13:32; lexicon H1681",
+   "result": "ok"
+  },
+  {
+   "claim": "Nephilim (H5303) first mentioned at Genesis 6:4",
+   "source": "words 4 13:33; lexicon H5303; xref 4 13:33",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: Jesus is the same name as Joshua; and the proposal to send spies came from the people (Deuteronomy 1:22) out of unbelief",
+   "source": "MHC 4 13:1-20",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry on 14:11–19: Moses pleads God’s honour among Egypt and the nations (read for agreement; not attributed)",
+   "source": "MHC 4 14:11-19",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew 1:21–23 and Hebrews 4:8 are cross-references for 13:16; Exodus 34:6–7 for 14:18; Deuteronomy 1:22–25 for 13:2; 1 Corinthians 10:5 and Hebrews 3:17–18 for 14:22 and 14:29",
+   "source": "xref 4 13:16, 14:18, 13:2, 14:22, 14:29",
+   "result": "ok"
+  },
+  {
+   "claim": "Forty days (13:25); two-part report (13:27–29); Caleb (13:30); bad report (13:32–33); plan to return (14:4); stones (14:10); offer to Moses (14:12); pardon and sentence (14:20–35); defeat at Hormah (14:40–45)",
+   "source": "data/bible/BSB/4 13–14",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 14:24",
+   "result": "ok"
+  },
+  {
+   "claim": "Patriarchs’ tomb at Hebron; Nephilim named only in Genesis 6:4 and here; location of Kadesh; the two-source analysis; Reformed, Wesleyan, Catholic, Orthodox and Lutheran views on falling away; Jesus’ forty days – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
