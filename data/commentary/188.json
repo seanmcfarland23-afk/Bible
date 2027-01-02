@@ -1,0 +1,92 @@
+{
+ "v": 1,
+ "idx": 188,
+ "ref": "Numbers 11–12",
+ "title": "Complaints, and Miriam and Aaron",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>Fish, cucumbers, melons, leeks, onions and garlic. Three days out from Sinai, Israel can list the whole menu of Egypt and has forgotten the whips. The march began in perfect order. This reading shows how quickly the order broke down.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>In chapter 10 the cloud lifted and the tribes set out from Sinai in the order God had given, with the ark in front. The first ten chapters said again and again that Israel did as the Lord commanded. The complaints begin at <a href=\"#/bible/4/11/1\">11:1</a>, and they move inward from the edge of the camp to Moses’ own family.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>The first complaint is told in three verses (11:1–3). The people grumble, fire burns at the edge of the camp, Moses prays and the fire dies down. That is the pattern for much of the book.</p><p>The second is longer. It starts with the mixed crowd that came out of Egypt with Israel, and it spreads (11:4). They want meat, and they are sick of manna. The narrator stops to describe how good the manna was (11:7–9), which lets the reader judge the complaint.</p><p>Moses breaks under it. His prayer is raw (11:11–15). He asks whether he gave birth to this people, says he cannot carry them alone, and asks to die. God does not rebuke him. He gives two answers. Seventy elders will share the load, and the people will get meat until they are sick of it (11:16–20). When Moses doubts the supply, God asks whether His arm is too short (<a href=\"#/bible/4/11/23\">11:23</a>).</p><p>Both answers come. The Spirit rests on the seventy and they prophesy. Two men, Eldad and Medad, prophesy inside the camp, and Joshua wants them stopped. Moses refuses. He wishes that all the Lord’s people were prophets (11:29). Then a wind brings quail in huge numbers. The people gorge themselves, and a plague strikes while the meat is still in their mouths (11:31–34).</p><p>Chapter 12 brings the complaint into the family. Miriam and Aaron criticize Moses over his Cushite wife, but verse 2 shows the real grievance. They want equal standing as prophets. Moses says nothing. God answers for him. Other prophets receive dreams and visions, but He speaks with Moses face to face (12:6–8). Miriam is struck with a skin disease. Aaron pleads, Moses prays five words for her, and she is shut out of the camp for seven days. The whole nation waits for her (12:15).</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>The word used of Moses in <a href=\"#/bible/4/12/3\">12:3</a> is <a href=\"#/word/H6035\">anav</a>. The lexicon gives poor, afflicted, humble or meek. In the Psalms it describes people who have no power of their own and lean on God. The word describes how Moses stood before God. It does not mean he was timid. <a href=\"#/comm/CALVIN/4/12/3\">Calvin on 12:3</a> says the verse is there to show that God acted unasked. Moses bore the wrong in silence.</p><p>The place names are memorials. Taberah means burning. Kibroth-hattaavah is given in the lexicon as “graves of lust”, or graves of craving (11:34).</p><p>Quail still migrate across Sinai in spring and autumn. They fly low and land exhausted, and people have long caught them by hand. Cush usually means the land south of Egypt. So Moses’ wife may be a Nubian woman he married later. Others think she is Zipporah the Midianite, since Habakkuk 3:7 sets Cushan beside Midian.</p>"
+  },
+  {
+   "h": "Can this be trusted?",
+   "html": "<p>Would Moses write that he was the humblest man on earth? Critics have long cited 12:3 as a sign that someone else wrote the book. There are three replies. Some hold that Moses wrote it as plain fact under God’s direction, and they note that he records his own failures just as plainly, as in 11:11–15. Many conservative scholars take the verse as a comment added by a later inspired editor, like the account of his death in Deuteronomy 34. Critical scholars take it as one more mark of a later narrator. The second and third views agree on who wrote the sentence. They differ on how much else that writer wrote.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>Hebrews quotes 12:7. Moses was faithful in all God’s house as a servant, and Christ is faithful over it as a Son (Hebrews 3:5–6). The chapter foreshadows Him in other ways too. Jesus sends out seventy-two to share His work (Luke 10:1). When John tries to stop an outsider who works in His name, He answers as Moses answered Joshua (Mark 9:38–40). He calls Himself gentle and lowly in heart (Matthew 11:29). Moses said he could not carry the people. Jesus tells the weary to come to Him.</p>"
+  }
+ ],
+ "carry": {
+  "quote": "Is the LORD’s arm too short?",
+  "ref": "Numbers 11:23 (BSB)",
+  "question": "What am I remembering fondly that God actually rescued me from?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "anav (H6035): poor, afflicted, humble, meek; used in 12:3",
+   "source": "words 4 12:3; lexicon H6035",
+   "result": "ok"
+  },
+  {
+   "claim": "Kibroth-hattaavah (H6914) = ‘graves of lust’; the craving words in 11:4 and 11:34 are from avah (H183) and taavah (H8378)",
+   "source": "words 4 11:4, 11:34; lexicon H6914, H183, H8378",
+   "result": "ok"
+  },
+  {
+   "claim": "The ‘rabble’ of 11:4 is asafsuf (H628), a collected multitude; linked to the mixed multitude of Exodus 12:38",
+   "source": "words 4 11:4; lexicon H628; xref 4 11:4",
+   "result": "ok"
+  },
+  {
+   "claim": "Cushite (H3569G) is glossed Ethiopian, a person from Cush",
+   "source": "words 4 12:1; lexicon H3569G",
+   "result": "ok"
+  },
+  {
+   "claim": "Calvin: the note on Moses’ meekness shows God was not moved by any complaint from Moses; he bore the wrong in silence",
+   "source": "CALVIN 4 12:3",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: Moses took no notice of the affront because he was very meek (read for agreement; not attributed)",
+   "source": "MHC 4 12:1-3",
+   "result": "ok"
+  },
+  {
+   "claim": "Hebrews 3:2–6 is a cross-reference for 12:7; Luke 10:1 for 11:16; Mark 9:38–40 for 11:28; Matthew 11:29 for 12:3",
+   "source": "xref 4 12:7, 11:16, 11:28, 12:3",
+   "result": "ok"
+  },
+  {
+   "claim": "Taberah (11:1–3); manna described (11:7–9); Moses’ prayer (11:11–15); seventy elders, Eldad and Medad (11:16–29); quail and plague (11:31–34); Miriam and Aaron, face to face, seven days (12:1–15); Moses’ prayer in 12:13 is five words in Hebrew",
+   "source": "data/bible/BSB/4 11–12; words 4 12:13",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 11:23",
+   "result": "ok"
+  },
+  {
+   "claim": "Taberah means burning; quail migration over Sinai; Habakkuk 3:7 and the identity of the Cushite wife; views on who wrote 12:3; anav in the Psalms – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
