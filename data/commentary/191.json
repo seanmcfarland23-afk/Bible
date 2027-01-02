@@ -1,0 +1,88 @@
+{
+ "v": 1,
+ "idx": 191,
+ "ref": "Numbers 17–18",
+ "title": "Aaron's staff and priestly duties",
+ "date": "2027-01-02",
+ "kind": "new",
+ "finished_book": null,
+ "greeting": "Good morning, sir.",
+ "hook": "<p>Twelve walking sticks are left overnight in a dark tent. Each has a name cut into it, and each is dead wood. In the morning eleven are as they were. The twelfth has buds, flowers and ripe almonds on it, all at once.</p>",
+ "sections": [
+  {
+   "h": "Where we are",
+   "html": "<p>Chapter 16 ended with nearly fifteen thousand dead and the people still blaming Moses and Aaron. Fire and earthquake had not settled who may come near to God. Chapter 17 settles it with a sign in which no one is harmed. Chapter 18 explains what the answer means for priests, Levites and everyone else.</p>"
+  },
+  {
+   "h": "Walking through the passage",
+   "html": "<p>God proposes the test Himself, and He states its purpose. It is to end the grumbling (<a href=\"#/bible/4/17/5\">17:5</a>). Each tribal leader hands in his staff with his name on it. Aaron’s name goes on the staff of Levi. All twelve are laid before the ark (17:2–4, 7).</p><p>The next day Aaron’s staff has sprouted. The text adds one stage to another, with buds, then blossoms, then almonds (<a href=\"#/bible/4/17/8\">17:8</a>). Moses brings all the staffs out so that each man can see his own unchanged stick (17:9). Aaron’s goes back in front of the ark, to be kept as a standing sign (17:10).</p><p>The people’s reaction is the hinge of the reading. They stop arguing and panic. They cry that anyone who comes near the tabernacle will die, and they ask whether they are all going to perish (17:12–13). That is a fair question, and chapter 18 is the answer. Here, unusually, God speaks directly to Aaron.</p><p>First comes responsibility. The priests will bear the guilt for any offence against the sanctuary, and the Levites will stand guard around it so that wrath does not fall on the people again (18:1–5). The privilege Korah wanted turns out to be a dangerous burden, carried for the safety of others. God calls the priesthood a gift (18:7).</p><p>Then comes provision. The priests receive portions of the sacrifices, the firstfruits, and the redemption price of the firstborn, which is five shekels as in chapter 3 (18:8–19). They receive no land. God tells Aaron that He Himself is his share and his inheritance (<a href=\"#/bible/4/18/20\">18:20</a>). The Levites likewise receive the tithe in place of territory (18:21–24). They in turn must give a tenth of it, the best part, to the priests (18:25–32). Those who live on the gifts of others are still required to give.</p>"
+  },
+  {
+   "h": "Behind the text",
+   "html": "<p>The sign turns on a word with two meanings. <a href=\"#/word/H4294G\">Matteh</a> means a staff, and it also means a tribe. A tribe was pictured as a branch of the family tree, and its chief carried a staff as the mark of his authority. Twelve staffs are twelve tribes. When one staff lives, God has chosen that tribe.</p><p>The almond, <a href=\"#/word/H8247\">shaqed</a>, is the first tree to flower in Israel. It blossoms in late winter, before its leaves come. The cups of the golden lampstand were shaped like almond blossoms (Exodus 25:33), so Aaron’s staff matched the furniture of the room he served in.</p><p>A “covenant of salt” (18:19) is one that cannot be broken. <a href=\"#/comm/KD/4/18/19\">Keil and Delitzsch on 18:19</a> explain it as an indissoluble covenant. Salt preserves, and it was added to every grain offering (Leviticus 2:13). <a href=\"#/comm/MHC/4/17/8\">Matthew Henry on 17:8–13</a> notes that the staff bore buds and blossoms as well as almonds. He takes the buds and blossoms as a promise of priests still to come.</p>"
+  },
+  {
+   "h": "Seeing Jesus",
+   "html": "<p>Hebrews lists Aaron’s staff that budded among the contents of the most holy place (Hebrews 9:4). It argues from the same principle. No one takes the honour of priesthood for himself, and Christ did not either. God appointed Him (Hebrews 5:4–5). The sign that marked out Aaron was life from dead wood. The sign that marks out Jesus is greater. Paul says He was declared Son of God in power by His resurrection from the dead (Romans 1:4). He is a priest by the power of an indestructible life (Hebrews 7:16). The people asked whether everyone who comes near must die. Hebrews answers that through this priest we may draw near with confidence (Hebrews 4:15–16).</p>"
+  }
+ ],
+ "carry": {
+  "quote": "I am your portion and your inheritance",
+  "ref": "Numbers 18:20 (BSB)",
+  "question": "If everything I own were taken away and God remained, would I say I still had my inheritance?"
+ },
+ "book_end": null,
+ "doorways": [],
+ "checks": [
+  {
+   "claim": "matteh (H4294): staff, and also tribe",
+   "source": "words 4 17:2, 18:2; lexicon H4294G, H4294H",
+   "result": "ok"
+  },
+  {
+   "claim": "shaqed (H8247): almond tree, almonds; used in 17:8 along with the verbs for sprouting and blossoming (H6524A, H6692A)",
+   "source": "words 4 17:8; lexicon H8247, H6524A, H6692A",
+   "result": "ok"
+  },
+  {
+   "claim": "The priesthood is called a gift, mattanah (H4979), in 18:7; inheritance in 18:20 is nachalah (H5159)",
+   "source": "words 4 18:7, 18:20; lexicon H4979, H5159",
+   "result": "ok"
+  },
+  {
+   "claim": "Keil and Delitzsch: a covenant of salt is an indissoluble covenant (with reference to Leviticus 2:13)",
+   "source": "KD 4 18:19",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry: not only almonds for the present but buds and blossoms promising more, a succession of priests",
+   "source": "MHC 4 17:8-13",
+   "result": "ok"
+  },
+  {
+   "claim": "Matthew Henry on 18:20–32 read (God as the Levites’ portion; Lamentations 3:24); not attributed",
+   "source": "MHC 4 18:20-32",
+   "result": "ok"
+  },
+  {
+   "claim": "Hebrews 9:4 is a cross-reference for 17:8 and 17:10; Hebrews 4:15 for 18:1; Leviticus 2:13 for 18:19",
+   "source": "xref 4 17:8, 17:10, 18:1, 18:19",
+   "result": "ok"
+  },
+  {
+   "claim": "Test and purpose (17:2–5); staff sprouts (17:8); shown and kept (17:9–10); panic (17:12–13); priests bear guilt, Levites guard (18:1–7); portions and five shekels (18:8–19); no land (18:20); tithe and tithe of the tithe (18:21–32); 14,700 dead in 16:49",
+   "source": "data/bible/BSB/4 16:49, 17–18",
+   "result": "ok"
+  },
+  {
+   "claim": "Key phrase taken from the BSB because the ESV page could not be fetched (www.esv.org is not allowed by this session’s network settings)",
+   "source": "data/bible/BSB/4 18:20",
+   "result": "ok"
+  },
+  {
+   "claim": "Almond as the first tree to flower; almond-blossom cups of the lampstand (Exodus 25:33); Hebrews 5:4–5, 7:16; Romans 1:4 – not in app data for these verses",
+   "source": "none",
+   "result": "kept – outside app sources"
+  }
+ ]
+}
